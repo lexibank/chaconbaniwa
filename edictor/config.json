@@ -1,0 +1,14 @@
+{
+  "sqlite": "./",
+  "links": [
+    {
+      "url": "edictor.html",
+      "data": {
+        "file": "chaconbaniwa",
+        "remote_dbase": "chaconbaniwa",
+        "doculects": "Aha|Dzawinai|Ehe|Hohoodene|Kowaidakenai|Kumadene_1|Kumadene_2|Mauliene|Moliwene|Ñame|Oho|Tariana|Waliperi|Werekena",
+        "columns": "ID|DOCULECT|CONCEPT|CONCEPTICON_ID|CONCEPTICON_GLOSS|VALUE|FORM|TOKENS|COGID|NOTE|SOURCE"
+      },
+      "name": "chaconbaniwa (local)"}
+  ]
+}

@@ -25,26 +25,21 @@ Conceptlists in Concepticon:
 [![CLDF validation](https://github.com/lexibank/chaconbaniwa/workflows/CLDF-validation/badge.svg)](https://github.com/lexibank/chaconbaniwa/actions?query=workflow%3ACLDF-validation)
 ![Glottolog: 100%](etc/badge_languages.svg)
 ![Concepticon: 98%](etc/badge_concepts.svg)
-![Source: 99%](etc/badge_sources.svg)
-![BIPA: 82%](etc/badge_bipa.svg)
-![CLTS SoundClass: 82%](etc/badge_sc.svg)
+![Source: 100%](etc/badge_sources.svg)
+![BIPA: 95%](etc/badge_bipa.svg)
+![CLTS SoundClass: 95%](etc/badge_sc.svg)
 
-- **Varieties:** 14 (linked to 4 different Glottocodes)
-- **Concepts:** 243 (linked to 233 different Concepticon concept sets)
-- **Lexemes:** 4,749
-- **Sources:** 3
-- **Synonymy:** 2.02
-- **Cognacy:** 2,354 cognates in 610 cognate sets (305 singletons)
-- **Cognate Diversity:** 0.08
+- **Varieties:** 11 (linked to 4 different Glottocodes)
+- **Concepts:** 232 (linked to 224 different Concepticon concept sets)
+- **Lexemes:** 1,907
+- **Sources:** 2
+- **Synonymy:** 1.00
+- **Cognacy:** 1,907 cognates in 554 cognate sets (278 singletons)
+- **Cognate Diversity:** 0.19
 - **Invalid lexemes:** 0
-- **Tokens:** 32,321
-- **Segments:** 152 (27 BIPA errors, 27 CLTS sound class errors, 125 CLTS modified)
-- **Inventory size (avg):** 52.64
-
-## Possible Improvements:
-
-- Entries missing sources: 71/4749 (1.50%%)
-
+- **Tokens:** 13,073
+- **Segments:** 94 (5 BIPA errors, 5 CLTS sound class errors, 89 CLTS modified)
+- **Inventory size (avg):** 46.55
 
 # Contributors
 

@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/lexibank/chaconbaniwa",
             "rdf:type": "prov:Entity",
-            "dc:created": "v2.1-2-g2077815",
+            "dc:created": "v2.1-3-g9ee7b98",
             "dc:title": "Repository"
         },
         {
@@ -56,8 +56,8 @@
     "tables": [
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#FormTable",
-            "dc:description": "\nRaw lexical data item as it can be pulled out of the original datasets.\n\nThis is the basis for creating rows in CLDF representations of the data by\n- splitting the lexical item into forms\n- cleaning the forms\n- potentially tokenizing the form\n",
-            "dc:extent": 4749,
+            "dc:description": "CustomLexeme(ID: str, Form: str, Value: str, Language_ID: str, Parameter_ID: str, Local_ID: Optional[str] = None, Segments: list[str] = <factory>, Graphemes: Optional[list[str]] = None, Profile: Optional[str] = None, Source: Optional[str] = None, Comment: Optional[str] = None, Cognacy: Optional[str] = None, Loan: Optional[bool] = None, Alignment: Optional[str] = None, Cogid: Optional[int] = None, Concepticon_id: Optional[int] = None, Concepticon_gloss: Optional[str] = None)",
+            "dc:extent": 1907,
             "tableSchema": {
                 "columns": [
                     {
@@ -126,6 +126,22 @@
                     {
                         "datatype": "string",
                         "name": "Profile"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Alignment"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Cogid"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Concepticon_id"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "Concepticon_gloss"
                     }
                 ],
                 "foreignKeys": [
@@ -161,7 +177,7 @@
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#LanguageTable",
             "dc:description": "A language.",
-            "dc:extent": 14,
+            "dc:extent": 11,
             "tableSchema": {
                 "columns": [
                     {
@@ -227,8 +243,8 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ParameterTable",
-            "dc:description": "CustomConcept(ID: Optional[str] = '', Name: Optional[str] = '', Concepticon_ID: Optional[str] = None, Concepticon_Gloss: Optional[str] = None, Number: Optional[int] = None, portuguese: Optional[str] = None)",
-            "dc:extent": 243,
+            "dc:description": "CustomConcept(ID: Optional[str] = '', Name: Optional[str] = '', Concepticon_ID: Optional[str] = None, Concepticon_Gloss: Optional[str] = None, Number: Optional[int] = None)",
+            "dc:extent": 232,
             "tableSchema": {
                 "columns": [
                     {
@@ -254,10 +270,6 @@
                     {
                         "datatype": "string",
                         "name": "Number"
-                    },
-                    {
-                        "datatype": "string",
-                        "name": "portuguese"
                     }
                 ],
                 "primaryKey": [
@@ -269,7 +281,7 @@
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#CognateTable",
             "dc:description": "A cognate or rather a cognacy judgement.",
-            "dc:extent": 2354,
+            "dc:extent": 1907,
             "tableSchema": {
                 "columns": [
                     {

@@ -15,7 +15,7 @@
         {
             "rdf:about": "https://github.com/lexibank/chaconbaniwa",
             "rdf:type": "prov:Entity",
-            "dc:created": "v2.1",
+            "dc:created": "v2.1-2-g2077815",
             "dc:title": "Repository"
         },
         {
@@ -44,7 +44,7 @@
         },
         {
             "dc:title": "python",
-            "dc:description": "3.14.8"
+            "dc:description": "3.12.16"
         },
         {
             "dc:title": "python-packages",
@@ -227,7 +227,7 @@
         },
         {
             "dc:conformsTo": "http://cldf.clld.org/v1.0/terms.rdf#ParameterTable",
-            "dc:description": "CustomConcept(ID: str | None = '', Name: str | None = '', Concepticon_ID: str | None = None, Concepticon_Gloss: str | None = None, Number: int | None = None)",
+            "dc:description": "CustomConcept(ID: Optional[str] = '', Name: Optional[str] = '', Concepticon_ID: Optional[str] = None, Concepticon_Gloss: Optional[str] = None, Number: Optional[int] = None, portuguese: Optional[str] = None)",
             "dc:extent": 243,
             "tableSchema": {
                 "columns": [
@@ -254,6 +254,10 @@
                     {
                         "datatype": "string",
                         "name": "Number"
+                    },
+                    {
+                        "datatype": "string",
+                        "name": "portuguese"
                     }
                 ],
                 "primaryKey": [

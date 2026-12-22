@@ -1,244 +1,244 @@
-ID,Name,Concepticon_ID,Concepticon_Gloss,Number
-1_grate,grate,3114,GRATE (SOMETHING),1
-2_hairy,hairy,,,2
-3_he,he,1211,HE,3
-4_instrumental,instrumental,,,4
-5_maniocflourinwater,manioc flour in water,,,5
-6_maniocsqueezer,manioc squeezer,,,6
-7_goodmorning,good morning,,,7
-8_riverchanel,river chanel,,,8
-9_porrige,porrige,3651,MUSH (FOOD),9
-10_sand,sand,3460,BEACH,10
-11_above,above,1741,ABOVE,11
-12_afternoon,afternoon,1807,AFTERNOON,12
-13_all,all,98,ALL,13
-14_anaconda,anaconda,896,ANACONDA (WATER BOA),14
-15_and,and,1577,AND,15
-16_animal,animal,619,ANIMAL,16
-17_arm,arm,1673,ARM,17
-18_ash,ash,646,ASH,18
-19_back,back,1291,BACK,19
-20_bad,bad,1292,BAD,20
-21_bark,bark,1204,BARK,21
-22_alive,alive,1422,BE ALIVE,22
-23_born,born,1090,BE BORN,23
-24_behind,behind,1686,BEHIND,24
-25_belly,belly,1251,BELLY,25
-26_below,below,1485,BELOW OR UNDER,26
-27_big,big,1202,BIG,27
-28_bird,bird,937,BIRD,28
-29_bite,bite,1403,BITE,29
-30_black,black,163,BLACK,30
-31_blood,blood,946,BLOOD,31
-32_blow,blow,176,BLOW (WITH MOUTH),32
-33_dull,dull,379,BLUNT,33
-34_bone,bone,1394,BONE,34
-35_boychild,"boy, child",1366,BOY,35
-36_breast,breast,1402,BREAST,36
-37_burn,burn,2102,BURN,37
-38_canoe,canoe,1970,CANOE,38
-39_chest,chest,1592,CHEST,39
-40_clean,clean,704,CLEAN,40
-41_cloud,cloud,1489,CLOUD,41
-42_cold,cold,1287,COLD,42
-43_come,come,1446,COME,43
-44_cook,cook,1100,COOK (SOMETHING),44
-45_corpse,corpse,767,CORPSE,45
-46_correct,correct,1725,CORRECT (RIGHT),46
-47_count,count,1420,COUNT,47
-48_cut,cut,1432,CUT,48
-49_dark,dark,706,DARK,49
-50_day,day,1260,DAY (24 HOURS),50
-51_devil,devil,1973,DEMON,51
-52_die,die,1494,DIE,52
-53_dig,dig,1418,DIG,53
-54_dirty,dirty,1230,DIRTY,54
-55_dog,dog,2009,DOG,55
-56_drink,drink,1401,DRINK,56
-57_dry,dry,1398,DRY,57
-58_dust,dust,2,DUST,58
-59_ear,ear,1247,EAR,59
-60_earth,earth,1228,EARTH (SOIL),60
-61_eat,eat,1336,EAT,61
-62_egg,egg,744,EGG,62
-63_eye,eye,1248,EYE,63
-64_fall,fall,1280,FALL,64
-65_far,far,1406,FAR,65
-66_grease,grease,323,FAT (ORGANIC SUBSTANCE),66
-67_father,father,1217,FATHER,67
-68_afraid,afraid,1419,FEAR (BE AFRAID),68
-69_feather,feather,1201,FEATHER,69
-70_few,few,1242,FEW,70
-71_field,field,212,FIELD,71
-72_fight,fight,1423,FIGHT,72
-73_nail,nail,1896,FINGERNAIL OR TOENAIL,73
-74_fire,fire,221,FIRE,74
-75_fish,fish,227,FISH,75
-76_fishv,fish (v),2638,FISHING,76
-77_five,five,493,FIVE,77
-78_meat,meat,2615,FLESH OR MEAT,78
-79_float,float,1574,FLOAT,79
-80_flower,flower,239,FLOWER,80
-81_fly,fly,1441,FLY (MOVE THROUGH AIR),81
-82_fog,fog,249,FOG,82
-83_foot,foot,1301,FOOT,83
-84_jungle,jungle,3808,JUNGLE,84
-85_four,four,1500,FOUR,85
-86_fruit,fruit,1507,FRUIT,86
-87_full,full,1429,FULL,87
-88_fur,fur,580,FUR,88
-89_girl,girl,1646,GIRL,89
-90_give,give,1447,GIVE,90
-91_go,go,695,GO,91
-92_good,good,1035,GOOD,92
-93_herbgrass,"herb, grass",2542,HERB,93
-94_green,green,1425,GREEN,94
-95_guts,guts,1334,GUTS,95
-96_hair,hair,2648,HAIR (HEAD),96
-97_hammock,hammock,2019,HAMMOCK,97
-98_hand,hand,1277,HAND,98
-99_head,head,1256,HEAD,99
-100_louse,louse,310,HEAD LOUSE,100
-101_hear,hear,1408,HEAR,101
-102_heart,heart,1223,HEART,102
-103_heavy,heavy,1210,HEAVY,103
-104_here,here,136,HERE,104
-105_hit,hit,1433,HIT,105
-106_hold,hold,1448,HOLD,106
-107_horn,horn,1393,HORN (ANATOMY),107
-108_hot,hot,2272,HOT OR WARM,108
-109_how,how,1239,HOW,109
-110_hunt,hunt,1435,HUNT,110
-111_husband,husband,1200,HUSBAND,111
-112_i,i,1209,I,112
-113_homeathome,home (at home),,,113
-114_in,in,1460,IN,114
-115_inside,inside,1606,INSIDE,115
-116_jaguar,jaguar,1250,JAGUAR,116
-117_kill,kill,1417,KILL,117
-118_knee,knee,1371,KNEE,118
-119_know,know,1410,KNOW (SOMETHING),119
-120_lake,lake,624,LAKE,120
-121_tapuru,tapuru,2640,LARVA,121
-122_leaf,leaf,628,LEAF,122
-123_left,left,244,LEFT,123
-124_leg,leg,1297,LEG,124
-125_lying,lying,215,LIE DOWN,125
-126_lightv,light (v),737,LIGHT (IGNITE),126
-127_lips,lips,478,LIP,127
-128_liver,liver,1224,LIVER,128
-129_long,long,1203,LONG,129
-130_man,man,1554,MAN,130
-131_many,many,1198,MANY,131
-132_milk,milk,635,MILK,132
-133_moon,moon,1313,MOON,133
-134_morning,morning,1339,MORNING,134
-135_mother,mother,1216,MOTHER,135
-136_mountain,mountain,639,MOUNTAIN,136
-137_mouth,mouth,674,MOUTH,137
-138_name,name,1405,NAME,138
-139_narrow,narrow,1267,NARROW,139
-140_navel,navel,1838,NAVEL,140
-141_near,near,1942,NEAR,141
-142_neck,neck,1333,NECK,142
-143_new,new,1231,NEW,143
-144_night,night,1233,NIGHT,144
-145_no,no,1269,NO,145
-146_nose,nose,1221,NOSE,146
-147_old,old,1229,OLD,147
-148_one,one,1493,ONE,148
-149_other,other,197,OTHER,149
-150_path,path,2252,PATH,150
-151_people,people,789,PEOPLE,151
-152_personcivilized,"person, civilized",,,152
-153_pierce,pierce,398,PIERCE,153
-154_play,play,1413,PLAY,154
-155_throw,throw,1456,THROW,155
-156_pull,pull,1455,PULL,156
-157_push,push,1452,PUSH,157
-158_rain,rain,658,RAIN (PRECIPITATION),158
-159_red,red,156,RED,159
-160_right,right,1019,RIGHT,160
-161_ripe,ripe,178,RIPE,161
-162_river,river,666,RIVER,162
-163_stone,stone,668,ROCK,163
-164_root,root,670,ROOT,164
-165_rope,rope,1218,ROPE,165
-166_rotten,rotten,1728,ROTTEN,166
-167_round,round,1395,ROUND,167
-168_run,run,1519,RUN,168
-169_saliva,saliva,1503,SALIVA,169
-170_salt,salt,1274,SALT,170
-171_say,say,1458,SAY,171
-172_scratch,scratch,1436,SCRATCH,172
-173_sea,sea,1474,SEA,173
-174_see,see,1409,SEE,174
-175_seed,seed,714,SEED,175
-176_sew,sew,1457,SEW,176
-177_sharp,sharp,1396,SHARP,177
-178_shoot,shoot,1172,SHOOT,178
-179_short,short,1645,SHORT,179
-180_sing,sing,1261,SING,180
-181_sit,sit,1416,SIT,181
-182_skin,skin,763,SKIN,182
-183_sky,sky,1732,SKY,183
-184_sleep,sleep,1585,SLEEP,184
-185_small,small,1246,SMALL,185
-186_smell,smell,2124,SMELL,186
-187_smoke,smoke,778,SMOKE (EXHAUST),187
-188_smooth,smooth,1234,SMOOTH,188
-189_snake,snake,730,SNAKE,189
-190_soul,soul,811,SOUL,190
-191_split,split,1437,SPLIT,191
-192_squeeze,squeeze,1414,SQUEEZE,192
-193_standing,standing,1442,STAND,193
-194_star,star,1430,STAR,194
-195_straight,straight,1404,STRAIGHT,195
-196_suck,suck,1421,SUCK,196
-197_sun,sun,1343,SUN,197
-198_swellup,swell up,1573,SWELL,198
-199_swim,swim,1439,SWIM,199
-200_tail,tail,1220,TAIL,200
-201_tell,tell,1711,TELL,201
-202_that,that,78,THAT,202
-203_there,there,1937,THERE,203
-204_they,they,817,THEY,204
-205_thick,thick,1244,THICK,205
-206_thin,thin,2308,THIN,206
-207_skinny,skinny,1400,THIN (SLIM),207
-208_think,think,2271,THINK,208
-209_this,this,1214,THIS,209
-210_you,you,1215,THOU,210
-211_three,three,492,THREE,211
-212_tie,tie,1917,TIE,212
-213_tongue,tongue,1205,TONGUE,213
-214_tooth,tooth,1380,TOOTH,214
-215_hometohome,home (to home),,,215
-216_tree,tree,906,TREE,216
-217_turn,turn,1588,TURN,217
-218_two,two,1498,TWO,218
-219_vine,vine,343,VINE,219
-220_vomit,vomit,1278,VOMIT,220
-221_walk,walk,1443,WALK,221
-222_wash,wash,1453,WASH,222
-223_water,water,948,WATER,223
-224_we,we,1212,WE,224
-225_wet,wet,1726,WET,225
-226_what,what,1236,WHAT,226
-227_when,when,1238,WHEN,227
-228_where,where,1237,WHERE,228
-229_white,white,1335,WHITE,229
-230_who,who,1235,WHO,230
-231_why,why,1270,WHY,231
-232_wide,wide,1243,WIDE,232
-233_wife,wife,1199,WIFE,233
-234_wind,wind,960,WIND,234
-235_wing,wing,1257,WING,235
-236_withpedro,with pedro,,,236
-237_woman,woman,962,WOMAN,237
-238_worm,worm,1219,WORM,238
-239_year,year,1226,YEAR,239
-240_yellow,yellow,1424,YELLOW,240
-241_yes,yes,1268,YES,241
-242_youpl,you pl.,1213,YOU,242
-243_boyyoungman,"boy, young man",76,YOUNG MAN,243
+ID,Name,Concepticon_ID,Concepticon_Gloss,Number,portuguese
+1_grate,grate,3114,GRATE (SOMETHING),1,
+2_hairy,hairy,,,2,
+3_he,he,1211,HE,3,
+4_instrumental,instrumental,,,4,
+5_maniocflourinwater,manioc flour in water,,,5,
+6_maniocsqueezer,manioc squeezer,,,6,
+7_goodmorning,good morning,,,7,
+8_riverchanel,river chanel,,,8,
+9_porrige,porrige,3651,MUSH (FOOD),9,
+10_sand,sand,3460,BEACH,10,
+11_above,above,1741,ABOVE,11,
+12_afternoon,afternoon,1807,AFTERNOON,12,
+13_all,all,98,ALL,13,
+14_anaconda,anaconda,896,ANACONDA (WATER BOA),14,
+15_and,and,1577,AND,15,
+16_animal,animal,619,ANIMAL,16,
+17_arm,arm,1673,ARM,17,
+18_ash,ash,646,ASH,18,
+19_back,back,1291,BACK,19,
+20_bad,bad,1292,BAD,20,
+21_bark,bark,1204,BARK,21,
+22_alive,alive,1422,BE ALIVE,22,
+23_born,born,1090,BE BORN,23,
+24_behind,behind,1686,BEHIND,24,
+25_belly,belly,1251,BELLY,25,
+26_below,below,1485,BELOW OR UNDER,26,
+27_big,big,1202,BIG,27,
+28_bird,bird,937,BIRD,28,
+29_bite,bite,1403,BITE,29,
+30_black,black,163,BLACK,30,
+31_blood,blood,946,BLOOD,31,
+32_blow,blow,176,BLOW (WITH MOUTH),32,
+33_dull,dull,379,BLUNT,33,
+34_bone,bone,1394,BONE,34,
+35_boychild,"boy, child",1366,BOY,35,
+36_breast,breast,1402,BREAST,36,
+37_burn,burn,2102,BURN,37,
+38_canoe,canoe,1970,CANOE,38,
+39_chest,chest,1592,CHEST,39,
+40_clean,clean,704,CLEAN,40,
+41_cloud,cloud,1489,CLOUD,41,
+42_cold,cold,1287,COLD,42,
+43_come,come,1446,COME,43,
+44_cook,cook,1100,COOK (SOMETHING),44,
+45_corpse,corpse,767,CORPSE,45,
+46_correct,correct,1725,CORRECT (RIGHT),46,
+47_count,count,1420,COUNT,47,
+48_cut,cut,1432,CUT,48,
+49_dark,dark,706,DARK,49,
+50_day,day,1260,DAY (24 HOURS),50,
+51_devil,devil,1973,DEMON,51,
+52_die,die,1494,DIE,52,
+53_dig,dig,1418,DIG,53,
+54_dirty,dirty,1230,DIRTY,54,
+55_dog,dog,2009,DOG,55,
+56_drink,drink,1401,DRINK,56,
+57_dry,dry,1398,DRY,57,
+58_dust,dust,2,DUST,58,
+59_ear,ear,1247,EAR,59,
+60_earth,earth,1228,EARTH (SOIL),60,
+61_eat,eat,1336,EAT,61,
+62_egg,egg,744,EGG,62,
+63_eye,eye,1248,EYE,63,
+64_fall,fall,1280,FALL,64,
+65_far,far,1406,FAR,65,
+66_grease,grease,323,FAT (ORGANIC SUBSTANCE),66,
+67_father,father,1217,FATHER,67,
+68_afraid,afraid,1419,FEAR (BE AFRAID),68,
+69_feather,feather,1201,FEATHER,69,
+70_few,few,1242,FEW,70,
+71_field,field,212,FIELD,71,
+72_fight,fight,1423,FIGHT,72,
+73_nail,nail,1896,FINGERNAIL OR TOENAIL,73,
+74_fire,fire,221,FIRE,74,
+75_fish,fish,227,FISH,75,
+76_fishv,fish (v),2638,FISHING,76,
+77_five,five,493,FIVE,77,
+78_meat,meat,2615,FLESH OR MEAT,78,
+79_float,float,1574,FLOAT,79,
+80_flower,flower,239,FLOWER,80,
+81_fly,fly,1441,FLY (MOVE THROUGH AIR),81,
+82_fog,fog,249,FOG,82,
+83_foot,foot,1301,FOOT,83,
+84_jungle,jungle,3808,JUNGLE,84,
+85_four,four,1500,FOUR,85,
+86_fruit,fruit,1507,FRUIT,86,
+87_full,full,1429,FULL,87,
+88_fur,fur,580,FUR,88,
+89_girl,girl,1646,GIRL,89,
+90_give,give,1447,GIVE,90,
+91_go,go,695,GO,91,
+92_good,good,1035,GOOD,92,
+93_herbgrass,"herb, grass",2542,HERB,93,
+94_green,green,1425,GREEN,94,
+95_guts,guts,1334,GUTS,95,
+96_hair,hair,2648,HAIR (HEAD),96,
+97_hammock,hammock,2019,HAMMOCK,97,
+98_hand,hand,1277,HAND,98,
+99_head,head,1256,HEAD,99,
+100_louse,louse,310,HEAD LOUSE,100,
+101_hear,hear,1408,HEAR,101,
+102_heart,heart,1223,HEART,102,
+103_heavy,heavy,1210,HEAVY,103,
+104_here,here,136,HERE,104,
+105_hit,hit,1433,HIT,105,
+106_hold,hold,1448,HOLD,106,
+107_horn,horn,1393,HORN (ANATOMY),107,
+108_hot,hot,2272,HOT OR WARM,108,
+109_how,how,1239,HOW,109,
+110_hunt,hunt,1435,HUNT,110,
+111_husband,husband,1200,HUSBAND,111,
+112_i,i,1209,I,112,
+113_homeathome,home (at home),,,113,
+114_in,in,1460,IN,114,
+115_inside,inside,1606,INSIDE,115,
+116_jaguar,jaguar,1250,JAGUAR,116,
+117_kill,kill,1417,KILL,117,
+118_knee,knee,1371,KNEE,118,
+119_know,know,1410,KNOW (SOMETHING),119,
+120_lake,lake,624,LAKE,120,
+121_tapuru,tapuru,2640,LARVA,121,
+122_leaf,leaf,628,LEAF,122,
+123_left,left,244,LEFT,123,
+124_leg,leg,1297,LEG,124,
+125_lying,lying,215,LIE DOWN,125,
+126_lightv,light (v),737,LIGHT (IGNITE),126,
+127_lips,lips,478,LIP,127,
+128_liver,liver,1224,LIVER,128,
+129_long,long,1203,LONG,129,
+130_man,man,1554,MAN,130,
+131_many,many,1198,MANY,131,
+132_milk,milk,635,MILK,132,
+133_moon,moon,1313,MOON,133,
+134_morning,morning,1339,MORNING,134,
+135_mother,mother,1216,MOTHER,135,
+136_mountain,mountain,639,MOUNTAIN,136,
+137_mouth,mouth,674,MOUTH,137,
+138_name,name,1405,NAME,138,
+139_narrow,narrow,1267,NARROW,139,
+140_navel,navel,1838,NAVEL,140,
+141_near,near,1942,NEAR,141,
+142_neck,neck,1333,NECK,142,
+143_new,new,1231,NEW,143,
+144_night,night,1233,NIGHT,144,
+145_no,no,1269,NO,145,
+146_nose,nose,1221,NOSE,146,
+147_old,old,1229,OLD,147,
+148_one,one,1493,ONE,148,
+149_other,other,197,OTHER,149,
+150_path,path,2252,PATH,150,
+151_people,people,789,PEOPLE,151,
+152_personcivilized,"person, civilized",,,152,
+153_pierce,pierce,398,PIERCE,153,
+154_play,play,1413,PLAY,154,
+155_throw,throw,1456,THROW,155,
+156_pull,pull,1455,PULL,156,
+157_push,push,1452,PUSH,157,
+158_rain,rain,658,RAIN (PRECIPITATION),158,
+159_red,red,156,RED,159,
+160_right,right,1019,RIGHT,160,
+161_ripe,ripe,178,RIPE,161,
+162_river,river,666,RIVER,162,
+163_stone,stone,668,ROCK,163,
+164_root,root,670,ROOT,164,
+165_rope,rope,1218,ROPE,165,
+166_rotten,rotten,1728,ROTTEN,166,
+167_round,round,1395,ROUND,167,
+168_run,run,1519,RUN,168,
+169_saliva,saliva,1503,SALIVA,169,
+170_salt,salt,1274,SALT,170,
+171_say,say,1458,SAY,171,
+172_scratch,scratch,1436,SCRATCH,172,
+173_sea,sea,1474,SEA,173,
+174_see,see,1409,SEE,174,
+175_seed,seed,714,SEED,175,
+176_sew,sew,1457,SEW,176,
+177_sharp,sharp,1396,SHARP,177,
+178_shoot,shoot,1172,SHOOT,178,
+179_short,short,1645,SHORT,179,
+180_sing,sing,1261,SING,180,
+181_sit,sit,1416,SIT,181,
+182_skin,skin,763,SKIN,182,
+183_sky,sky,1732,SKY,183,
+184_sleep,sleep,1585,SLEEP,184,
+185_small,small,1246,SMALL,185,
+186_smell,smell,2124,SMELL,186,
+187_smoke,smoke,778,SMOKE (EXHAUST),187,
+188_smooth,smooth,1234,SMOOTH,188,
+189_snake,snake,730,SNAKE,189,
+190_soul,soul,811,SOUL,190,
+191_split,split,1437,SPLIT,191,
+192_squeeze,squeeze,1414,SQUEEZE,192,
+193_standing,standing,1442,STAND,193,
+194_star,star,1430,STAR,194,
+195_straight,straight,1404,STRAIGHT,195,
+196_suck,suck,1421,SUCK,196,
+197_sun,sun,1343,SUN,197,
+198_swellup,swell up,1573,SWELL,198,
+199_swim,swim,1439,SWIM,199,
+200_tail,tail,1220,TAIL,200,
+201_tell,tell,1711,TELL,201,
+202_that,that,78,THAT,202,
+203_there,there,1937,THERE,203,
+204_they,they,817,THEY,204,
+205_thick,thick,1244,THICK,205,
+206_thin,thin,2308,THIN,206,
+207_skinny,skinny,1400,THIN (SLIM),207,
+208_think,think,2271,THINK,208,
+209_this,this,1214,THIS,209,
+210_you,you,1215,THOU,210,
+211_three,three,492,THREE,211,
+212_tie,tie,1917,TIE,212,
+213_tongue,tongue,1205,TONGUE,213,
+214_tooth,tooth,1380,TOOTH,214,
+215_hometohome,home (to home),,,215,
+216_tree,tree,906,TREE,216,
+217_turn,turn,1588,TURN,217,
+218_two,two,1498,TWO,218,
+219_vine,vine,343,VINE,219,
+220_vomit,vomit,1278,VOMIT,220,
+221_walk,walk,1443,WALK,221,
+222_wash,wash,1453,WASH,222,
+223_water,water,948,WATER,223,
+224_we,we,1212,WE,224,
+225_wet,wet,1726,WET,225,
+226_what,what,1236,WHAT,226,
+227_when,when,1238,WHEN,227,
+228_where,where,1237,WHERE,228,
+229_white,white,1335,WHITE,229,
+230_who,who,1235,WHO,230,
+231_why,why,1270,WHY,231,
+232_wide,wide,1243,WIDE,232,
+233_wife,wife,1199,WIFE,233,
+234_wind,wind,960,WIND,234,
+235_wing,wing,1257,WING,235,
+236_withpedro,with pedro,,,236,
+237_woman,woman,962,WOMAN,237,
+238_worm,worm,1219,WORM,238,
+239_year,year,1226,YEAR,239,
+240_yellow,yellow,1424,YELLOW,240,
+241_yes,yes,1268,YES,241,
+242_youpl,you pl.,1213,YOU,242,
+243_boyyoungman,"boy, young man",76,YOUNG MAN,243,

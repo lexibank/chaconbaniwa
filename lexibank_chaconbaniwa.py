@@ -13,7 +13,7 @@ from clldutils.misc import slug
 @dataclasses.dataclass
 class CustomConcept(Concept):
     Number: Optional[int] = None
-    #Portuguese: Optional[str] = None
+    #portuguese: Optional[str] = None
 
 
 class Dataset(BaseDataset):
@@ -40,7 +40,7 @@ class Dataset(BaseDataset):
                 Name=concept.english,
                 Concepticon_ID=concept.concepticon_id,
                 Concepticon_Gloss=concept.concepticon_gloss,
-                #Portuguese=concept.portuguese,
+                #portuguese=CustomConcept.portuguese,
             )
         
             concepts[concept.english] = idx
@@ -148,3 +148,4 @@ class Dataset(BaseDataset):
 #cldfbench lexibank.init_profile lexibank_chaconbaniwa.py --clts-version=v2.3.0
 #cldfbench lexibank.makecldf lexibank_chaconbaniwa.py --clts-version=v2.3.0 --glottolog-version=v5.4 --concepticon-version=v3.5.0
 #edictor wordlist --dataset=cldf/cldf-metadata.json --name=chaconbaniwa --sqlite --addon="parameters_concepticon_id:CONCEPTICON_ID","parameters_concepticon_gloss:CONCEPTICON_GLOSS","cognates_Cognateset_ID:COGID","Source:SOURCE"
+#edictor wordlist --dataset=cldf/cldf-metadata.json --name=chaconbaniwa --sqlite --addon="cogid_cognateset_id:cogid","source:source","concept_concepticon_gloss:concepticon_gloss","concept_concepticon_id:concepticon_id"

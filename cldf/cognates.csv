@@ -1,24 +1,24 @@
 ID,Form_ID,Form,Cognateset_ID,Doubt,Cognate_Detection_Method,Source,Alignment,Alignment_Method,Alignment_Source
-Tariana-85_four-1-1,Tariana-85_four-1,kehkunĩpɛ,575,false,expert,,k - e h k u n ĩ p ɛ,false,expert
-Moliwene-85_four-1-1,Moliwene-85_four-1,koadaka,571,false,expert,,- - k o a d a k a - - -,false,expert
-Mauliene-85_four-1-1,Mauliene-85_four-1,koadáka,571,false,expert,,- - k o a d a k a - - -,false,expert
+Tariana-85_four-1-1,Tariana-85_four-1,kehkunĩpɛ,575,false,expert,,k e h k u n ĩ p ɛ,false,expert
+Moliwene-85_four-1-1,Moliwene-85_four-1,koadaka,571,false,expert,,- - k o a d a k a,false,expert
+Mauliene-85_four-1-1,Mauliene-85_four-1,koadáka,571,false,expert,,- - k o a d a k a,false,expert
 Oho-85_four-1-1,Oho-85_four-1,kuatroda,578,false,expert,,k u a t ɾ o d a,false,expert
 Werekena-85_four-1-1,Werekena-85_four-1,kwatɾʊ,578,false,expert,,kʷ - a t ɾ ʊ - -,false,expert
-Aha-85_four-1-1,Aha-85_four-1,likuadaːka,571,false,expert,,l i k u a d aː k a - - -,false,expert
-Ehe-85_four-1-1,Ehe-85_four-1,likuadaːka,571,false,expert,,l i k u a d aː k a - - -,false,expert
-Waliperi-85_four-1-1,Waliperi-85_four-1,ɽikoadaka,571,false,expert,,ɽ i k o a d a k a - - -,false,expert
-Hohoodene-85_four-1-1,Hohoodene-85_four-1,ɽikoɛpaka,571,false,expert,,ɽ i k o ɛ p a k a - - -,false,expert
+Aha-85_four-1-1,Aha-85_four-1,likuadaːka,571,false,expert,,l i k u a d aː k a,false,expert
+Ehe-85_four-1-1,Ehe-85_four-1,likuadaːka,571,false,expert,,l i k u a d aː k a,false,expert
+Waliperi-85_four-1-1,Waliperi-85_four-1,ɽikoadaka,571,false,expert,,ɽ i k o a d a k a,false,expert
+Hohoodene-85_four-1-1,Hohoodene-85_four-1,ɽikoɛpaka,571,false,expert,,ɽ i k o ɛ p a k a,false,expert
 Werekena-151_people-1-1,Werekena-151_people-1,j̃amaɾi,66,false,expert,,j̃ a m a ɾ i - -,false,expert
 Tariana-151_people-1-1,Tariana-151_people-1,maɾikɪ,66,false,expert,,- - m a ɾ i k ɪ,false,expert
-Waliperi-151_people-1-1,Waliperi-151_people-1,naːwiki,1193,false,expert,,n aː w i k i - - - - - - -,false,expert
-Ehe-151_people-1-1,Ehe-151_people-1,naike,1193,false,expert,,n a - i k e - - - - - - -,false,expert
-Kowaidakenai-151_people-1-1,Kowaidakenai-151_people-1,naike,1193,false,expert,,n a - i k e - - - - - - -,false,expert
-Aha-151_people-1-1,Aha-151_people-1,naiki,1193,false,expert,,n a - i k i - - - - - - -,false,expert
-Mauliene-151_people-1-1,Mauliene-151_people-1,naiki,1193,false,expert,,n a - i k i - - - - - - -,false,expert
-Oho-151_people-1-1,Oho-151_people-1,naiki,1193,false,expert,,n a - i k i - - - - - - -,false,expert
-Moliwene-151_people-1-1,Moliwene-151_people-1,najki,1193,false,expert,,n a j - k i - - - - - - -,false,expert
-Hohoodene-151_people-1-1,Hohoodene-151_people-1,newiki,1193,false,expert,,n e w i k i - - - - - - -,false,expert
-Dzawinai-151_people-1-1,Dzawinai-151_people-1,newiki,1193,false,expert,,n e w i k i - - - - - - -,false,expert
+Waliperi-151_people-1-1,Waliperi-151_people-1,naːwiki,1193,false,expert,,n aː w i k i,false,expert
+Ehe-151_people-1-1,Ehe-151_people-1,naike,1193,false,expert,,n a - i k e,false,expert
+Kowaidakenai-151_people-1-1,Kowaidakenai-151_people-1,naike,1193,false,expert,,n a - i k e,false,expert
+Aha-151_people-1-1,Aha-151_people-1,naiki,1193,false,expert,,n a - i k i,false,expert
+Mauliene-151_people-1-1,Mauliene-151_people-1,naiki,1193,false,expert,,n a - i k i,false,expert
+Oho-151_people-1-1,Oho-151_people-1,naiki,1193,false,expert,,n a - i k i,false,expert
+Moliwene-151_people-1-1,Moliwene-151_people-1,najki,1193,false,expert,,n a j - k i,false,expert
+Hohoodene-151_people-1-1,Hohoodene-151_people-1,newiki,1193,false,expert,,n e w i k i,false,expert
+Dzawinai-151_people-1-1,Dzawinai-151_people-1,newiki,1193,false,expert,,n e w i k i,false,expert
 Ehe-104_here-1-1,Ehe-104_here-1,aːha,770,false,expert,,- - - aː h a - - - - - - - - - - - - - - - -,false,expert
 Aha-104_here-1-1,Aha-104_here-1,ahaite,770,false,expert,,- - - a h a i - - t e - - - - - - - - - - -,false,expert
 Hohoodene-104_here-1-1,Hohoodene-104_here-1,aijahã,770,false,expert,,a i j a h ã - - - - - - - - - - - - - - - -,false,expert
@@ -28,17 +28,17 @@ Waliperi-104_here-1-1,Waliperi-104_here-1,ajahɐ̃,770,false,expert,,- a j a h �
 Tariana-104_here-1-1,Tariana-104_here-1,haĩm̥adenukiuhakəni,770,false,expert,,- - - - h a ĩ mʰ a d e n u k i u h a k ə n i,false,expert
 Oho-104_here-1-1,Oho-104_here-1,lipedza,768,false,expert,,l i p e dz a,false,expert
 Werekena-104_here-1-1,Werekena-104_here-1,wɐnihi,771,false,expert,,w ɐ n i h i,false,expert
-Ehe-119_know-1-1,Ehe-119_know-1,aːnʰeketi,861,false,expert,,- - - - aː nʰ - e - k e - - t i,false,expert
-Waliperi-119_know-1-1,Waliperi-119_know-1,nuaheni,861,false,expert,,- - - - - n - u - - a h e n i,false,expert
-Dzawinai-119_know-1-1,Dzawinai-119_know-1,nuanʰeka,861,false,expert,,- - n u a nʰ - e - k a - - - -,false,expert
-Kowaidakenai-119_know-1-1,Kowaidakenai-119_know-1,nuanʰe,861,false,expert,,- - - - - n - u - - a - - nʰ e,false,expert
+Ehe-119_know-1-1,Ehe-119_know-1,aːnʰeketi,861,false,expert,,- - - aː nʰ - e k e t i,false,expert
+Waliperi-119_know-1-1,Waliperi-119_know-1,nuaheni,861,false,expert,,n u - a h - e n i - -,false,expert
+Dzawinai-119_know-1-1,Dzawinai-119_know-1,nuanʰeka,861,false,expert,,n u - a nʰ - e k a - -,false,expert
+Kowaidakenai-119_know-1-1,Kowaidakenai-119_know-1,nuanʰe,861,false,expert,,n u - a nʰ - - - e - -,false,expert
 Werekena-119_know-1-1,Werekena-119_know-1,nutsɛmi,870,false,expert,,n u ts ɛ m i,false,expert
-Mauliene-119_know-1-1,Mauliene-119_know-1,nuwanʰeni,861,false,expert,,n u w - a nʰ - e - n i - - - -,false,expert
+Mauliene-119_know-1-1,Mauliene-119_know-1,nuwanʰeni,861,false,expert,,n u w a nʰ - e n i - -,false,expert
 Tariana-119_know-1-1,Tariana-119_know-1,paekanipɛ,871,false,expert,,p a e k a n i p ɛ,false,expert
-Hohoodene-119_know-1-1,Hohoodene-119_know-1,waːhẽki̥,861,false,expert,,- - w - aː h - ẽ - k i̥ - - - -,false,expert
-Moliwene-119_know-1-1,Moliwene-119_know-1,waʰljẽtsa,861,false,expert,,- - w - aʰ l j ẽ - ts a - - - -,false,expert
-Oho-119_know-1-1,Oho-119_know-1,janʰekheti,861,false,expert,,- - j - a nʰ - e - kʰ e - - t i,false,expert
-Aha-119_know-1-1,Aha-119_know-1,janʰikada,861,false,expert,,- - j - a nʰ - i - k a - - d a,false,expert
+Hohoodene-119_know-1-1,Hohoodene-119_know-1,waːhẽki̥,861,false,expert,,- - w aː h - ẽ k i̥ - -,false,expert
+Moliwene-119_know-1-1,Moliwene-119_know-1,waʰljẽtsa,861,false,expert,,- - w aʰ l j ẽ ts a - -,false,expert
+Oho-119_know-1-1,Oho-119_know-1,janʰekheti,861,false,expert,,- - j a nʰ - e kʰ e t i,false,expert
+Aha-119_know-1-1,Aha-119_know-1,janʰikada,861,false,expert,,- - j a nʰ - i k a d a,false,expert
 Waliperi-121_tapuru-1-1,Waliperi-121_tapuru-1,aːkoɽo,1622,false,expert,,aː k o ɽ o,false,expert
 Hohoodene-121_tapuru-1-1,Hohoodene-121_tapuru-1,aːkoʐo,1622,false,expert,,aː k o ʐ o,false,expert
 Moliwene-121_tapuru-1-1,Moliwene-121_tapuru-1,akoʐo,1622,false,expert,,a k o ʐ o,false,expert
@@ -49,8 +49,8 @@ Ehe-97_hammock-1-1,Ehe-97_hammock-1,makaithepa,693,false,expert,,- m a k a i tʰ
 Oho-97_hammock-1-1,Oho-97_hammock-1,pieta,696,false,expert,,p i e t a,false,expert
 Ehe-149_other-1-1,Ehe-149_other-1,apada,1179,false,expert,,- a p a - - d a - - - -,false,expert
 Moliwene-149_other-1-1,Moliwene-149_other-1,apadawa,1179,false,expert,,- a p a - - d a w a - -,false,expert
-Hohoodene-149_other-1-1,Hohoodene-149_other-1,apajta,1179,false,expert,,- a p a - j t a - - - -,false,expert
-Waliperi-149_other-1-1,Waliperi-149_other-1,apajta,1179,false,expert,,- a p a - j t a - - - -,false,expert
+Hohoodene-149_other-1-1,Hohoodene-149_other-1,apajta,1179,false,expert,,- a p a j - t a - - - -,false,expert
+Waliperi-149_other-1-1,Waliperi-149_other-1,apajta,1179,false,expert,,- a p a j - t a - - - -,false,expert
 Tariana-149_other-1-1,Tariana-149_other-1,paːsi,1179,false,expert,,- - p aː - - s i - - - -,false,expert
 Aha-149_other-1-1,Aha-149_other-1,pada,1179,false,expert,,- - p a - - d a - - - -,false,expert
 Oho-149_other-1-1,Oho-149_other-1,pada,1179,false,expert,,- - p a - - d a - - - -,false,expert
@@ -65,35 +65,35 @@ Ehe-189_snake-1-1,Ehe-189_snake-1,eːpitsi,1503,false,expert,,eː p i ts i,false
 Tariana-189_snake-1-1,Tariana-189_snake-1,mawaɾi,1513,false,expert,,- m a w a ɾ i,false,expert
 Waliperi-189_snake-1-1,Waliperi-189_snake-1,umawaɽi,1513,false,expert,,u m a w a ɽ i,false,expert
 Werekena-189_snake-1-1,Werekena-189_snake-1,umeni,1513,false,expert,,u m e n - - i,false,expert
-Ehe-208_think-1-1,Ehe-208_think-1,aːpinetaːketi,1679,false,expert,,- - - - aː p i n e t aː k e t i,false,expert
-Dzawinai-208_think-1-1,Dzawinai-208_think-1,iapjẽta,1679,false,expert,,- - - i a p - - - j - - ẽ t a,false,expert
-Aha-208_think-1-1,Aha-208_think-1,iwaopiakada,1679,false,expert,,- i w a o p i - - - a k a d a,false,expert
-Moliwene-208_think-1-1,Moliwene-208_think-1,liapiːtɐ̃da,1679,false,expert,,l - - i a p iː - - t - - ɐ̃ d a,false,expert
+Ehe-208_think-1-1,Ehe-208_think-1,aːpinetaːketi,1679,false,expert,,- - - aː p i n e t aː k e t i,false,expert
+Dzawinai-208_think-1-1,Dzawinai-208_think-1,iapjẽta,1679,false,expert,,- - i a p - - - - - j ẽ t a,false,expert
+Aha-208_think-1-1,Aha-208_think-1,iwaopiakada,1679,false,expert,,i w a o p i - - - a k a d a,false,expert
+Moliwene-208_think-1-1,Moliwene-208_think-1,liapiːtɐ̃da,1679,false,expert,,- l i a p iː - - t - - ɐ̃ d a,false,expert
 Hohoodene-208_think-1-1,Hohoodene-208_think-1,nuawaːdaka,1682,false,expert,,n u a w aː d a k a - -,false,expert
 Mauliene-208_think-1-1,Mauliene-208_think-1,nuawadakani,1682,false,expert,,n u a w a d a k a n i,false,expert
 Tariana-208_think-1-1,Tariana-208_think-1,pawadawani,1682,false,expert,,p - a w a d a w a n i,false,expert
 Werekena-208_think-1-1,Werekena-208_think-1,puɽiuta,1689,false,expert,,p u ɽ i u t a,false,expert
 Kowaidakenai-208_think-1-1,Kowaidakenai-208_think-1,ɽinamanikawa,1683,false,expert,,ɽ i n a m a n i k a w a,false,expert
-Oho-208_think-1-1,Oho-208_think-1,japiñetaketi,1679,false,expert,,j - - - a p i ɲ e t a k e t i,false,expert
-Ehe-81_fly-1-1,Ehe-81_fly-1,aːraketi,541,false,expert,,- - aː - ɾ a - - k e t i,false,expert
-Tariana-81_fly-1-1,Tariana-81_fly-1,naɾahinãka,541,false,expert,,n - a - ɾ a h i n ã k a,false,expert
-Mauliene-81_fly-1-1,Mauliene-81_fly-1,nuaʐakawa,541,false,expert,,n u a - ʐ a - - k a w a,false,expert
-Dzawinai-81_fly-1-1,Dzawinai-81_fly-1,nuaʐakawa,541,false,expert,,n u a - ʐ a - - k a w a,false,expert
+Oho-208_think-1-1,Oho-208_think-1,japiñetaketi,1679,false,expert,,- j - a p i ɲ e t a k e t i,false,expert
+Ehe-81_fly-1-1,Ehe-81_fly-1,aːraketi,541,false,expert,,- aː - ɾ a - - k e t i,false,expert
+Tariana-81_fly-1-1,Tariana-81_fly-1,naɾahinãka,541,false,expert,,n a - ɾ a h i n ã k a,false,expert
+Mauliene-81_fly-1-1,Mauliene-81_fly-1,nuaʐakawa,541,false,expert,,n u a ʐ a - - k a w a,false,expert
+Dzawinai-81_fly-1-1,Dzawinai-81_fly-1,nuaʐakawa,541,false,expert,,n u a ʐ a - - k a w a,false,expert
 Werekena-81_fly-1-1,Werekena-81_fly-1,numita,551,false,expert,,n u m i t a,false,expert
-Moliwene-81_fly-1-1,Moliwene-81_fly-1,ɽiaʐakawa,541,false,expert,,ɽ i a - ʐ a - - k a w a,false,expert
-Hohoodene-81_fly-1-1,Hohoodene-81_fly-1,waːlakawa,541,false,expert,,w - aː - l a - - k a w a,false,expert
-Kowaidakenai-81_fly-1-1,Kowaidakenai-81_fly-1,wiaka,541,false,expert,,w - i - - a - - k a - -,false,expert
-Aha-81_fly-1-1,Aha-81_fly-1,jaːraketi,541,false,expert,,j - aː - ɾ a - - k e t i,false,expert
-Oho-81_fly-1-1,Oho-81_fly-1,jarakape,541,false,expert,,j - a - ɾ a - - k a p e,false,expert
-Hohoodene-203_there-1-1,Hohoodene-203_there-1,aːtahã,1642,false,expert,,- aː t - a h ã,false,expert
-Ehe-203_there-1-1,Ehe-203_there-1,aːthe,1642,false,expert,,- aː tʰ - e - -,false,expert
+Moliwene-81_fly-1-1,Moliwene-81_fly-1,ɽiaʐakawa,541,false,expert,,ɽ i a ʐ a - - k a w a,false,expert
+Hohoodene-81_fly-1-1,Hohoodene-81_fly-1,waːlakawa,541,false,expert,,w aː - l a - - k a w a,false,expert
+Kowaidakenai-81_fly-1-1,Kowaidakenai-81_fly-1,wiaka,541,false,expert,,w i - - a - - k a - -,false,expert
+Aha-81_fly-1-1,Aha-81_fly-1,jaːraketi,541,false,expert,,j aː - ɾ a - - k e t i,false,expert
+Oho-81_fly-1-1,Oho-81_fly-1,jarakape,541,false,expert,,j a - ɾ a - - k a p e,false,expert
+Hohoodene-203_there-1-1,Hohoodene-203_there-1,aːtahã,1642,false,expert,,- aː t a h ã,false,expert
+Ehe-203_there-1-1,Ehe-203_there-1,aːthe,1642,false,expert,,- aː tʰ e - -,false,expert
 Waliperi-203_there-1-1,Waliperi-203_there-1,adisiɐnahɐ̃,1649,false,expert,,a d i s i ɐ n a h ɐ̃,false,expert
-Aha-203_there-1-1,Aha-203_there-1,ahareka,1647,false,expert,,- - a h a ɾ e k a,false,expert
-Mauliene-203_there-1-1,Mauliene-203_there-1,anahã,1642,false,expert,,- a n - a h ã,false,expert
-Moliwene-203_there-1-1,Moliwene-203_there-1,atahɐ̃,1642,false,expert,,- a t - a h ɐ̃,false,expert
+Aha-203_there-1-1,Aha-203_there-1,ahareka,1647,false,expert,,- a h a ɾ e k a,false,expert
+Mauliene-203_there-1-1,Mauliene-203_there-1,anahã,1642,false,expert,,- a n a h ã,false,expert
+Moliwene-203_there-1-1,Moliwene-203_there-1,atahɐ̃,1642,false,expert,,- a t a h ɐ̃,false,expert
 Tariana-203_there-1-1,Tariana-203_there-1,hanɛsɛ̃m̥adenawa,1650,false,expert,,h a n ɛ s ɛ̃ mʰ a d e n a w a,false,expert
-Werekena-203_there-1-1,Werekena-203_there-1,witahɐ̃,1642,false,expert,,w i t - a h ɐ̃,false,expert
-Oho-203_there-1-1,Oho-203_there-1,jakaːle,1647,false,expert,,- j a k aː l e - -,false,expert
+Werekena-203_there-1-1,Werekena-203_there-1,witahɐ̃,1642,false,expert,,w i t a h ɐ̃,false,expert
+Oho-203_there-1-1,Oho-203_there-1,jakaːle,1647,false,expert,,j a k aː l e - -,false,expert
 Aha-130_man-1-1,Aha-130_man-1,aːtsia,958,false,expert,,aː ts i - a - -,false,expert
 Oho-130_man-1-1,Oho-130_man-1,aːtsia,958,false,expert,,aː ts i - a - -,false,expert
 Ehe-130_man-1-1,Ehe-130_man-1,atsinali,958,false,expert,,a ts i n a l i,false,expert
@@ -122,14 +122,14 @@ Hohoodene-3_he-1-1,Hohoodene-3_he-1,ɽia,1698,false,expert,,- ɽ i a,false,exper
 Ehe-199_swim-1-1,Ehe-199_swim-1,anʰaketi,103,false,expert,,- a - nʰ a k e t i,false,expert
 Aha-199_swim-1-1,Aha-199_swim-1,hiñakada,103,false,expert,,h i - ɲ a k a d a,false,expert
 Werekena-199_swim-1-1,Werekena-199_swim-1,jabɛdapi,1610,false,expert,,j a b ɛ d a p i,false,expert
-Dzawinai-199_swim-1-1,Dzawinai-199_swim-1,maaʃakawa,102,false,expert,,m - aː - ʃ - - a k a w a,false,expert
+Dzawinai-199_swim-1-1,Dzawinai-199_swim-1,maaʃakawa,102,false,expert,,m - aː ʃ - - a k a w a,false,expert
 Tariana-199_swim-1-1,Tariana-199_swim-1,naihanã,103,false,expert,,n a i h a n ã - -,false,expert
 Kowaidakenai-199_swim-1-1,Kowaidakenai-199_swim-1,nuahãkawa,103,false,expert,,n u a h ã k a w a,false,expert
-Mauliene-199_swim-1-1,Mauliene-199_swim-1,nuaʂaka,102,false,expert,,n u a - ʂ - - a k a - -,false,expert
-Waliperi-199_swim-1-1,Waliperi-199_swim-1,ɽiaʂakawa,102,false,expert,,ɽ i a - ʂ - - a k a w a,false,expert
-Moliwene-199_swim-1-1,Moliwene-199_swim-1,wáʂiaka,102,false,expert,,w - a - ʂ i - a k a - -,false,expert
-Hohoodene-199_swim-1-1,Hohoodene-199_swim-1,waʂiakawa,102,false,expert,,w - a - ʂ i - a k a w a,false,expert
-Oho-199_swim-1-1,Oho-199_swim-1,jasraːketi,102,false,expert,,j - a - s - ɾ aː k e t i,false,expert
+Mauliene-199_swim-1-1,Mauliene-199_swim-1,nuaʂaka,102,false,expert,,n u a ʂ - - a k a - -,false,expert
+Waliperi-199_swim-1-1,Waliperi-199_swim-1,ɽiaʂakawa,102,false,expert,,ɽ i a ʂ - - a k a w a,false,expert
+Moliwene-199_swim-1-1,Moliwene-199_swim-1,wáʂiaka,102,false,expert,,w - a ʂ i - a k a - -,false,expert
+Hohoodene-199_swim-1-1,Hohoodene-199_swim-1,waʂiakawa,102,false,expert,,w - a ʂ i - a k a w a,false,expert
+Oho-199_swim-1-1,Oho-199_swim-1,jasraːketi,102,false,expert,,j - a s - ɾ aː k e t i,false,expert
 Aha-204_they-1-1,Aha-204_they-1,anʰana,1651,false,expert,,a nʰ a n a,false,expert
 Werekena-204_they-1-1,Werekena-204_they-1,ɐniparo,1660,false,expert,,ɐ n i p a ɾ o,false,expert
 Dzawinai-204_they-1-1,Dzawinai-204_they-1,hã,1653,false,expert,,h ã,false,expert
@@ -155,21 +155,21 @@ Aha-70_few-1-1,Aha-70_few-1,aima,484,false,expert,,a i m a,false,expert
 Werekena-70_few-1-1,Werekena-70_few-1,ɐnipaɾu,494,false,expert,,ɐ n i p a ɾ u,false,expert
 Tariana-70_few-1-1,Tariana-70_few-1,hĩdatupɛ,493,false,expert,,h ĩ d a t u p ɛ,false,expert
 Waliperi-70_few-1-1,Waliperi-70_few-1,taj̃ʰĩeka,492,false,expert,,t a j̃ʰ ĩ e k a,false,expert
-Hohoodene-70_few-1-1,Hohoodene-70_few-1,tsoːdaɽi,1670,false,expert,,- - - - - - ts oː - - - - - - - d a ɽ i,false,expert
-Moliwene-70_few-1-1,Moliwene-70_few-1,tsoːtsa,1670,false,expert,,- - - - - - ts oː - - ts - a - - - - - -,false,expert
-Ehe-70_few-1-1,Ehe-70_few-1,tsuːtsa,1670,false,expert,,- - - - - - ts uː - - - - - - - ts a - -,false,expert
-Mauliene-70_few-1-1,Mauliene-70_few-1,tsuːtsa,1670,false,expert,,- - - - - - ts uː - - - - - - - ts a - -,false,expert
-Oho-70_few-1-1,Oho-70_few-1,tsuːtsa,1670,false,expert,,- - - - - - ts uː - - - - - - - ts a - -,false,expert
-Ehe-90_give-1-1,Ehe-90_give-1,akaita,605,false,expert,,- - a - - - k a i t a,false,expert
-Mauliene-90_give-1-1,Mauliene-90_give-1,nuaka,605,false,expert,,n u a - - - k a - - -,false,expert
-Moliwene-90_give-1-1,Moliwene-90_give-1,nũákani,605,false,expert,,n ũ a - - - k a - n i,false,expert
+Hohoodene-70_few-1-1,Hohoodene-70_few-1,tsoːdaɽi,1670,false,expert,,- - - - - - ts oː - - - - - d a ɽ i,false,expert
+Moliwene-70_few-1-1,Moliwene-70_few-1,tsoːtsa,1670,false,expert,,- - - - - - ts oː - - - - - ts a - -,false,expert
+Ehe-70_few-1-1,Ehe-70_few-1,tsuːtsa,1670,false,expert,,- - - - - - ts uː - - - - - ts a - -,false,expert
+Mauliene-70_few-1-1,Mauliene-70_few-1,tsuːtsa,1670,false,expert,,- - - - - - ts uː - - - - - ts a - -,false,expert
+Oho-70_few-1-1,Oho-70_few-1,tsuːtsa,1670,false,expert,,- - - - - - ts uː - - - - - ts a - -,false,expert
+Ehe-90_give-1-1,Ehe-90_give-1,akaita,605,false,expert,,- - a k a i t a,false,expert
+Mauliene-90_give-1-1,Mauliene-90_give-1,nuaka,605,false,expert,,n u a k a - - -,false,expert
+Moliwene-90_give-1-1,Moliwene-90_give-1,nũákani,605,false,expert,,n ũ a k a - n i,false,expert
 Werekena-90_give-1-1,Werekena-90_give-1,nutɐmiha,615,false,expert,,n u t ɐ m i h a,false,expert
 Waliperi-90_give-1-1,Waliperi-90_give-1,pianũhiume,613,false,expert,,p i a n ũ h i u m e,false,expert
-Dzawinai-90_give-1-1,Dzawinai-90_give-1,ɽia,608,false,expert,,ɽ i a - - - - -,false,expert
-Kowaidakenai-90_give-1-1,Kowaidakenai-90_give-1,ɽiaka,608,false,expert,,ɽ i a - - k a -,false,expert
-Tariana-90_give-1-1,Tariana-90_give-1,ɾianʊka,608,false,expert,,ɾ i a n ʊ k a -,false,expert
-Aha-90_give-1-1,Aha-90_give-1,jaːkada,605,false,expert,,j - aː - - - k a - d a,false,expert
-Oho-90_give-1-1,Oho-90_give-1,jaːketi,605,false,expert,,j - aː - - - k e - t i,false,expert
+Dzawinai-90_give-1-1,Dzawinai-90_give-1,ɽia,608,false,expert,,ɽ i a - - - -,false,expert
+Kowaidakenai-90_give-1-1,Kowaidakenai-90_give-1,ɽiaka,608,false,expert,,ɽ i a - - k a,false,expert
+Tariana-90_give-1-1,Tariana-90_give-1,ɾianʊka,608,false,expert,,ɾ i a n ʊ k a,false,expert
+Aha-90_give-1-1,Aha-90_give-1,jaːkada,605,false,expert,,j - aː k a - d a,false,expert
+Oho-90_give-1-1,Oho-90_give-1,jaːketi,605,false,expert,,j - aː k e - t i,false,expert
 Werekena-68_afraid-1-1,Werekena-68_afraid-1,akunɛti,17,false,expert,,a k u n ɛ t i,false,expert
 Kowaidakenai-68_afraid-1-1,Kowaidakenai-68_afraid-1,kajwaka,16,false,expert,,k a j w a k a - - - -,false,expert
 Tariana-68_afraid-1-1,Tariana-68_afraid-1,kaɾumanuka,16,false,expert,,k a - ɾ u m a n u k a,false,expert
@@ -178,13 +178,13 @@ Moliwene-68_afraid-1-1,Moliwene-68_afraid-1,nuhioka,11,false,expert,,n u h i o k
 Hohoodene-68_afraid-1-1,Hohoodene-68_afraid-1,nuhiokawa,11,false,expert,,n u h i o k a w a,false,expert
 Mauliene-68_afraid-1-1,Mauliene-68_afraid-1,nuhiowa,11,false,expert,,n u h i o - - w a,false,expert
 Werekena-239_year-1-1,Werekena-239_year-1,amusiɐ̃,121,false,expert,,a m u s i ɐ̃,false,expert
-Hohoodene-239_year-1-1,Hohoodene-239_year-1,hamoɽi,120,false,expert,,- - - - - - h a m o ɽ i,false,expert
-Waliperi-239_year-1-1,Waliperi-239_year-1,hamoɽi,120,false,expert,,- - - - - - h a m o ɽ i,false,expert
-Dzawinai-239_year-1-1,Dzawinai-239_year-1,hamuɽi,120,false,expert,,- - - - - - h a m u ɽ i,false,expert
+Hohoodene-239_year-1-1,Hohoodene-239_year-1,hamoɽi,120,false,expert,,- - - - - h a m o ɽ i,false,expert
+Waliperi-239_year-1-1,Waliperi-239_year-1,hamoɽi,120,false,expert,,- - - - - h a m o ɽ i,false,expert
+Dzawinai-239_year-1-1,Dzawinai-239_year-1,hamuɽi,120,false,expert,,- - - - - h a m u ɽ i,false,expert
 Tariana-239_year-1-1,Tariana-239_year-1,kãmũĩ,1931,false,expert,,k ã m ũ ĩ,false,expert
 Ehe-239_year-1-1,Ehe-239_year-1,paːda año,1922,false,expert,,p aː d a # a ɲ o,false,expert
 Oho-239_year-1-1,Oho-239_year-1,pada aːño,1922,false,expert,,p a d a # aː ɲ o,false,expert
-Aha-239_year-1-1,Aha-239_year-1,pada hamoli,120,false,expert,,p a d a # - h a m o l i,false,expert
+Aha-239_year-1-1,Aha-239_year-1,pada hamoli,120,false,expert,,p a d a # h a m o l i,false,expert
 Mauliene-239_year-1-1,Mauliene-239_year-1,pawaɽia,1927,false,expert,,p a w a ɽ i a,false,expert
 Kowaidakenai-239_year-1-1,Kowaidakenai-239_year-1,waɽipeɽi,1925,false,expert,,w a ɽ i p e ɽ i,false,expert
 Werekena-28_bird-1-1,Werekena-28_bird-1,amutʃitihɐ̃,137,false,expert,,a m u tʃ i t i h ɐ̃,false,expert
@@ -196,13 +196,13 @@ Mauliene-28_bird-1-1,Mauliene-28_bird-1,kepiʐeni,126,false,expert,,k e p i ʐ e
 Dzawinai-28_bird-1-1,Dzawinai-28_bird-1,kepiʐeni,126,false,expert,,k e p i ʐ e - n i,false,expert
 Kowaidakenai-28_bird-1-1,Kowaidakenai-28_bird-1,tike,127,false,expert,,t i k e,false,expert
 Ehe-28_bird-1-1,Ehe-28_bird-1,tsiːka,127,false,expert,,ts iː k a,false,expert
-Aha-28_bird-1-1,Aha-28_bird-1,wiphiaro,12,false,expert,,w - i pʰ i a ɾ o,false,expert
+Aha-28_bird-1-1,Aha-28_bird-1,wiphiaro,12,false,expert,,w i pʰ i a ɾ o,false,expert
 Oho-28_bird-1-1,Oho-28_bird-1,jaːrakape,134,false,expert,,j aː ɾ a k a p e,false,expert
 Werekena-54_dirty-1-1,Werekena-54_dirty-1,anajboda,341,false,expert,,a n a j b o d a,false,expert
 Oho-54_dirty-1-1,Oho-54_dirty-1,dohenaːdale,333,false,expert,,d o h e n aː d a l e,false,expert
 Ehe-54_dirty-1-1,Ehe-54_dirty-1,duenʰa,333,false,expert,,d u - e nʰ a - - - -,false,expert
 Hohoodene-54_dirty-1-1,Hohoodene-54_dirty-1,duhɛnaːdɛ,333,false,expert,,d u h ɛ n aː d ɛ - -,false,expert
-Waliperi-54_dirty-1-1,Waliperi-54_dirty-1,kaːpitadaɽi,337,false,expert,,k - aː p i t a d a ɽ i,false,expert
+Waliperi-54_dirty-1-1,Waliperi-54_dirty-1,kaːpitadaɽi,337,false,expert,,k aː p i t a d a ɽ i,false,expert
 Aha-54_dirty-1-1,Aha-54_dirty-1,maːtsidali,332,false,expert,,m aː ts i d a l i,false,expert
 Mauliene-54_dirty-1-1,Mauliene-54_dirty-1,nuhenakani,333,false,expert,,n u h e n a k a n i,false,expert
 Tariana-54_dirty-1-1,Tariana-54_dirty-1,ɲupisɛhanupiteãma,340,false,expert,,ɲ u p i s ɛ h a n u p i t e ã m a,false,expert
@@ -215,11 +215,11 @@ Mauliene-160_right-1-1,Mauliene-160_right-1,nudzekema,1249,false,expert,,n u dz 
 Hohoodene-160_right-1-1,Hohoodene-160_right-1,padzɛkema,1249,false,expert,,p a dz ɛ k e m a - -,false,expert
 Werekena-195_straight-1-1,Werekena-195_straight-1,anɛpiɽi,1567,false,expert,,a n ɛ p i ɽ i,false,expert
 Ehe-195_straight-1-1,Ehe-195_straight-1,dzekeːma,1249,false,expert,,- - dz e k eː m a - -,false,expert
-Oho-195_straight-1-1,Oho-195_straight-1,madzakandale,20,false,expert,,m a - dz a k a n d a - - l e,false,expert
-Hohoodene-195_straight-1-1,Hohoodene-195_straight-1,madzakanʰĩdaɽi,20,false,expert,,m a - dz a k a nʰ - ĩ d a ɽ i,false,expert
-Mauliene-195_straight-1-1,Mauliene-195_straight-1,madzakani,20,false,expert,,m a - dz a k a n - i - - - -,false,expert
-Tariana-195_straight-1-1,Tariana-195_straight-1,majakaniː,20,false,expert,,m a - j a k a n - iː - - - -,false,expert
-Aha-195_straight-1-1,Aha-195_straight-1,majakani,20,false,expert,,m a - j a k a n - i - - - -,false,expert
+Oho-195_straight-1-1,Oho-195_straight-1,madzakandale,20,false,expert,,m a dz a k a n d a - - l e,false,expert
+Hohoodene-195_straight-1-1,Hohoodene-195_straight-1,madzakanʰĩdaɽi,20,false,expert,,m a dz a k a nʰ - ĩ d a ɽ i,false,expert
+Mauliene-195_straight-1-1,Mauliene-195_straight-1,madzakani,20,false,expert,,m a dz a k a n - i - - - -,false,expert
+Tariana-195_straight-1-1,Tariana-195_straight-1,majakaniː,20,false,expert,,m a j a k a n - iː - - - -,false,expert
+Aha-195_straight-1-1,Aha-195_straight-1,majakani,20,false,expert,,m a j a k a n - i - - - -,false,expert
 Kowaidakenai-195_straight-1-1,Kowaidakenai-195_straight-1,ɽiemaka,75,false,expert,,ɽ i e m a k a,false,expert
 Dzawinai-195_straight-1-1,Dzawinai-195_straight-1,ɽiemaka,75,false,expert,,ɽ i e m a k a,false,expert
 Moliwene-67_father-1-1,Moliwene-67_father-1,haniʐi,465,false,expert,,h a n i ʐ i,false,expert
@@ -231,14 +231,14 @@ Tariana-67_father-1-1,Tariana-67_father-1,pajka,471,false,expert,,p a j k a,fals
 Waliperi-148_one-1-1,Waliperi-148_one-1,apada,1179,false,expert,,- a p a - - d a - - - -,false,expert
 Ehe-148_one-1-1,Ehe-148_one-1,apadanali,1179,false,expert,,- a p a - - d a n a l i,false,expert
 Moliwene-148_one-1-1,Moliwene-148_one-1,apadata,1179,false,expert,,- a p a - - d a t a - -,false,expert
-Hohoodene-148_one-1-1,Hohoodene-148_one-1,apaita,1179,false,expert,,- a p a - - - i t a - -,false,expert
-Dzawinai-148_one-1-1,Dzawinai-148_one-1,hapajta,1179,false,expert,,h a p a - j t a - - - -,false,expert
+Hohoodene-148_one-1-1,Hohoodene-148_one-1,apaita,1179,false,expert,,- a p a - i t a - - - -,false,expert
+Dzawinai-148_one-1-1,Dzawinai-148_one-1,hapajta,1179,false,expert,,h a p a j - t a - - - -,false,expert
 Kowaidakenai-148_one-1-1,Kowaidakenai-148_one-1,hapeːpa,1179,false,expert,,h a p eː - - p a - - - -,false,expert
 Mauliene-148_one-1-1,Mauliene-148_one-1,padata,1179,false,expert,,- - p a - - d a t a - -,false,expert
 Aha-148_one-1-1,Aha-148_one-1,padatsa,1179,false,expert,,- - p a - - d a ts a - -,false,expert
 Oho-148_one-1-1,Oho-148_one-1,padatsa,1179,false,expert,,- - p a - - d a ts a - -,false,expert
 Werekena-148_one-1-1,Werekena-148_one-1,patʃɛɾo,1179,false,expert,,- - p a - - tʃ ɛ ɾ o - -,false,expert
-Tariana-148_one-1-1,Tariana-148_one-1,pəitetuki,1179,false,expert,,- - p ə i - t e t u k i,false,expert
+Tariana-148_one-1-1,Tariana-148_one-1,pəitetuki,1179,false,expert,,- - p ə - i t e t u k i,false,expert
 Werekena-188_smooth-1-1,Werekena-188_smooth-1,apitsili,1502,false,expert,,a p i ts i l i,false,expert
 Tariana-188_smooth-1-1,Tariana-188_smooth-1,ĩkesipeɾɪ,1494,false,expert,,ĩ k e s i p e ɾ ɪ,false,expert
 Ehe-188_smooth-1-1,Ehe-188_smooth-1,keːti,1494,false,expert,,- k eː - - t i - -,false,expert
@@ -255,13 +255,13 @@ Tariana-179_short-1-1,Tariana-179_short-1,mãdɔkadeuanipɛtupɛ,1678,false,expe
 Ehe-179_short-1-1,Ehe-179_short-1,madua,1678,false,expert,,m a - - - - d u - - - - a - - - - - -,false,expert
 Aha-179_short-1-1,Aha-179_short-1,medadali,1678,false,expert,,m e - - - - d - - - - - a - - d a l i,false,expert
 Werekena-139_narrow-1-1,Werekena-139_narrow-1,aɾɛpili,1403,false,expert,,a ɾ ɛ p i l i,false,expert
-Tariana-139_narrow-1-1,Tariana-139_narrow-1,hesakadewanʊtuki,1670,false,expert,,h e s a k a d e w a n - ʊ - - t u k i,false,expert
+Tariana-139_narrow-1-1,Tariana-139_narrow-1,hesakadewanʊtuki,1670,false,expert,,h e s a k a d e w a n - ʊ t u k i,false,expert
 Aha-139_narrow-1-1,Aha-139_narrow-1,medadali,1678,false,expert,,m e - - - - d - - - - - a - - d a l i,false,expert
-Hohoodene-139_narrow-1-1,Hohoodene-139_narrow-1,tsoːdaɽi,1670,false,expert,,- - - - - - ts oː - - - - - - - d a ɽ i,false,expert
-Oho-139_narrow-1-1,Oho-139_narrow-1,tsoːpeki,1670,false,expert,,- - - - - - ts oː - - p - e - - - - k i,false,expert
-Waliperi-139_narrow-1-1,Waliperi-139_narrow-1,tsoːpɛki,1670,false,expert,,- - - - - - ts oː - - p - ɛ - - - - k i,false,expert
-Mauliene-139_narrow-1-1,Mauliene-139_narrow-1,tsuːkatsani,1670,false,expert,,- - - - - - ts uː - - k - a - - ts a n i,false,expert
-Ehe-139_narrow-1-1,Ehe-139_narrow-1,tsuite,1670,false,expert,,- - - - - - ts u - - - - i - - t e - -,false,expert
+Hohoodene-139_narrow-1-1,Hohoodene-139_narrow-1,tsoːdaɽi,1670,false,expert,,- - - - - - ts oː - - - - - d a ɽ i,false,expert
+Oho-139_narrow-1-1,Oho-139_narrow-1,tsoːpeki,1670,false,expert,,- - - - - - ts oː - - p - e k i - -,false,expert
+Waliperi-139_narrow-1-1,Waliperi-139_narrow-1,tsoːpɛki,1670,false,expert,,- - - - - - ts oː - - p - ɛ k i - -,false,expert
+Mauliene-139_narrow-1-1,Mauliene-139_narrow-1,tsuːkatsani,1670,false,expert,,- - - - - - ts uː - - k - a ts a n i,false,expert
+Ehe-139_narrow-1-1,Ehe-139_narrow-1,tsuite,1670,false,expert,,- - - - - - ts u - - - - i t e - -,false,expert
 Werekena-93_herbgrass-1-1,Werekena-93_herbgrass-1,aɾipɛɾi,6,false,expert,,a ɾ i p ɛ ɾ i,false,expert
 Tariana-93_herbgrass-1-1,Tariana-93_herbgrass-1,kanapiɾi,760,false,expert,,k a n a p i ɾ i,false,expert
 Mauliene-93_herbgrass-1-1,Mauliene-93_herbgrass-1,kanapiʐi,760,false,expert,,k a n a p i ʐ i,false,expert
@@ -280,7 +280,7 @@ Hohoodene-229_white-1-1,Hohoodene-229_white-1,haɽɛdaɽi,1852,false,expert,,h a
 Waliperi-229_white-1-1,Waliperi-229_white-1,haɽɛdaɽi,1852,false,expert,,h a ɽ ɛ d a ɽ i - -,false,expert
 Tariana-229_white-1-1,Tariana-229_white-1,haɾɛmanʊ̃ka,1852,false,expert,,h a ɾ ɛ m a n ʊ̃ k a,false,expert
 Werekena-66_grease-1-1,Werekena-66_grease-1,asiːpa,650,false,expert,,a s iː p a,false,expert
-Moliwene-66_grease-1-1,Moliwene-66_grease-1,keːpɛdaɽi,639,false,expert,,- - - - k eː p ɛ d a ɽ i,false,expert
+Moliwene-66_grease-1-1,Moliwene-66_grease-1,keːpɛdaɽi,639,false,expert,,k eː p ɛ d a ɽ i,false,expert
 Tariana-66_grease-1-1,Tariana-66_grease-1,ketsiː,649,false,expert,,k e ts iː,false,expert
 Aha-66_grease-1-1,Aha-66_grease-1,liːti,638,false,expert,,l iː t i,false,expert
 Oho-66_grease-1-1,Oho-66_grease-1,liːti,638,false,expert,,l iː t i,false,expert
@@ -299,7 +299,7 @@ Mauliene-133_moon-1-1,Mauliene-133_moon-1,keːʐi,1579,false,expert,,k eː ʐ i,
 Dzawinai-133_moon-1-1,Dzawinai-133_moon-1,keːʐi,1579,false,expert,,k eː ʐ i,false,expert
 Waliperi-133_moon-1-1,Waliperi-133_moon-1,tʃɛːɾi,1579,false,expert,,tʃ ɛː ɾ i,false,expert
 Werekena-74_fire-1-1,Werekena-74_fire-1,asti,509,false,expert,,a s t i,false,expert
-Tariana-74_fire-1-1,Tariana-74_fire-1,itʃaua,508,false,expert,,i tʃ - a - u a,false,expert
+Tariana-74_fire-1-1,Tariana-74_fire-1,itʃaua,508,false,expert,,i tʃ a u a,false,expert
 Ehe-74_fire-1-1,Ehe-74_fire-1,tidze,503,false,expert,,t i dz e,false,expert
 Oho-74_fire-1-1,Oho-74_fire-1,tidze,503,false,expert,,t i dz e,false,expert
 Dzawinai-74_fire-1-1,Dzawinai-74_fire-1,tidze,503,false,expert,,t i dz e,false,expert
@@ -333,15 +333,15 @@ Tariana-108_hot-1-1,Tariana-108_hot-1,hamũmãwhã,809,false,expert,,h a m ũ m 
 Hohoodene-108_hot-1-1,Hohoodene-108_hot-1,hɐ̃mukani,809,false,expert,,h ɐ̃ m u k a n i,false,expert
 Waliperi-138_name-1-1,Waliperi-138_name-1,atʃiãɽi,1068,false,expert,,a tʃ i ã ɽ i,false,expert
 Werekena-138_name-1-1,Werekena-138_name-1,isina,1070,false,expert,,i s i n a,false,expert
-Aha-138_name-1-1,Aha-138_name-1,liːpitana,1059,false,expert,,l - iː p i t - a n a - - - - - -,false,expert
-Ehe-138_name-1-1,Ehe-138_name-1,lipitana,1059,false,expert,,l - i p i t - a n a - - - - - -,false,expert
-Mauliene-138_name-1-1,Mauliene-138_name-1,pepitana,1059,false,expert,,p - e p i t - a n a - - - - - -,false,expert
-Oho-138_name-1-1,Oho-138_name-1,piːpitana,1059,false,expert,,p - iː p i t - a n a - - - - - -,false,expert
-Kowaidakenai-138_name-1-1,Kowaidakenai-138_name-1,ɽiːpitana,1059,false,expert,,ɽ - iː p i t - a n a - - - - - -,false,expert
-Dzawinai-138_name-1-1,Dzawinai-138_name-1,ɽiːpitana,1059,false,expert,,ɽ - iː p i t - a n a - - - - - -,false,expert
-Moliwene-138_name-1-1,Moliwene-138_name-1,ɽiːpitɐna,1059,false,expert,,ɽ - iː p i t - ɐ n a - - - - - -,false,expert
-Hohoodene-138_name-1-1,Hohoodene-138_name-1,ɽiːpitɐna,1059,false,expert,,ɽ - iː p i t - ɐ n a - - - - - -,false,expert
-Tariana-138_name-1-1,Tariana-138_name-1,ɾipitanaianʊka,1059,false,expert,,ɾ - i p i t - a n a i a n ʊ k a,false,expert
+Aha-138_name-1-1,Aha-138_name-1,liːpitana,1059,false,expert,,l iː p i t a n a - - - - - -,false,expert
+Ehe-138_name-1-1,Ehe-138_name-1,lipitana,1059,false,expert,,l i p i t a n a - - - - - -,false,expert
+Mauliene-138_name-1-1,Mauliene-138_name-1,pepitana,1059,false,expert,,p e p i t a n a - - - - - -,false,expert
+Oho-138_name-1-1,Oho-138_name-1,piːpitana,1059,false,expert,,p iː p i t a n a - - - - - -,false,expert
+Kowaidakenai-138_name-1-1,Kowaidakenai-138_name-1,ɽiːpitana,1059,false,expert,,ɽ iː p i t a n a - - - - - -,false,expert
+Dzawinai-138_name-1-1,Dzawinai-138_name-1,ɽiːpitana,1059,false,expert,,ɽ iː p i t a n a - - - - - -,false,expert
+Moliwene-138_name-1-1,Moliwene-138_name-1,ɽiːpitɐna,1059,false,expert,,ɽ iː p i t ɐ n a - - - - - -,false,expert
+Hohoodene-138_name-1-1,Hohoodene-138_name-1,ɽiːpitɐna,1059,false,expert,,ɽ iː p i t ɐ n a - - - - - -,false,expert
+Tariana-138_name-1-1,Tariana-138_name-1,ɾipitanaianʊka,1059,false,expert,,ɾ i p i t a n a i a n ʊ k a,false,expert
 Tariana-101_hear-1-1,Tariana-101_hear-1,ãũhemãnipɛ,734,false,expert,,ã ũ h - e m ã n i p ɛ,false,expert
 Dzawinai-101_hear-1-1,Dzawinai-101_hear-1,hima,734,false,expert,,- - h - i m a - - - -,false,expert
 Kowaidakenai-101_hear-1-1,Kowaidakenai-101_hear-1,himaka,734,false,expert,,- - h - i m a k a - -,false,expert
@@ -351,7 +351,7 @@ Aha-101_hear-1-1,Aha-101_hear-1,himikada,734,false,expert,,- - h - i m i k a d a
 Waliperi-101_hear-1-1,Waliperi-101_hear-1,hjũmaka,734,false,expert,,- - h j ũ m a k a - -,false,expert
 Moliwene-101_hear-1-1,Moliwene-101_hear-1,iʰmɛ̃tsɯ,734,false,expert,,- - - - iʰ m ɛ̃ ts ɯ - -,false,expert
 Hohoodene-101_hear-1-1,Hohoodene-101_hear-1,wʰeːma,734,false,expert,,- - wʰ - eː m a - - - -,false,expert
-Mauliene-101_hear-1-1,Mauliene-101_hear-1,whiːmaka,734,false,expert,,- - wʰ - iː m a k a - -,false,expert
+Mauliene-101_hear-1-1,Mauliene-101_hear-1,whiːmaka,734,false,expert,,- - - wʰ iː m a k a - -,false,expert
 Aha-84_jungle-1-1,Aha-84_jungle-1,awakada,840,false,expert,,- a w a k a d a,false,expert
 Oho-84_jungle-1-1,Oho-84_jungle-1,nawakada,840,false,expert,,n a w a k a d a,false,expert
 Aha-136_mountain-1-1,Aha-136_mountain-1,awakada,1028,false,expert,,a w a k a d a,false,expert
@@ -387,24 +387,24 @@ Hohoodene-197_sun-1-1,Hohoodene-197_sun-1,kamoĩ,1580,false,expert,,k a m o ĩ,f
 Ehe-197_sun-1-1,Ehe-197_sun-1,kamui,1580,false,expert,,k a m u i,false,expert
 Tariana-197_sun-1-1,Tariana-197_sun-1,keːɾi,1579,false,expert,,k eː ɾ i,false,expert
 Werekena-197_sun-1-1,Werekena-197_sun-1,patʃiaɽɔ,1590,false,expert,,p a tʃ i a ɽ ɔ,false,expert
-Tariana-50_day-1-1,Tariana-50_day-1,ehkwapi,1445,false,expert,,e h - kʷ - a p i,false,expert
+Tariana-50_day-1-1,Tariana-50_day-1,ehkwapi,1445,false,expert,,- e h kʷ - a p i,false,expert
 Aha-50_day-1-1,Aha-50_day-1,haːlewiriko,296,false,expert,,h aː l e w i ɾ i k o,false,expert
-Mauliene-50_day-1-1,Mauliene-50_day-1,hekoapi,1445,false,expert,,- h e k o a p i,false,expert
-Ehe-50_day-1-1,Ehe-50_day-1,hekuapi,1445,false,expert,,- h e k u a p i,false,expert
-Oho-50_day-1-1,Oho-50_day-1,hekuapi,1445,false,expert,,- h e k u a p i,false,expert
-Moliwene-50_day-1-1,Moliwene-50_day-1,hɛkoapi,1445,false,expert,,- h ɛ k o a p i,false,expert
-Hohoodene-50_day-1-1,Hohoodene-50_day-1,hɛkoapi,1445,false,expert,,- h ɛ k o a p i,false,expert
-Waliperi-50_day-1-1,Waliperi-50_day-1,hɛkoapi,1445,false,expert,,- h ɛ k o a p i,false,expert
+Mauliene-50_day-1-1,Mauliene-50_day-1,hekoapi,1445,false,expert,,h e - k o a p i,false,expert
+Ehe-50_day-1-1,Ehe-50_day-1,hekuapi,1445,false,expert,,h e - k u a p i,false,expert
+Oho-50_day-1-1,Oho-50_day-1,hekuapi,1445,false,expert,,h e - k u a p i,false,expert
+Moliwene-50_day-1-1,Moliwene-50_day-1,hɛkoapi,1445,false,expert,,h ɛ - k o a p i,false,expert
+Hohoodene-50_day-1-1,Hohoodene-50_day-1,hɛkoapi,1445,false,expert,,h ɛ - k o a p i,false,expert
+Waliperi-50_day-1-1,Waliperi-50_day-1,hɛkoapi,1445,false,expert,,h ɛ - k o a p i,false,expert
 Werekena-50_day-1-1,Werekena-50_day-1,pɛpusi,307,false,expert,,p ɛ p u s i,false,expert
-Aha-183_sky-1-1,Aha-183_sky-1,eːno,1440,false,expert,,- eː - n o - - - - - -,false,expert
-Oho-183_sky-1-1,Oho-183_sky-1,eːno,1440,false,expert,,- eː - n o - - - - - -,false,expert
-Waliperi-183_sky-1-1,Waliperi-183_sky-1,eːno,1440,false,expert,,- eː - n o - - - - - -,false,expert
-Werekena-183_sky-1-1,Werekena-183_sky-1,eːno,1440,false,expert,,- eː - n o - - - - - -,false,expert
-Ehe-183_sky-1-1,Ehe-183_sky-1,eːnoliku,1440,false,expert,,- eː - n o l i k u - -,false,expert
-Moliwene-183_sky-1-1,Moliwene-183_sky-1,eːnoɽikɔɽ̥ʰɛ,1440,false,expert,,- eː - n o ɽ i k ɔ ɽʰ ɛ,false,expert
-Mauliene-183_sky-1-1,Mauliene-183_sky-1,enoɽiko,1440,false,expert,,- e - n o ɽ i k o - -,false,expert
-Hohoodene-183_sky-1-1,Hohoodene-183_sky-1,ɛːɳo,1440,false,expert,,- ɛː - ɲ o - - - - - -,false,expert
-Tariana-183_sky-1-1,Tariana-183_sky-1,jenunĩ,1440,false,expert,,j e - n u - - n ĩ - -,false,expert
+Aha-183_sky-1-1,Aha-183_sky-1,eːno,1440,false,expert,,- eː n o - - - - - -,false,expert
+Oho-183_sky-1-1,Oho-183_sky-1,eːno,1440,false,expert,,- eː n o - - - - - -,false,expert
+Waliperi-183_sky-1-1,Waliperi-183_sky-1,eːno,1440,false,expert,,- eː n o - - - - - -,false,expert
+Werekena-183_sky-1-1,Werekena-183_sky-1,eːno,1440,false,expert,,- eː n o - - - - - -,false,expert
+Ehe-183_sky-1-1,Ehe-183_sky-1,eːnoliku,1440,false,expert,,- eː n o l i k u - -,false,expert
+Moliwene-183_sky-1-1,Moliwene-183_sky-1,eːnoɽikɔɽ̥ʰɛ,1440,false,expert,,- eː n o ɽ i k ɔ ɽʰ ɛ,false,expert
+Mauliene-183_sky-1-1,Mauliene-183_sky-1,enoɽiko,1440,false,expert,,- e n o ɽ i k o - -,false,expert
+Hohoodene-183_sky-1-1,Hohoodene-183_sky-1,ɛːɳo,1440,false,expert,,- ɛː ɲ o - - - - - -,false,expert
+Tariana-183_sky-1-1,Tariana-183_sky-1,jenunĩ,1440,false,expert,,j e n u - - n ĩ - -,false,expert
 Werekena-129_long-1-1,Werekena-129_long-1,baɾɛderi,933,false,expert,,b a ɾ ɛ d e ɾ i,false,expert
 Aha-129_long-1-1,Aha-129_long-1,halipanipha,923,false,expert,,h a l i p a n i pʰ a,false,expert
 Hohoodene-129_long-1-1,Hohoodene-129_long-1,hanipadaɽi,923,false,expert,,h a n i p a d a ɽ i,false,expert
@@ -434,12 +434,12 @@ Werekena-87_full-1-1,Werekena-87_full-1,pɛɾumiaɾi,597,false,expert,,p ɛ ɾ u
 Tariana-87_full-1-1,Tariana-87_full-1,setsamanukaɾia,596,false,expert,,s e ts a m a n u k a ɾ i a,false,expert
 Werekena-141_near-1-1,Werekena-141_near-1,buɛhə,1094,false,expert,,b u ɛ h ə,false,expert
 Tariana-141_near-1-1,Tariana-141_near-1,kidalipatuki,1093,false,expert,,k i d a l i p a t u k i,false,expert
-Oho-141_near-1-1,Oho-141_near-1,tsoːmetsa,1670,false,expert,,- - - - - - ts oː - - m - e - - ts a - -,false,expert
-Aha-141_near-1-1,Aha-141_near-1,tsoːmitsa,1670,false,expert,,- - - - - - ts oː - - m - i - - ts a - -,false,expert
-Ehe-141_near-1-1,Ehe-141_near-1,tsuːmetsa,1670,false,expert,,- - - - - - ts uː - - m - e - - ts a - -,false,expert
-Mauliene-141_near-1-1,Mauliene-141_near-1,tsuːmetsa,1670,false,expert,,- - - - - - ts uː - - m - e - - ts a - -,false,expert
-Hohoodene-141_near-1-1,Hohoodene-141_near-1,tsuːmɛtsa,1670,false,expert,,- - - - - - ts uː - - m - ɛ - - ts a - -,false,expert
-Waliperi-141_near-1-1,Waliperi-141_near-1,tsuːnɛtsoa,1670,false,expert,,- - - - - - ts uː - - n - ɛ - - ts o - a,false,expert
+Oho-141_near-1-1,Oho-141_near-1,tsoːmetsa,1670,false,expert,,- - - - - - ts oː - - m - e ts a - -,false,expert
+Aha-141_near-1-1,Aha-141_near-1,tsoːmitsa,1670,false,expert,,- - - - - - ts oː - - m - i ts a - -,false,expert
+Ehe-141_near-1-1,Ehe-141_near-1,tsuːmetsa,1670,false,expert,,- - - - - - ts uː - - m - e ts a - -,false,expert
+Mauliene-141_near-1-1,Mauliene-141_near-1,tsuːmetsa,1670,false,expert,,- - - - - - ts uː - - m - e ts a - -,false,expert
+Hohoodene-141_near-1-1,Hohoodene-141_near-1,tsuːmɛtsa,1670,false,expert,,- - - - - - ts uː - - m - ɛ ts a - -,false,expert
+Waliperi-141_near-1-1,Waliperi-141_near-1,tsuːnɛtsoa,1670,false,expert,,- - - - - - ts uː - - n - ɛ ts o - a,false,expert
 Werekena-228_where-1-1,Werekena-228_where-1,daːti,1839,false,expert,,d aː t i,false,expert
 Waliperi-228_where-1-1,Waliperi-228_where-1,kahɛ,1833,false,expert,,k a h ɛ - - - -,false,expert
 Moliwene-228_where-1-1,Moliwene-228_where-1,kahɛgɐ,1833,false,expert,,k a h ɛ g ɐ - -,false,expert
@@ -449,15 +449,15 @@ Hohoodene-228_where-1-1,Hohoodene-228_where-1,kaɽɛaha,1833,false,expert,,k a �
 Kowaidakenai-228_where-1-1,Kowaidakenai-228_where-1,kaɽie,1833,false,expert,,k a ɽ i - e - -,false,expert
 Mauliene-167_round-1-1,Mauliene-167_round-1,dabuhekani,1305,false,expert,,d a b u h e k a n i,false,expert
 Dzawinai-167_round-1-1,Dzawinai-167_round-1,jabuɽhedaɽi,1305,false,expert,,j a b u ɽʰ e d a ɽ i,false,expert
-Hohoodene-167_round-1-1,Hohoodene-167_round-1,madzakanʰĩdaɽi,20,false,expert,,m a - dz a k a nʰ - ĩ d a ɽ i,false,expert
-Waliperi-167_round-1-1,Waliperi-167_round-1,madzakanʰĩdaɽi,20,false,expert,,m a - dz a k a nʰ - ĩ d a ɽ i,false,expert
+Hohoodene-167_round-1-1,Hohoodene-167_round-1,madzakanʰĩdaɽi,20,false,expert,,m a dz a k a nʰ - ĩ d a ɽ i,false,expert
+Waliperi-167_round-1-1,Waliperi-167_round-1,madzakanʰĩdaɽi,20,false,expert,,m a dz a k a nʰ - ĩ d a ɽ i,false,expert
 Tariana-167_round-1-1,Tariana-167_round-1,mãkadatukinʊka,71,false,expert,,m ã k a d a t u k i n ʊ k a,false,expert
 Moliwene-167_round-1-1,Moliwene-167_round-1,tʃikɛʐɐnɛ,22,false,expert,,tʃ i k ɛ ʐ ɐ n ɛ,false,expert
 Werekena-167_round-1-1,Werekena-167_round-1,tʃiɾeɽi,1304,false,expert,,tʃ i ɾ e ɽ i,false,expert
 Kowaidakenai-167_round-1-1,Kowaidakenai-167_round-1,weːmaka,75,false,expert,,w - eː m a k a,false,expert
 Aha-24_behind-1-1,Aha-24_behind-1,danʰite,93,false,expert,,d a nʰ i t e,false,expert
 Oho-24_behind-1-1,Oho-24_behind-1,litamale,96,false,expert,,l i t a m a l e,false,expert
-Ehe-24_behind-1-1,Ehe-24_behind-1,nuapuante,94,false,expert,,n u a p u - a n t e,false,expert
+Ehe-24_behind-1-1,Ehe-24_behind-1,nuapuante,94,false,expert,,n u a p u a n t e,false,expert
 Aha-12_afternoon-1-1,Aha-12_afternoon-1,deːpina,1118,false,expert,,d eː p i n a - -,false,expert
 Ehe-12_afternoon-1-1,Ehe-12_afternoon-1,deːpina,1118,false,expert,,d eː p i n a - -,false,expert
 Oho-12_afternoon-1-1,Oho-12_afternoon-1,deːpina,1118,false,expert,,d eː p i n a - -,false,expert
@@ -465,8 +465,8 @@ Ehe-1_grate-1-1,Ehe-1_grate-1,daitaketi,630,false,expert,,- d a i t a k e t i,fa
 Aha-1_grate-1-1,Aha-1_grate-1,idaitakada,630,false,expert,,i d a i t a k a d a,false,expert
 Oho-1_grate-1-1,Oho-1_grate-1,idaitaketi,630,false,expert,,i d a i t a k e t i,false,expert
 Tariana-1_grate-1-1,Tariana-1_grate-1,pakʰakənĩpɛ,636,false,expert,,p a kʰ a k ə n ĩ p ɛ,false,expert
-Dzawinai-1_grate-1-1,Dzawinai-1_grate-1,phieʐita,632,false,expert,,pʰ i e ʐ i t a - - - -,false,expert
-Kowaidakenai-1_grate-1-1,Kowaidakenai-1_grate-1,phiɽike,632,false,expert,,pʰ - i ɽ i - - k e - -,false,expert
+Dzawinai-1_grate-1-1,Dzawinai-1_grate-1,phieʐita,632,false,expert,,pʰ i - - e ʐ i t a,false,expert
+Kowaidakenai-1_grate-1-1,Kowaidakenai-1_grate-1,phiɽike,632,false,expert,,pʰ i ɽ i - k e - -,false,expert
 Werekena-1_grate-1-1,Werekena-1_grate-1,piakaɾa,637,false,expert,,p i a k a ɾ a,false,expert
 Moliwene-49_dark-1-1,Moliwene-49_dark-1,dɛːpiti,1118,false,expert,,d ɛː p i t i - -,false,expert
 Tariana-49_dark-1-1,Tariana-49_dark-1,kadaːwani,290,false,expert,,k a d aː w a - - - - n i,false,expert
@@ -534,8 +534,8 @@ Oho-116_jaguar-1-1,Oho-116_jaguar-1,dzaːwi,839,false,expert,,dz aː w i,false,e
 Ehe-116_jaguar-1-1,Ehe-116_jaguar-1,dzawi,839,false,expert,,dz a w i,false,expert
 Aha-116_jaguar-1-1,Aha-116_jaguar-1,jaːwi,838,false,expert,,j aː w i,false,expert
 Moliwene-41_cloud-1-1,Moliwene-41_cloud-1,dzadawaka,234,false,expert,,- dz a d a w a k a,false,expert
-Waliperi-41_cloud-1-1,Waliperi-41_cloud-1,enutenɐ̃,1440,false,expert,,- e - n u t e n ɐ̃ - -,false,expert
-Hohoodene-41_cloud-1-1,Hohoodene-41_cloud-1,ɛnutona,1440,false,expert,,- ɛ - n u t o n a - -,false,expert
+Waliperi-41_cloud-1-1,Waliperi-41_cloud-1,enutenɐ̃,1440,false,expert,,- e n u t e n ɐ̃ - -,false,expert
+Hohoodene-41_cloud-1-1,Hohoodene-41_cloud-1,ɛnutona,1440,false,expert,,- ɛ n u t o n a - -,false,expert
 Aha-41_cloud-1-1,Aha-41_cloud-1,iːja,234,false,expert,,iː j - - - - - - a,false,expert
 Dzawinai-41_cloud-1-1,Dzawinai-41_cloud-1,idzadaaka,234,false,expert,,i dz a d aː - - k a,false,expert
 Oho-41_cloud-1-1,Oho-41_cloud-1,idzadaoka,234,false,expert,,i dz a d a - o k a,false,expert
@@ -557,21 +557,21 @@ Werekena-218_two-1-1,Werekena-218_two-1,tonaba,1753,false,expert,,t o n a b a,fa
 Aha-218_two-1-1,Aha-218_two-1,jamada,1743,false,expert,,j a - m a - d a,false,expert
 Kowaidakenai-46_correct-1-1,Kowaidakenai-46_correct-1,dzekemati,1249,false,expert,,- - dz e k e m a t i,false,expert
 Oho-46_correct-1-1,Oho-46_correct-1,hapeːdale,1253,false,expert,,h a p eː d a l e,false,expert
-Mauliene-46_correct-1-1,Mauliene-46_correct-1,madzakani,20,false,expert,,m a - dz a k a n - i - - - -,false,expert
-Hohoodene-46_correct-1-1,Hohoodene-46_correct-1,madzakɐni,20,false,expert,,m a - dz a k ɐ n - i - - - -,false,expert
+Mauliene-46_correct-1-1,Mauliene-46_correct-1,madzakani,20,false,expert,,m a dz a k a n - i - - - -,false,expert
+Hohoodene-46_correct-1-1,Hohoodene-46_correct-1,madzakɐni,20,false,expert,,m a dz a k ɐ n - i - - - -,false,expert
 Tariana-46_correct-1-1,Tariana-46_correct-1,masiakani,627,false,expert,,m a s i a k a n i - -,false,expert
 Ehe-46_correct-1-1,Ehe-46_correct-1,matsiakhai,627,false,expert,,m a ts i a kʰ a - i - -,false,expert
 Aha-46_correct-1-1,Aha-46_correct-1,matsiani,627,false,expert,,m a ts i a n - - i - -,false,expert
 Dzawinai-46_correct-1-1,Dzawinai-46_correct-1,ɽudzekema,1249,false,expert,,ɽ u dz e k e m a - -,false,expert
-Mauliene-11_above-1-1,Mauliene-11_above-1,dzenoʐe,3,false,expert,,- dz - e n o - - - - ʐ e,false,expert
-Tariana-11_above-1-1,Tariana-11_above-1,ĩhienunisɛ,3,false,expert,,ĩ h i e n u - - n i s ɛ,false,expert
+Mauliene-11_above-1-1,Mauliene-11_above-1,dzenoʐe,3,false,expert,,- dz - e n o - - ʐ e,false,expert
+Tariana-11_above-1-1,Tariana-11_above-1,ĩhienunisɛ,3,false,expert,,ĩ h i e n u n i s ɛ,false,expert
 Aha-11_above-1-1,Aha-11_above-1,lieːkuete,1,false,expert,,l i eː k u e t e,false,expert
 Oho-11_above-1-1,Oho-11_above-1,liekoana,1,false,expert,,l i e k o a n a,false,expert
 Ehe-11_above-1-1,Ehe-11_above-1,linako,2,false,expert,,l i n a k o,false,expert
 Werekena-11_above-1-1,Werekena-11_above-1,niwaba,10,false,expert,,n i w a b a,false,expert
 Dzawinai-11_above-1-1,Dzawinai-11_above-1,ɽiːka,4,false,expert,,ɽ iː k a - -,false,expert
 Kowaidakenai-11_above-1-1,Kowaidakenai-11_above-1,ɽiːkahe,4,false,expert,,ɽ iː k a h e,false,expert
-Hohoodene-11_above-1-1,Hohoodene-11_above-1,tsɛnonisɛ,3,false,expert,,- ts - ɛ n o - - n i s ɛ,false,expert
+Hohoodene-11_above-1-1,Hohoodene-11_above-1,tsɛnonisɛ,3,false,expert,,- ts - ɛ n o n i s ɛ,false,expert
 Ehe-193_standing-1-1,Ehe-193_standing-1,eːmaketi,1539,false,expert,,- - eː m a k e - t i,false,expert
 Aha-193_standing-1-1,Aha-193_standing-1,jeːmakaita,1539,false,expert,,j - eː m a k a i t a,false,expert
 Oho-193_standing-1-1,Oho-193_standing-1,jeːmakete,1539,false,expert,,j - eː m a k e - t e,false,expert
@@ -580,8 +580,8 @@ Mauliene-193_standing-1-1,Mauliene-193_standing-1,nuémakawa,1539,false,expert,,
 Hohoodene-193_standing-1-1,Hohoodene-193_standing-1,pueːma,1539,false,expert,,p u eː m a - - - - -,false,expert
 Waliperi-193_standing-1-1,Waliperi-193_standing-1,ɽiemaka,1539,false,expert,,ɽ i e m a k a - - -,false,expert
 Werekena-193_standing-1-1,Werekena-193_standing-1,teatʃia,1544,false,expert,,t e a tʃ i a,false,expert
-Dzawinai-94_green-1-1,Dzawinai-94_green-1,eːmidaɽika,652,false,expert,,eː m i d a ɽ i k a -,false,expert
-Moliwene-94_green-1-1,Moliwene-94_green-1,emĩdaɽi,652,false,expert,,e m ĩ d a ɽ i - - -,false,expert
+Dzawinai-94_green-1-1,Dzawinai-94_green-1,eːmidaɽika,652,false,expert,,eː m i d a ɽ i k a,false,expert
+Moliwene-94_green-1-1,Moliwene-94_green-1,emĩdaɽi,652,false,expert,,e m ĩ d a ɽ i - -,false,expert
 Mauliene-94_green-1-1,Mauliene-94_green-1,emikatoani,658,false,expert,,e m i k a t o a n i,false,expert
 Oho-94_green-1-1,Oho-94_green-1,hipoledale,651,false,expert,,h i p o l - e d a l e - -,false,expert
 Aha-94_green-1-1,Aha-94_green-1,hipoliadali,651,false,expert,,h i p o l i a d a l i - -,false,expert
@@ -605,16 +605,16 @@ Werekena-240_yellow-1-1,Werekena-240_yellow-1,tɛwaɽi,1932,false,expert,,t ɛ w
 Ehe-241_yes-1-1,Ehe-241_yes-1,ehe,1943,false,expert,,e h e,false,expert
 Aha-241_yes-1-1,Aha-241_yes-1,hoː,1943,false,expert,,- h oː,false,expert
 Oho-241_yes-1-1,Oho-241_yes-1,oho,1943,false,expert,,o h o,false,expert
-Ehe-186_smell-1-1,Ehe-186_smell-1,emiaketi,1481,false,expert,,- - - e m i - a k e t i,false,expert
-Aha-186_smell-1-1,Aha-186_smell-1,imiakada,1481,false,expert,,- - - i m i - a k a d a,false,expert
-Oho-186_smell-1-1,Oho-186_smell-1,jeniaketi,1481,false,expert,,j - - e n i - a k e t i,false,expert
-Tariana-186_smell-1-1,Tariana-186_smell-1,neimiãnʊka,1481,false,expert,,n e - i m i - ã n ʊ k a,false,expert
-Mauliene-186_smell-1-1,Mauliene-186_smell-1,nuemiaka,1481,false,expert,,n u - e m i - a k a - -,false,expert
-Hohoodene-186_smell-1-1,Hohoodene-186_smell-1,nũemĩaka,1481,false,expert,,n ũ - e m ĩ - a k a - -,false,expert
-Moliwene-186_smell-1-1,Moliwene-186_smell-1,nuniaka,1481,false,expert,,n u - - n i - a k a - -,false,expert
-Werekena-186_smell-1-1,Werekena-186_smell-1,pisimɛta,1481,false,expert,,p i s i m ɛ - - - - t a,false,expert
-Dzawinai-186_smell-1-1,Dzawinai-186_smell-1,ɽiemjaka,1481,false,expert,,ɽ i - e m - j a k a - -,false,expert
-Kowaidakenai-186_smell-1-1,Kowaidakenai-186_smell-1,ɽiemjakawa,1481,false,expert,,ɽ i - e m - j a k a w a,false,expert
+Ehe-186_smell-1-1,Ehe-186_smell-1,emiaketi,1481,false,expert,,- - - e m - i a k e t i,false,expert
+Aha-186_smell-1-1,Aha-186_smell-1,imiakada,1481,false,expert,,- - - i m - i a k a d a,false,expert
+Oho-186_smell-1-1,Oho-186_smell-1,jeniaketi,1481,false,expert,,j - - e n - i a k e t i,false,expert
+Tariana-186_smell-1-1,Tariana-186_smell-1,neimiãnʊka,1481,false,expert,,n e - i m - i ã n ʊ k a,false,expert
+Mauliene-186_smell-1-1,Mauliene-186_smell-1,nuemiaka,1481,false,expert,,n u - e m - i a k a - -,false,expert
+Hohoodene-186_smell-1-1,Hohoodene-186_smell-1,nũemĩaka,1481,false,expert,,n ũ - e m - ĩ a k a - -,false,expert
+Moliwene-186_smell-1-1,Moliwene-186_smell-1,nuniaka,1481,false,expert,,n u - - n - i a k a - -,false,expert
+Werekena-186_smell-1-1,Werekena-186_smell-1,pisimɛta,1481,false,expert,,p i s i m - ɛ - - - t a,false,expert
+Dzawinai-186_smell-1-1,Dzawinai-186_smell-1,ɽiemjaka,1481,false,expert,,ɽ i - e m j - a k a - -,false,expert
+Kowaidakenai-186_smell-1-1,Kowaidakenai-186_smell-1,ɽiemjakawa,1481,false,expert,,ɽ i - e m j - a k a w a,false,expert
 Kowaidakenai-150_path-1-1,Kowaidakenai-150_path-1,enipu,1181,false,expert,,- e n i p u,false,expert
 Tariana-150_path-1-1,Tariana-150_path-1,hinipu,1181,false,expert,,h i n i p u,false,expert
 Hohoodene-150_path-1-1,Hohoodene-150_path-1,iːnipo,1181,false,expert,,- iː n i p o,false,expert
@@ -631,12 +631,12 @@ Tariana-230_who-1-1,Tariana-230_who-1,hĩː,1863,false,expert,,h ĩː,false,expe
 Moliwene-230_who-1-1,Moliwene-230_who-1,koaka,1856,false,expert,,k o a k a - - - - -,false,expert
 Mauliene-230_who-1-1,Mauliene-230_who-1,koaka,1856,false,expert,,k o a k a - - - - -,false,expert
 Oho-230_who-1-1,Oho-230_who-1,koaka,1856,false,expert,,k o a k a - - - - -,false,expert
-Waliperi-230_who-1-1,Waliperi-230_who-1,koakeːna,1856,false,expert,,k o a k eː n - - - a,false,expert
-Hohoodene-230_who-1-1,Hohoodene-230_who-1,koamɛɽita,1856,false,expert,,k o a m ɛ ɽ - i t a,false,expert
+Waliperi-230_who-1-1,Waliperi-230_who-1,koakeːna,1856,false,expert,,k o a k eː - - - n a,false,expert
+Hohoodene-230_who-1-1,Hohoodene-230_who-1,koamɛɽita,1856,false,expert,,k o a m ɛ - ɽ i t a,false,expert
 Ehe-230_who-1-1,Ehe-230_who-1,kuakahlia,1856,false,expert,,k u a k a h l i - a,false,expert
 Aha-230_who-1-1,Aha-230_who-1,kuka,1856,false,expert,,k u - k a - - - - -,false,expert
 Kowaidakenai-230_who-1-1,Kowaidakenai-230_who-1,kwaẽ,1856,false,expert,,kʷ a ẽ - - - - - - -,false,expert
-Dzawinai-230_who-1-1,Dzawinai-230_who-1,kwamelita,1856,false,expert,,kʷ a - m e l - i t a,false,expert
+Dzawinai-230_who-1-1,Dzawinai-230_who-1,kwamelita,1856,false,expert,,kʷ a - m e - l i t a,false,expert
 Werekena-202_that-1-1,Werekena-202_that-1,ɛtahɐ̃,1632,false,expert,,- - - - - - - - ɛ t a h ɐ̃,false,expert
 Tariana-202_that-1-1,Tariana-202_that-1,hãɸitɛ,1633,false,expert,,- - h ã ɸ i t ɛ - - - - -,false,expert
 Hohoodene-202_that-1-1,Hohoodene-202_that-1,hia,1698,false,expert,,- h i a,false,expert
@@ -675,17 +675,17 @@ Hohoodene-80_flower-1-1,Hohoodene-80_flower-1,ɽiːwi,530,false,expert,,ɽ iː w
 Waliperi-80_flower-1-1,Waliperi-80_flower-1,ɽiːwi,530,false,expert,,ɽ iː w i,false,expert
 Tariana-80_flower-1-1,Tariana-80_flower-1,ɾihi,530,false,expert,,ɾ i h i,false,expert
 Ehe-35_boychild-1-1,Ehe-35_boychild-1,haːpe,602,false,expert,,h aː p e - -,false,expert
-Hohoodene-35_boychild-1-1,Hohoodene-35_boychild-1,ieːnipɛʈi,601,false,expert,,- i eː n i p ɛ t i,false,expert
-Waliperi-35_boychild-1-1,Waliperi-35_boychild-1,jenipɛʈi,601,false,expert,,j - e n i p ɛ t i,false,expert
-Moliwene-35_boychild-1-1,Moliwene-35_boychild-1,kɛːpɛʈi,601,false,expert,,- - - k ɛː p ɛ t i,false,expert
+Hohoodene-35_boychild-1-1,Hohoodene-35_boychild-1,ieːnipɛʈi,601,false,expert,,i - eː n i - p ɛ t i,false,expert
+Waliperi-35_boychild-1-1,Waliperi-35_boychild-1,jenipɛʈi,601,false,expert,,- j e n i - p ɛ t i,false,expert
+Moliwene-35_boychild-1-1,Moliwene-35_boychild-1,kɛːpɛʈi,601,false,expert,,- - - k ɛː - p ɛ t i,false,expert
 Werekena-35_boychild-1-1,Werekena-35_boychild-1,wiɾubɛɽo,204,false,expert,,w i ɾ u b ɛ ɽ o,false,expert
-Aha-35_boychild-1-1,Aha-35_boychild-1,jempeti,601,false,expert,,j - e m - p e t i,false,expert
-Mauliene-35_boychild-1-1,Mauliene-35_boychild-1,jempeti,601,false,expert,,j - e m - p e t i,false,expert
-Oho-35_boychild-1-1,Oho-35_boychild-1,jempeti,601,false,expert,,j - e m - p e t i,false,expert
+Aha-35_boychild-1-1,Aha-35_boychild-1,jempeti,601,false,expert,,- - - j e m p e t i,false,expert
+Mauliene-35_boychild-1-1,Mauliene-35_boychild-1,jempeti,601,false,expert,,- - - j e m p e t i,false,expert
+Oho-35_boychild-1-1,Oho-35_boychild-1,jempeti,601,false,expert,,- - - j e m p e t i,false,expert
 Ehe-89_girl-1-1,Ehe-89_girl-1,haːpeni,602,false,expert,,h aː p e n i,false,expert
 Oho-89_girl-1-1,Oho-89_girl-1,iːnaroeni,604,false,expert,,iː n a ɾ o e n i,false,expert
-Aha-89_girl-1-1,Aha-89_girl-1,jempeti,601,false,expert,,j - e m - p e t i,false,expert
-Hohoodene-118_knee-1-1,Hohoodene-118_knee-1,haːʃi,54,false,expert,,h - aː ʃ i - - - -,false,expert
+Aha-89_girl-1-1,Aha-89_girl-1,jempeti,601,false,expert,,- - - j e m p e t i,false,expert
+Hohoodene-118_knee-1-1,Hohoodene-118_knee-1,haːʃi,54,false,expert,,h aː - ʃ i - - - -,false,expert
 Dzawinai-118_knee-1-1,Dzawinai-118_knee-1,hiuʃi,54,false,expert,,h i u ʃ i - - - -,false,expert
 Kowaidakenai-118_knee-1-1,Kowaidakenai-118_knee-1,nuːʃi,54,false,expert,,n - uː ʃ i - - - -,false,expert
 Werekena-118_knee-1-1,Werekena-118_knee-1,nukwaɾitaɽe,860,false,expert,,n u kʷ a ɾ i t a ɽ e,false,expert
@@ -693,15 +693,15 @@ Mauliene-118_knee-1-1,Mauliene-118_knee-1,nusi,54,false,expert,,n - u s i - - - 
 Moliwene-118_knee-1-1,Moliwene-118_knee-1,ɽ̥ʰioʐi,54,false,expert,,ɽʰ i o ʐ i - - - -,false,expert
 Waliperi-118_knee-1-1,Waliperi-118_knee-1,ɽiuʃuatʰe,54,false,expert,,ɽ i u ʃ u - a tʰ e,false,expert
 Tariana-118_knee-1-1,Tariana-118_knee-1,thusisida,54,false,expert,,tʰ - u s i s i d a,false,expert
-Moliwene-135_mother-1-1,Moliwene-135_mother-1,haɖoa,1027,false,expert,,h a d - o - - - a - - - - - - - -,false,expert
-Waliperi-135_mother-1-1,Waliperi-135_mother-1,hɐ̃doa,1027,false,expert,,h ɐ̃ d - o - - - a - - - - - - - -,false,expert
+Moliwene-135_mother-1-1,Moliwene-135_mother-1,haɖoa,1027,false,expert,,- - h a d o - a - - - - - - - -,false,expert
+Waliperi-135_mother-1-1,Waliperi-135_mother-1,hɐ̃doa,1027,false,expert,,- - h ɐ̃ d o - a - - - - - - - -,false,expert
 Tariana-135_mother-1-1,Tariana-135_mother-1,nãːkã,1026,false,expert,,n ãː k ã,false,expert
-Mauliene-135_mother-1-1,Mauliene-135_mother-1,nʰudoa,1027,false,expert,,nʰ u d - o - - - a - - - - - - - -,false,expert
-Hohoodene-135_mother-1-1,Hohoodene-135_mother-1,nʰuɖoa,1027,false,expert,,nʰ u d - o - - - a - - - - - - - -,false,expert
-Oho-135_mother-1-1,Oho-135_mother-1,nodoa,1027,false,expert,,n o d - o - - - a - - - - - - - -,false,expert
-Aha-135_mother-1-1,Aha-135_mother-1,nodua doati,1027,false,expert,,n o d - u - - - a - - # d o a t i,false,expert
-Ehe-135_mother-1-1,Ehe-135_mother-1,nuːdua,1027,false,expert,,n uː d - u - - - a - - - - - - - -,false,expert
-Werekena-135_mother-1-1,Werekena-135_mother-1,nusoɾowami,1027,false,expert,,n u s - o ɾ o w a m i - - - - - -,false,expert
+Mauliene-135_mother-1-1,Mauliene-135_mother-1,nʰudoa,1027,false,expert,,nʰ - - u d o - a - - - - - - - -,false,expert
+Hohoodene-135_mother-1-1,Hohoodene-135_mother-1,nʰuɖoa,1027,false,expert,,nʰ - - u d o - a - - - - - - - -,false,expert
+Oho-135_mother-1-1,Oho-135_mother-1,nodoa,1027,false,expert,,n - - o d o - a - - - - - - - -,false,expert
+Aha-135_mother-1-1,Aha-135_mother-1,nodua doati,1027,false,expert,,n - - o d u - a - - # d o a t i,false,expert
+Ehe-135_mother-1-1,Ehe-135_mother-1,nuːdua,1027,false,expert,,n - - uː d u - a - - - - - - - -,false,expert
+Werekena-135_mother-1-1,Werekena-135_mother-1,nusoɾowami,1027,false,expert,,n u s o ɾ o w a m i - - - - - -,false,expert
 Hohoodene-59_ear-1-1,Hohoodene-59_ear-1,hieːni,393,false,expert,,h i - eː n i,false,expert
 Ehe-59_ear-1-1,Ehe-59_ear-1,hlieːni,393,false,expert,,lʰ i - eː n i,false,expert
 Aha-59_ear-1-1,Aha-59_ear-1,lieni,393,false,expert,,l i - e n i,false,expert
@@ -713,15 +713,15 @@ Kowaidakenai-59_ear-1-1,Kowaidakenai-59_ear-1,ɸieni,393,false,expert,,ɸ i - e 
 Dzawinai-59_ear-1-1,Dzawinai-59_ear-1,ɸieni,393,false,expert,,ɸ i - e n i,false,expert
 Moliwene-59_ear-1-1,Moliwene-59_ear-1,ɽ̥ʰieni,393,false,expert,,ɽʰ i - e n i,false,expert
 Mauliene-59_ear-1-1,Mauliene-59_ear-1,weːni,393,false,expert,,w - - eː n i,false,expert
-Aha-216_tree-1-1,Aha-216_tree-1,haiko,1738,false,expert,,h a - - i k o,false,expert
-Ehe-216_tree-1-1,Ehe-216_tree-1,haiko,1738,false,expert,,h a - - i k o,false,expert
-Oho-216_tree-1-1,Oho-216_tree-1,haiko,1738,false,expert,,h a - - i k o,false,expert
-Waliperi-216_tree-1-1,Waliperi-216_tree-1,haiko,1738,false,expert,,h a - - i k o,false,expert
-Kowaidakenai-216_tree-1-1,Kowaidakenai-216_tree-1,haiku,1738,false,expert,,h a - - i k u,false,expert
-Dzawinai-216_tree-1-1,Dzawinai-216_tree-1,haiku,1738,false,expert,,h a - - i k u,false,expert
-Moliwene-216_tree-1-1,Moliwene-216_tree-1,hajko,1738,false,expert,,h a j - - k o,false,expert
-Mauliene-216_tree-1-1,Mauliene-216_tree-1,hajko,1738,false,expert,,h a j - - k o,false,expert
-Tariana-216_tree-1-1,Tariana-216_tree-1,hajpunã,1738,false,expert,,h a j p u n ã,false,expert
+Aha-216_tree-1-1,Aha-216_tree-1,haiko,1738,false,expert,,h a - - i - k o,false,expert
+Ehe-216_tree-1-1,Ehe-216_tree-1,haiko,1738,false,expert,,h a - - i - k o,false,expert
+Oho-216_tree-1-1,Oho-216_tree-1,haiko,1738,false,expert,,h a - - i - k o,false,expert
+Waliperi-216_tree-1-1,Waliperi-216_tree-1,haiko,1738,false,expert,,h a - - i - k o,false,expert
+Kowaidakenai-216_tree-1-1,Kowaidakenai-216_tree-1,haiku,1738,false,expert,,h a - - i - k u,false,expert
+Dzawinai-216_tree-1-1,Dzawinai-216_tree-1,haiku,1738,false,expert,,h a - - i - k u,false,expert
+Moliwene-216_tree-1-1,Moliwene-216_tree-1,hajko,1738,false,expert,,h a - - - j k o,false,expert
+Mauliene-216_tree-1-1,Mauliene-216_tree-1,hajko,1738,false,expert,,h a - - - j k o,false,expert
+Tariana-216_tree-1-1,Tariana-216_tree-1,hajpunã,1738,false,expert,,h a j p u - n ã,false,expert
 Werekena-216_tree-1-1,Werekena-216_tree-1,tsaːpɛ,1739,false,expert,,ts aː p ɛ,false,expert
 Hohoodene-83_foot-1-1,Hohoodene-83_foot-1,hajpa,566,false,expert,,- - h a j p a - -,false,expert
 Dzawinai-83_foot-1-1,Dzawinai-83_foot-1,hiːpa,566,false,expert,,- - h iː - p a - -,false,expert
@@ -741,27 +741,27 @@ Ehe-206_thin-1-1,Ehe-206_thin-1,halitaːdali,1671,false,expert,,h a l i t aː - 
 Hohoodene-206_thin-1-1,Hohoodene-206_thin-1,haɽɛpapɛdaɽi,1671,false,expert,,h a ɽ ɛ p a p ɛ d a ɽ i,false,expert
 Tariana-206_thin-1-1,Tariana-206_thin-1,mãdeilinãtuki,1678,false,expert,,m ã - - - - d e i l i n ã - - t u k i,false,expert
 Aha-206_thin-1-1,Aha-206_thin-1,mmatsiadali,107,false,expert,,m a ts i a d a l i,false,expert
-Oho-206_thin-1-1,Oho-206_thin-1,tsoːkaidale,1670,false,expert,,- - - - - - ts oː - - k a i - - d a l e,false,expert
-Waliperi-206_thin-1-1,Waliperi-206_thin-1,tsoːnẽ,1670,false,expert,,- - - - - - ts oː - - n - ẽ - - - - - -,false,expert
-Mauliene-206_thin-1-1,Mauliene-206_thin-1,tsuːkatsani,1670,false,expert,,- - - - - - ts uː - - k - a - - ts a n i,false,expert
-Ehe-103_heavy-1-1,Ehe-103_heavy-1,hameru,747,false,expert,,h a m e - - - - ɾ u,false,expert
+Oho-206_thin-1-1,Oho-206_thin-1,tsoːkaidale,1670,false,expert,,- - - - - - ts oː - - k a i d a l e,false,expert
+Waliperi-206_thin-1-1,Waliperi-206_thin-1,tsoːnẽ,1670,false,expert,,- - - - - - ts oː - - n - ẽ - - - -,false,expert
+Mauliene-206_thin-1-1,Mauliene-206_thin-1,tsuːkatsani,1670,false,expert,,- - - - - - ts uː - - k - a ts a n i,false,expert
+Ehe-103_heavy-1-1,Ehe-103_heavy-1,hameru,747,false,expert,,h a m - - e - - ɾ u,false,expert
 Tariana-103_heavy-1-1,Tariana-103_heavy-1,hamiapeɾi,747,false,expert,,h a m i - a p e ɾ i,false,expert
 Waliperi-103_heavy-1-1,Waliperi-103_heavy-1,hamij̃adaɽi,747,false,expert,,h a m i j̃ a d a ɽ i,false,expert
 Oho-103_heavy-1-1,Oho-103_heavy-1,hamijadale,747,false,expert,,h a m i j a d a l e,false,expert
 Aha-103_heavy-1-1,Aha-103_heavy-1,hamijadali,747,false,expert,,h a m i j a d a l i,false,expert
-Mauliene-103_heavy-1-1,Mauliene-103_heavy-1,hamnaʐo,747,false,expert,,h a m - n a ʐ o - -,false,expert
+Mauliene-103_heavy-1-1,Mauliene-103_heavy-1,hamnaʐo,747,false,expert,,h a m - n a - - ʐ o,false,expert
 Hohoodene-103_heavy-1-1,Hohoodene-103_heavy-1,hawij̃adaɽi,747,false,expert,,h a w i j̃ a d a ɽ i,false,expert
 Werekena-103_heavy-1-1,Werekena-103_heavy-1,jabɛmaɽi,756,false,expert,,j a b ɛ m a ɽ i,false,expert
-Tariana-226_what-1-1,Tariana-226_what-1,hãnekwakãnʰã,1808,false,expert,,h ã n e kʷ - - - - a - - k ã nʰ ã - - - - - - - -,false,expert
-Kowaidakenai-226_what-1-1,Kowaidakenai-226_what-1,koahia,1808,false,expert,,- - - - k o - - - a - - h i - a - - - - - - - -,false,expert
-Oho-226_what-1-1,Oho-226_what-1,koaka,1808,false,expert,,- - - - k o - - - a - - k a - - - - - - - - - -,false,expert
-Waliperi-226_what-1-1,Waliperi-226_what-1,koaka páːhĩa,1808,false,expert,,- - - - k o - - - a - - k a - - - - # p áː h ĩ a,false,expert
-Hohoodene-226_what-1-1,Hohoodene-226_what-1,koakɐni,1808,false,expert,,- - - - k o - - - a - - k ɐ n i - - - - - - - -,false,expert
-Mauliene-226_what-1-1,Mauliene-226_what-1,koakena,1808,false,expert,,- - - - k o - - - a - - k e n a - - - - - - - -,false,expert
-Moliwene-226_what-1-1,Moliwene-226_what-1,koakɛhe,1808,false,expert,,- - - - k o - - - a - - k ɛ h e - - - - - - - -,false,expert
-Aha-226_what-1-1,Aha-226_what-1,koka,1808,false,expert,,- - - - k o - - - - - - k a - - - - - - - - - -,false,expert
-Ehe-226_what-1-1,Ehe-226_what-1,kuakapha,1808,false,expert,,- - - - k u - - - a - - k a pʰ a - - - - - - - -,false,expert
-Dzawinai-226_what-1-1,Dzawinai-226_what-1,kwamedaɽika,1808,false,expert,,- - - - kʷ a m e d a ɽ i k a - - - - - - - - - -,false,expert
+Tariana-226_what-1-1,Tariana-226_what-1,hãnekwakãnʰã,1808,false,expert,,h ã n e kʷ - - - - a - - k ã nʰ ã - - - - - -,false,expert
+Kowaidakenai-226_what-1-1,Kowaidakenai-226_what-1,koahia,1808,false,expert,,- - - - k o - - - a - - h i - a - - - - - -,false,expert
+Oho-226_what-1-1,Oho-226_what-1,koaka,1808,false,expert,,- - - - k o - - - a - - k a - - - - - - - -,false,expert
+Waliperi-226_what-1-1,Waliperi-226_what-1,koaka páːhĩa,1808,false,expert,,- - - - k o - - - a - - k a - - # p áː h ĩ a,false,expert
+Hohoodene-226_what-1-1,Hohoodene-226_what-1,koakɐni,1808,false,expert,,- - - - k o - - - a - - k ɐ n i - - - - - -,false,expert
+Mauliene-226_what-1-1,Mauliene-226_what-1,koakena,1808,false,expert,,- - - - k o - - - a - - k e n a - - - - - -,false,expert
+Moliwene-226_what-1-1,Moliwene-226_what-1,koakɛhe,1808,false,expert,,- - - - k o - - - a - - k ɛ h e - - - - - -,false,expert
+Aha-226_what-1-1,Aha-226_what-1,koka,1808,false,expert,,- - - - k o - - - - - - k a - - - - - - - -,false,expert
+Ehe-226_what-1-1,Ehe-226_what-1,kuakapha,1808,false,expert,,- - - - k u - - - a - - k a pʰ a - - - - - -,false,expert
+Dzawinai-226_what-1-1,Dzawinai-226_what-1,kwamedaɽika,1808,false,expert,,- - - - kʷ a m e d a ɽ i k a - - - - - - - -,false,expert
 Werekena-226_what-1-1,Werekena-226_what-1,tamaɾiteta,1819,false,expert,,t a m a ɾ i t e t a,false,expert
 Dzawinai-27_big-1-1,Dzawinai-27_big-1,hanipa,124,false,expert,,h a n - i p a,false,expert
 Tariana-27_big-1-1,Tariana-27_big-1,hanʊ̃ĩtɛ,124,false,expert,,h a n ʊ̃ ĩ t ɛ,false,expert
@@ -804,13 +804,13 @@ Tariana-169_saliva-1-1,Tariana-169_saliva-1,paihi,1321,false,expert,,p a i h i,f
 Hohoodene-169_saliva-1-1,Hohoodene-169_saliva-1,pʰewipaka,1322,false,expert,,- - pʰ e w i p a k a - -,false,expert
 Werekena-169_saliva-1-1,Werekena-169_saliva-1,pisowɛta,1322,false,expert,,p i s o w ɛ t a - - - -,false,expert
 Oho-196_suck-1-1,Oho-196_suck-1,iːtsotsoketi,1569,false,expert,,- iː ts o ts o k e t i,false,expert
-Ehe-196_suck-1-1,Ehe-196_suck-1,iperoketi,1578,false,expert,,- i p e ɾ o k e - t i,false,expert
-Aha-196_suck-1-1,Aha-196_suck-1,iperukada,1578,false,expert,,- i p e ɾ u k a - d a,false,expert
+Ehe-196_suck-1-1,Ehe-196_suck-1,iperoketi,1578,false,expert,,- i p e ɾ o k e t i,false,expert
+Aha-196_suck-1-1,Aha-196_suck-1,iperukada,1578,false,expert,,- i p e ɾ u k a d a,false,expert
 Tariana-196_suck-1-1,Tariana-196_suck-1,nãtsutsuka,1569,false,expert,,n ã ts u ts u k a - -,false,expert
 Hohoodene-196_suck-1-1,Hohoodene-196_suck-1,nupatuitaka,95,false,expert,,n u p a t u i t a k a - -,false,expert
 Moliwene-196_suck-1-1,Moliwene-196_suck-1,nuputsʰoaka,95,false,expert,,n u p u tsʰ o - - a k a - -,false,expert
 Mauliene-196_suck-1-1,Mauliene-196_suck-1,nuputsoaka,95,false,expert,,n u p u ts o - - a k a - -,false,expert
-Werekena-196_suck-1-1,Werekena-196_suck-1,pijuɾuɛhə,1578,false,expert,,- - p i j u ɾ u ɛ h ə,false,expert
+Werekena-196_suck-1-1,Werekena-196_suck-1,pijuɾuɛhə,1578,false,expert,,p i j u ɾ u - ɛ h ə,false,expert
 Dzawinai-196_suck-1-1,Dzawinai-196_suck-1,pitsuːtsuka,1569,false,expert,,p i ts uː ts u k a - -,false,expert
 Kowaidakenai-196_suck-1-1,Kowaidakenai-196_suck-1,ɽiputswakawa,95,false,expert,,ɽ i p u ts - - w a k a w a,false,expert
 Tariana-86_fruit-1-1,Tariana-86_fruit-1,hekunã,588,false,expert,,h e k u n ã,false,expert
@@ -876,9 +876,9 @@ Ehe-222_wash-1-1,Ehe-222_wash-1,ikotsoketi,1777,false,expert,,- i k o ts o k e t
 Oho-222_wash-1-1,Oho-222_wash-1,ikotsoketi,1777,false,expert,,- i k o ts o k e t i,false,expert
 Tariana-222_wash-1-1,Tariana-222_wash-1,nʰɛpanapeku,1787,false,expert,,nʰ ɛ p a n a p e k u,false,expert
 Mauliene-222_wash-1-1,Mauliene-222_wash-1,nukutshukani,1777,false,expert,,n u k u tsʰ u k a n i,false,expert
-Waliperi-222_wash-1-1,Waliperi-222_wash-1,pikotsʰoni,1777,false,expert,,p i k o tsʰ o n - - i,false,expert
-Hohoodene-222_wash-1-1,Hohoodene-222_wash-1,pikotsʰonĩ,1777,false,expert,,p i k o tsʰ o n - - ĩ,false,expert
-Moliwene-222_wash-1-1,Moliwene-222_wash-1,pikutsʰonĩ,1777,false,expert,,p i k u tsʰ o n - - ĩ,false,expert
+Waliperi-222_wash-1-1,Waliperi-222_wash-1,pikotsʰoni,1777,false,expert,,p i k o tsʰ o - - n i,false,expert
+Hohoodene-222_wash-1-1,Hohoodene-222_wash-1,pikotsʰonĩ,1777,false,expert,,p i k o tsʰ o - - n ĩ,false,expert
+Moliwene-222_wash-1-1,Moliwene-222_wash-1,pikutsʰonĩ,1777,false,expert,,p i k u tsʰ o - - n ĩ,false,expert
 Werekena-222_wash-1-1,Werekena-222_wash-1,pipa,1787,false,expert,,- - p i - - p a - -,false,expert
 Moliwene-164_root-1-1,Moliwene-164_root-1,hipaʐo,1267,false,expert,,h i p a ʐ o,false,expert
 Oho-164_root-1-1,Oho-164_root-1,lipale,1267,false,expert,,l i p a l e,false,expert
@@ -919,7 +919,7 @@ Waliperi-209_this-1-1,Waliperi-209_this-1,ʰɾiẽhẽ,1690,false,expert,,ɾʰ i
 Oho-209_this-1-1,Oho-209_this-1,kuakalihe,1696,false,expert,,k u a k a l i h e,false,expert
 Aha-209_this-1-1,Aha-209_this-1,liahi,1690,false,expert,,l i - a h i,false,expert
 Tariana-209_this-1-1,Tariana-209_this-1,nɾia,1698,false,expert,,n ɾ i a,false,expert
-Ehe-209_this-1-1,Ehe-209_this-1,thiaha,1695,false,expert,,tʰ i - a h a,false,expert
+Ehe-209_this-1-1,Ehe-209_this-1,thiaha,1695,false,expert,,tʰ i a h a,false,expert
 Mauliene-53_dig-1-1,Mauliene-53_dig-1,hika,31,false,expert,,h i k a - - - -,false,expert
 Aha-53_dig-1-1,Aha-53_dig-1,imeːkokada,322,false,expert,,i m eː k o k a d a,false,expert
 Tariana-53_dig-1-1,Tariana-53_dig-1,niheikanapeku,330,false,expert,,n i h e i k a n a p e k u,false,expert
@@ -934,17 +934,17 @@ Moliwene-168_run-1-1,Moliwene-168_run-1,tawakadaɽi,1306,false,expert,,t a w a k
 Mauliene-168_run-1-1,Mauliene-168_run-1,tawakakani,1306,false,expert,,t a w a k - a k a n i,false,expert
 Hohoodene-168_run-1-1,Hohoodene-168_run-1,taʐakaˀakɐni,1306,false,expert,,t a ʐ a k aˀ a k ɐ n i,false,expert
 Werekena-168_run-1-1,Werekena-168_run-1,tipaɾahũ,74,false,expert,,t i p a ɾ a h ũ,false,expert
-Aha-37_burn-1-1,Aha-37_burn-1,imaitakada,226,false,expert,,- i m a i - t a k - - a - d a - - - -,false,expert
-Ehe-37_burn-1-1,Ehe-37_burn-1,imaitakaita,226,false,expert,,- i m a i - t a k - - a i t a - - - -,false,expert
-Oho-37_burn-1-1,Oho-37_burn-1,imaketi,226,false,expert,,- i m a - - - - k e t i - - - - - - -,false,expert
-Werekena-37_burn-1-1,Werekena-37_burn-1,maːtahɐ̃,226,false,expert,,- - m aː - - - - - - t a - h ɐ̃ - - - -,false,expert
-Tariana-37_burn-1-1,Tariana-37_burn-1,nohmaitakanuka,226,false,expert,,n o mʰ a - - - - - i t a - k a n u k a,false,expert
-Mauliene-37_burn-1-1,Mauliene-37_burn-1,numaitaka,226,false,expert,,n u m a i - t a k - - a - - - - - - -,false,expert
-Dzawinai-37_burn-1-1,Dzawinai-37_burn-1,ɽimakawa,226,false,expert,,ɽ i m a - - - - k - - a - w a - - - -,false,expert
-Moliwene-37_burn-1-1,Moliwene-37_burn-1,ɽimakawa,226,false,expert,,ɽ i m a - - - - k - - a - w a - - - -,false,expert
-Kowaidakenai-37_burn-1-1,Kowaidakenai-37_burn-1,ɽimakawa,226,false,expert,,ɽ i m a - - - - k - - a - w a - - - -,false,expert
-Waliperi-37_burn-1-1,Waliperi-37_burn-1,ɽimakawa,226,false,expert,,ɽ i m a - - - - k - - a - w a - - - -,false,expert
-Hohoodene-37_burn-1-1,Hohoodene-37_burn-1,wamhɐ̃jtakɐni,226,false,expert,,w a mʰ ɐ̃ - j t a k - - ɐ - n i - - - -,false,expert
+Aha-37_burn-1-1,Aha-37_burn-1,imaitakada,226,false,expert,,- i m a i - t a k a - - d a,false,expert
+Ehe-37_burn-1-1,Ehe-37_burn-1,imaitakaita,226,false,expert,,- i m a i - t a k a - i t a,false,expert
+Oho-37_burn-1-1,Oho-37_burn-1,imaketi,226,false,expert,,- i m a - - - - k e - - t i,false,expert
+Werekena-37_burn-1-1,Werekena-37_burn-1,maːtahɐ̃,226,false,expert,,- - m aː - - - - t a - - h ɐ̃,false,expert
+Tariana-37_burn-1-1,Tariana-37_burn-1,nohmaitakanuka,226,false,expert,,n o mʰ a i - t a k a n u k a,false,expert
+Mauliene-37_burn-1-1,Mauliene-37_burn-1,numaitaka,226,false,expert,,n u m a i - t a k a - - - -,false,expert
+Dzawinai-37_burn-1-1,Dzawinai-37_burn-1,ɽimakawa,226,false,expert,,ɽ i m a - - - - k a - - w a,false,expert
+Moliwene-37_burn-1-1,Moliwene-37_burn-1,ɽimakawa,226,false,expert,,ɽ i m a - - - - k a - - w a,false,expert
+Kowaidakenai-37_burn-1-1,Kowaidakenai-37_burn-1,ɽimakawa,226,false,expert,,ɽ i m a - - - - k a - - w a,false,expert
+Waliperi-37_burn-1-1,Waliperi-37_burn-1,ɽimakawa,226,false,expert,,ɽ i m a - - - - k a - - w a,false,expert
+Hohoodene-37_burn-1-1,Hohoodene-37_burn-1,wamhɐ̃jtakɐni,226,false,expert,,w a mʰ ɐ̃ - j t a k ɐ - - n i,false,expert
 Waliperi-132_milk-1-1,Waliperi-132_milk-1,hiniaːʈi,1002,false,expert,,h - i n i aː t i -,false,expert
 Tariana-132_milk-1-1,Tariana-132_milk-1,hinitsia,1002,false,expert,,h - i n i - ts i a,false,expert
 Werekena-132_milk-1-1,Werekena-132_milk-1,ijapɐnɐ,1004,false,expert,,i j a p ɐ n ɐ,false,expert
@@ -959,14 +959,14 @@ Aha-165_rope-1-1,Aha-165_rope-1,lipapi,1279,false,expert,,l i p a p i,false,expe
 Ehe-165_rope-1-1,Ehe-165_rope-1,lipapi,1279,false,expert,,l i p a p i,false,expert
 Oho-165_rope-1-1,Oho-165_rope-1,lipapi,1279,false,expert,,l i p a p i,false,expert
 Werekena-165_rope-1-1,Werekena-165_rope-1,nunasi,1288,false,expert,,n u n a s i,false,expert
-Ehe-106_hold-1-1,Ehe-106_hold-1,hipaːkhethi,1526,false,expert,,h i p aː kʰ - - e tʰ i - - - - -,false,expert
-Aha-106_hold-1-1,Aha-106_hold-1,hipakadakaida,1526,false,expert,,h i p a k - - a d a k a i d a,false,expert
-Oho-106_hold-1-1,Oho-106_hold-1,hipaketi,1526,false,expert,,h i p a k - - e t i - - - - -,false,expert
+Ehe-106_hold-1-1,Ehe-106_hold-1,hipaːkhethi,1526,false,expert,,h i p aː kʰ e - tʰ i - - - - -,false,expert
+Aha-106_hold-1-1,Aha-106_hold-1,hipakadakaida,1526,false,expert,,h i p a k a - d a k a i d a,false,expert
+Oho-106_hold-1-1,Oho-106_hold-1,hipaketi,1526,false,expert,,h i p a k e - t i - - - - -,false,expert
 Tariana-106_hold-1-1,Tariana-106_hold-1,ihetanapeiku,1533,false,expert,,i h e t a n a p e - i k u - -,false,expert
-Moliwene-106_hold-1-1,Moliwene-106_hold-1,kipɐni,1526,false,expert,,k i p ɐ - - - - - - - - - n i,false,expert
+Moliwene-106_hold-1-1,Moliwene-106_hold-1,kipɐni,1526,false,expert,,k i p ɐ n i - - - - - - - -,false,expert
 Mauliene-106_hold-1-1,Mauliene-106_hold-1,nuapoaɽhiopani,790,false,expert,,n u a p o a ɽʰ i o p a n i,false,expert
 Hohoodene-106_hold-1-1,Hohoodene-106_hold-1,nutaʐawatakɐni,1533,false,expert,,- n u t a ʐ a w a t a k ɐ n i,false,expert
-Dzawinai-106_hold-1-1,Dzawinai-106_hold-1,phipaːni,1526,false,expert,,pʰ i p aː - - - - - - - - - n i,false,expert
+Dzawinai-106_hold-1-1,Dzawinai-106_hold-1,phipaːni,1526,false,expert,,pʰ i p aː n i - - - - - - - -,false,expert
 Werekena-106_hold-1-1,Werekena-106_hold-1,pidakuitahə,125,false,expert,,p i - - d a k u i t a h ə - -,false,expert
 Kowaidakenai-106_hold-1-1,Kowaidakenai-106_hold-1,pipitasukani,125,false,expert,,p i p i t a s u - k a n i - -,false,expert
 Aha-10_sand-1-1,Aha-10_sand-1,hipaipe,401,false,expert,,h i p a - i p e,false,expert
@@ -980,15 +980,15 @@ Moliwene-10_sand-1-1,Moliwene-10_sand-1,kajda,1340,false,expert,,k a - j d a - -
 Hohoodene-10_sand-1-1,Hohoodene-10_sand-1,kajda,1340,false,expert,,k a - j d a - - -,false,expert
 Mauliene-10_sand-1-1,Mauliene-10_sand-1,kajda,1340,false,expert,,k a - j d a - - -,false,expert
 Waliperi-10_sand-1-1,Waliperi-10_sand-1,kajɖa,1340,false,expert,,k a - j d a - - -,false,expert
-Aha-192_squeeze-1-1,Aha-192_squeeze-1,hipakadakaida,1526,false,expert,,h i p a k - - a d a k a i d a,false,expert
-Ehe-192_squeeze-1-1,Ehe-192_squeeze-1,ipatuitakaita,1526,false,expert,,- i p a t - u i t a k a i t a,false,expert
+Aha-192_squeeze-1-1,Aha-192_squeeze-1,hipakadakaida,1526,false,expert,,h i p a k a - d a k a i d a,false,expert
+Ehe-192_squeeze-1-1,Ehe-192_squeeze-1,ipatuitakaita,1526,false,expert,,- i p a t u i t a k a i t a,false,expert
 Tariana-192_squeeze-1-1,Tariana-192_squeeze-1,nãninapisanipɛ,125,false,expert,,n ã n i n a p i - s a n i p ɛ,false,expert
-Hohoodene-192_squeeze-1-1,Hohoodene-192_squeeze-1,nupatuitakɐni,1526,false,expert,,n u p a t - u i t a k ɐ - n i,false,expert
+Hohoodene-192_squeeze-1-1,Hohoodene-192_squeeze-1,nupatuitakɐni,1526,false,expert,,n u p a t u i t a k ɐ - n i,false,expert
 Werekena-192_squeeze-1-1,Werekena-192_squeeze-1,pepɛhə,1534,false,expert,,p e p ɛ h ə,false,expert
 Mauliene-192_squeeze-1-1,Mauliene-192_squeeze-1,ɽiãka,1531,false,expert,,ɽ i ã k a,false,expert
 Dzawinai-192_squeeze-1-1,Dzawinai-192_squeeze-1,taʐe,1529,false,expert,,t - a ʐ e,false,expert
 Kowaidakenai-192_squeeze-1-1,Kowaidakenai-192_squeeze-1,teaʐe,1529,false,expert,,t e a ʐ e,false,expert
-Ehe-172_scratch-1-1,Ehe-172_scratch-1,hiriaketi,632,false,expert,,h - i ɾ i - a k e t i,false,expert
+Ehe-172_scratch-1-1,Ehe-172_scratch-1,hiriaketi,632,false,expert,,h i ɾ i a k e t i,false,expert
 Aha-172_scratch-1-1,Aha-172_scratch-1,joːpataːkakadao,1348,false,expert,,j oː p a t aː k a k a d a o,false,expert
 Oho-172_scratch-1-1,Oho-172_scratch-1,jopatakaketi,1348,false,expert,,j o p a t a k a k e t i -,false,expert
 Kowaidakenai-221_walk-1-1,Kowaidakenai-221_walk-1,hitʃiaːka,113,false,expert,,h i tʃ i aː k a,false,expert
@@ -1011,7 +1011,7 @@ Kowaidakenai-194_star-1-1,Kowaidakenai-194_star-1,hiwiʃi,1545,false,expert,,h i
 Waliperi-194_star-1-1,Waliperi-194_star-1,hiwiʃi,1545,false,expert,,h i w i ʃ - i - -,false,expert
 Moliwene-194_star-1-1,Moliwene-194_star-1,hiwiʃída,1545,false,expert,,h i w i ʃ - í d a,false,expert
 Mauliene-194_star-1-1,Mauliene-194_star-1,hiwiʃída,1545,false,expert,,h i w i ʃ - í d a,false,expert
-Tariana-194_star-1-1,Tariana-194_star-1,waɾipɛɾa,91,false,expert,,w a ɾ i p ɛ ɾ a - -,false,expert
+Tariana-194_star-1-1,Tariana-194_star-1,waɾipɛɾa,91,false,expert,,w a ɾ i p ɛ ɾ a,false,expert
 Werekena-194_star-1-1,Werekena-194_star-1,wiminaɽi,1556,false,expert,,w i m i n a ɽ i,false,expert
 Ehe-64_fall-1-1,Ehe-64_fall-1,hiwakaita,445,false,expert,,h i w a k a i t a,false,expert
 Oho-64_fall-1-1,Oho-64_fall-1,hiwaketi,445,false,expert,,h i w a k e - t i,false,expert
@@ -1021,17 +1021,17 @@ Hohoodene-64_fall-1-1,Hohoodene-64_fall-1,kʰewakawa,445,false,expert,,kʰ e w a
 Mauliene-64_fall-1-1,Mauliene-64_fall-1,kiwakawa,445,false,expert,,k i w a k a - w a,false,expert
 Tariana-64_fall-1-1,Tariana-64_fall-1,mehuanãtsinaɾukunãnipɛ,453,false,expert,,m e h u a n ã ts i n a ɾ u k u n ã n i p ɛ,false,expert
 Moliwene-64_fall-1-1,Moliwene-64_fall-1,ɽ̥ʰiwakawa,445,false,expert,,ɽʰ i w a k a - w a,false,expert
-Moliwene-99_head-1-1,Moliwene-99_head-1,hiwida,711,false,expert,,h i w i - d a,false,expert
-Hohoodene-99_head-1-1,Hohoodene-99_head-1,hiwida,711,false,expert,,h i w i - d a,false,expert
-Kowaidakenai-99_head-1-1,Kowaidakenai-99_head-1,hiwida,711,false,expert,,h i w i - d a,false,expert
-Waliperi-99_head-1-1,Waliperi-99_head-1,hiwida,711,false,expert,,h i w i - d a,false,expert
-Dzawinai-99_head-1-1,Dzawinai-99_head-1,hiwida,711,false,expert,,h i w i - d a,false,expert
-Mauliene-99_head-1-1,Mauliene-99_head-1,hiwída,711,false,expert,,h i w í - d a,false,expert
-Aha-99_head-1-1,Aha-99_head-1,liwida,711,false,expert,,l i w i - d a,false,expert
-Ehe-99_head-1-1,Ehe-99_head-1,liwida,711,false,expert,,l i w i - d a,false,expert
-Oho-99_head-1-1,Oho-99_head-1,liwida,711,false,expert,,l i w i - d a,false,expert
+Moliwene-99_head-1-1,Moliwene-99_head-1,hiwida,711,false,expert,,h i w i d a,false,expert
+Hohoodene-99_head-1-1,Hohoodene-99_head-1,hiwida,711,false,expert,,h i w i d a,false,expert
+Kowaidakenai-99_head-1-1,Kowaidakenai-99_head-1,hiwida,711,false,expert,,h i w i d a,false,expert
+Waliperi-99_head-1-1,Waliperi-99_head-1,hiwida,711,false,expert,,h i w i d a,false,expert
+Dzawinai-99_head-1-1,Dzawinai-99_head-1,hiwida,711,false,expert,,h i w i d a,false,expert
+Mauliene-99_head-1-1,Mauliene-99_head-1,hiwída,711,false,expert,,h i w í d a,false,expert
+Aha-99_head-1-1,Aha-99_head-1,liwida,711,false,expert,,l i w i d a,false,expert
+Ehe-99_head-1-1,Ehe-99_head-1,liwida,711,false,expert,,l i w i d a,false,expert
+Oho-99_head-1-1,Oho-99_head-1,liwida,711,false,expert,,l i w i d a,false,expert
 Werekena-99_head-1-1,Werekena-99_head-1,nubuhɐ̃,723,false,expert,,n u b u h ɐ̃,false,expert
-Tariana-99_head-1-1,Tariana-99_head-1,ɾihw̥ida,711,false,expert,,ɾ i wʰ i - d a,false,expert
+Tariana-99_head-1-1,Tariana-99_head-1,ɾihw̥ida,711,false,expert,,ɾ i wʰ i d a,false,expert
 Aha-112_i-1-1,Aha-112_i-1,nʰoa,831,false,expert,,nʰ o - a,false,expert
 Ehe-112_i-1-1,Ehe-112_i-1,nʰua,831,false,expert,,nʰ u - a,false,expert
 Oho-112_i-1-1,Oho-112_i-1,nʰua,831,false,expert,,nʰ u - a,false,expert
@@ -1048,17 +1048,17 @@ Hohoodene-31_blood-1-1,Hohoodene-31_blood-1,ɽiːɽɐna,172,false,expert,,ɽ iː
 Waliperi-31_blood-1-1,Waliperi-31_blood-1,ɽiɽɐnɐ,172,false,expert,,ɽ i ɽ ɐ n ɐ - -,false,expert
 Moliwene-31_blood-1-1,Moliwene-31_blood-1,ɽiʐɐna,172,false,expert,,ɽ i ʐ ɐ n a - -,false,expert
 Mauliene-31_blood-1-1,Mauliene-31_blood-1,ɽiʐɐna,172,false,expert,,ɽ i ʐ ɐ n a - -,false,expert
-Moliwene-158_rain-1-1,Moliwene-158_rain-1,iːdza,1233,false,expert,,- iː dz a -,false,expert
-Ehe-158_rain-1-1,Ehe-158_rain-1,iːdza,1233,false,expert,,- iː dz a -,false,expert
-Hohoodene-158_rain-1-1,Hohoodene-158_rain-1,iːdza,1233,false,expert,,- iː dz a -,false,expert
-Oho-158_rain-1-1,Oho-158_rain-1,iːdza,1233,false,expert,,- iː dz a -,false,expert
-Waliperi-158_rain-1-1,Waliperi-158_rain-1,iːdza,1233,false,expert,,- iː dz a -,false,expert
-Dzawinai-158_rain-1-1,Dzawinai-158_rain-1,iːdza,1233,false,expert,,- iː dz a -,false,expert
-Mauliene-158_rain-1-1,Mauliene-158_rain-1,íːdzà,1233,false,expert,,- iː dz a -,false,expert
-Kowaidakenai-158_rain-1-1,Kowaidakenai-158_rain-1,iːdʒa,1233,false,expert,,- iː dʒ a -,false,expert
-Tariana-158_rain-1-1,Tariana-158_rain-1,iːja,1233,false,expert,,- iː j a -,false,expert
-Aha-158_rain-1-1,Aha-158_rain-1,iːja,1233,false,expert,,- iː j a -,false,expert
-Werekena-158_rain-1-1,Werekena-158_rain-1,weni,1788,false,expert,,w e n i - - - - - - - - -,false,expert
+Moliwene-158_rain-1-1,Moliwene-158_rain-1,iːdza,1233,false,expert,,iː dz a,false,expert
+Ehe-158_rain-1-1,Ehe-158_rain-1,iːdza,1233,false,expert,,iː dz a,false,expert
+Hohoodene-158_rain-1-1,Hohoodene-158_rain-1,iːdza,1233,false,expert,,iː dz a,false,expert
+Oho-158_rain-1-1,Oho-158_rain-1,iːdza,1233,false,expert,,iː dz a,false,expert
+Waliperi-158_rain-1-1,Waliperi-158_rain-1,iːdza,1233,false,expert,,iː dz a,false,expert
+Dzawinai-158_rain-1-1,Dzawinai-158_rain-1,iːdza,1233,false,expert,,iː dz a,false,expert
+Mauliene-158_rain-1-1,Mauliene-158_rain-1,íːdzà,1233,false,expert,,iː dz a,false,expert
+Kowaidakenai-158_rain-1-1,Kowaidakenai-158_rain-1,iːdʒa,1233,false,expert,,iː dʒ a,false,expert
+Tariana-158_rain-1-1,Tariana-158_rain-1,iːja,1233,false,expert,,iː j a,false,expert
+Aha-158_rain-1-1,Aha-158_rain-1,iːja,1233,false,expert,,iː j a,false,expert
+Werekena-158_rain-1-1,Werekena-158_rain-1,weni,1788,false,expert,,w e n i,false,expert
 Aha-237_woman-1-1,Aha-237_woman-1,iːnaro,1909,false,expert,,iː n a ɾ o,false,expert
 Moliwene-237_woman-1-1,Moliwene-237_woman-1,iːnaʐo,1909,false,expert,,iː n a ʐ o,false,expert
 Mauliene-237_woman-1-1,Mauliene-237_woman-1,iːnaʐo,1909,false,expert,,iː n a ʐ o,false,expert
@@ -1070,10 +1070,10 @@ Tariana-237_woman-1-1,Tariana-237_woman-1,inaɾu,1909,false,expert,,i n a ɾ u,f
 Hohoodene-237_woman-1-1,Hohoodene-237_woman-1,inaʐo,1909,false,expert,,i n a ʐ o,false,expert
 Dzawinai-237_woman-1-1,Dzawinai-237_woman-1,inaʐo,1909,false,expert,,i n a ʐ o,false,expert
 Werekena-237_woman-1-1,Werekena-237_woman-1,nejawa,1920,false,expert,,n e j a w a,false,expert
-Mauliene-123_left-1-1,Mauliene-123_left-1,inaʐema,898,false,expert,,- i n a ʐ - e m a,false,expert
+Mauliene-123_left-1-1,Mauliene-123_left-1,inaʐema,898,false,expert,,- i n a ʐ e m a,false,expert
 Aha-123_left-1-1,Aha-123_left-1,ipatoliemete,889,false,expert,,- i p a t o l i e m e t e,false,expert
 Oho-123_left-1-1,Oho-123_left-1,lipatolieːma,889,false,expert,,l i p a t o l i eː m a - -,false,expert
-Werekena-123_left-1-1,Werekena-123_left-1,nɐnu,898,false,expert,,n ɐ n u - - - - -,false,expert
+Werekena-123_left-1-1,Werekena-123_left-1,nɐnu,898,false,expert,,n ɐ n u - - - -,false,expert
 Hohoodene-123_left-1-1,Hohoodene-123_left-1,paːtoɽi,889,false,expert,,- - p aː t o ɽ i - - - - -,false,expert
 Kowaidakenai-123_left-1-1,Kowaidakenai-123_left-1,paːtuɽi,889,false,expert,,- - p aː t u ɽ i - - - - -,false,expert
 Dzawinai-123_left-1-1,Dzawinai-123_left-1,paːtuɽi,889,false,expert,,- - p aː t u ɽ i - - - - -,false,expert
@@ -1086,24 +1086,24 @@ Tariana-105_hit-1-1,Tariana-105_hit-1,nãɲãnĩpɛ,772,false,expert,,n ã ɲ ã
 Mauliene-105_hit-1-1,Mauliene-105_hit-1,nuipatuitakani,774,false,expert,,n u i p a t u i t a k a n i - -,false,expert
 Hohoodene-105_hit-1-1,Hohoodene-105_hit-1,patudakɐni,774,false,expert,,- - - p a t u - d a k ɐ n i - -,false,expert
 Moliwene-105_hit-1-1,Moliwene-105_hit-1,pɐ̃ʰj̃akani,772,false,expert,,p ɐ̃ʰ j̃ a k a n i,false,expert
-Dzawinai-105_hit-1-1,Dzawinai-105_hit-1,pĩani,772,false,expert,,p ĩ - a n i - -,false,expert
+Dzawinai-105_hit-1-1,Dzawinai-105_hit-1,pĩani,772,false,expert,,p ĩ - - - a n i,false,expert
 Kowaidakenai-105_hit-1-1,Kowaidakenai-105_hit-1,pipejdepeni,776,false,expert,,p i p e j d e p e n i,false,expert
 Werekena-105_hit-1-1,Werekena-105_hit-1,pipɛtɛ,776,false,expert,,p i p ɛ - t ɛ - - - -,false,expert
-Oho-117_kill-1-1,Oho-117_kill-1,inoakheti,1701,false,expert,,- - i - - n o a kʰ e t i - -,false,expert
-Ehe-117_kill-1-1,Ehe-117_kill-1,inuaketi,1701,false,expert,,- - i - - n u a k e t i - -,false,expert
-Tariana-117_kill-1-1,Tariana-117_kill-1,nãĩnuãhĩnʊ̃pɛ,1701,false,expert,,n - ã - ĩ n u ã h ĩ n ʊ̃ p ɛ,false,expert
-Mauliene-117_kill-1-1,Mauliene-117_kill-1,nuinoaka,1701,false,expert,,n u i - - n o a k a - - - -,false,expert
-Waliperi-117_kill-1-1,Waliperi-117_kill-1,nuinoaka,1701,false,expert,,n u i - - n o a k a - - - -,false,expert
-Dzawinai-117_kill-1-1,Dzawinai-117_kill-1,nuinoaka,1701,false,expert,,n u i - - n o a k a - - - -,false,expert
+Oho-117_kill-1-1,Oho-117_kill-1,inoakheti,1701,false,expert,,- - i - n o a kʰ e t i - -,false,expert
+Ehe-117_kill-1-1,Ehe-117_kill-1,inuaketi,1701,false,expert,,- - i - n u a k e t i - -,false,expert
+Tariana-117_kill-1-1,Tariana-117_kill-1,nãĩnuãhĩnʊ̃pɛ,1701,false,expert,,n ã ĩ - n u ã h ĩ n ʊ̃ p ɛ,false,expert
+Mauliene-117_kill-1-1,Mauliene-117_kill-1,nuinoaka,1701,false,expert,,n u i - n o a k a - - - -,false,expert
+Waliperi-117_kill-1-1,Waliperi-117_kill-1,nuinoaka,1701,false,expert,,n u i - n o a k a - - - -,false,expert
+Dzawinai-117_kill-1-1,Dzawinai-117_kill-1,nuinoaka,1701,false,expert,,n u i - n o a k a - - - -,false,expert
 Werekena-117_kill-1-1,Werekena-117_kill-1,nujutʃia,852,false,expert,,n u j u tʃ i a,false,expert
 Kowaidakenai-117_kill-1-1,Kowaidakenai-117_kill-1,nutuɽuaka,50,false,expert,,n u t u ɽ u a k a,false,expert
-Moliwene-117_kill-1-1,Moliwene-117_kill-1,ɽinoakani,1701,false,expert,,ɽ - i - - n o a k a n i - -,false,expert
-Hohoodene-117_kill-1-1,Hohoodene-117_kill-1,wajnoakani,1701,false,expert,,w - a j - n o a k a n i - -,false,expert
-Ehe-155_throw-1-1,Ehe-155_throw-1,iːnuaketi,1701,false,expert,,- - iː - - n u a k e t i - -,false,expert
-Aha-155_throw-1-1,Aha-155_throw-1,ipeːkokada,1700,false,expert,,- i p eː k o k a d a,false,expert
-Oho-155_throw-1-1,Oho-155_throw-1,ipekokete,1700,false,expert,,- i p e k o k e t e,false,expert
-Mauliene-155_throw-1-1,Mauliene-155_throw-1,nuinoaka,1701,false,expert,,n u i - - n o a k a - - - -,false,expert
-Hohoodene-155_throw-1-1,Hohoodene-155_throw-1,paːkakɐni,1700,false,expert,,- - p aː k a k ɐ n i,false,expert
+Moliwene-117_kill-1-1,Moliwene-117_kill-1,ɽinoakani,1701,false,expert,,ɽ - i - n o a k a n i - -,false,expert
+Hohoodene-117_kill-1-1,Hohoodene-117_kill-1,wajnoakani,1701,false,expert,,w - a j n o a k a n i - -,false,expert
+Ehe-155_throw-1-1,Ehe-155_throw-1,iːnuaketi,1701,false,expert,,- - iː - n u a k e t i - -,false,expert
+Aha-155_throw-1-1,Aha-155_throw-1,ipeːkokada,1700,false,expert,,i p eː k o k a d a,false,expert
+Oho-155_throw-1-1,Oho-155_throw-1,ipekokete,1700,false,expert,,i p e k o k e t e,false,expert
+Mauliene-155_throw-1-1,Mauliene-155_throw-1,nuinoaka,1701,false,expert,,n u i - n o a k a - - - -,false,expert
+Hohoodene-155_throw-1-1,Hohoodene-155_throw-1,paːkakɐni,1700,false,expert,,- p aː k a k ɐ n i,false,expert
 Werekena-155_throw-1-1,Werekena-155_throw-1,pisina,1205,false,expert,,p i s i n a,false,expert
 Aha-166_rotten-1-1,Aha-166_rotten-1,iːpakada,1289,false,expert,,- - - - - - iː p a k a d a - - - - -,false,expert
 Ehe-166_rotten-1-1,Ehe-166_rotten-1,iːpakada,1289,false,expert,,- - - - - - iː p a k a d a - - - - -,false,expert
@@ -1112,7 +1112,7 @@ Oho-166_rotten-1-1,Oho-166_rotten-1,iːpakada,1289,false,expert,,- - - - - - iː
 Tariana-166_rotten-1-1,Tariana-166_rotten-1,nikaulipakawanianã,1289,false,expert,,n i k a u l i p a k a w a n i a n ã,false,expert
 Mauliene-166_rotten-1-1,Mauliene-166_rotten-1,ɽipakawa,1289,false,expert,,- - - - - ɽ i p a k a w a - - - - -,false,expert
 Werekena-166_rotten-1-1,Werekena-166_rotten-1,tʃitʃili,70,false,expert,,tʃ i tʃ i l i,false,expert
-Ehe-159_red-1-1,Ehe-159_red-1,iːrai,1936,false,expert,,iː ɾ a - - - - i - -,false,expert
+Ehe-159_red-1-1,Ehe-159_red-1,iːrai,1936,false,expert,,iː ɾ a - i - - - - -,false,expert
 Oho-159_red-1-1,Oho-159_red-1,iːraidale,1936,false,expert,,iː ɾ a - i - d a l e,false,expert
 Hohoodene-159_red-1-1,Hohoodene-159_red-1,iːʐajdaj,1936,false,expert,,iː ʐ a - - j d a j -,false,expert
 Aha-159_red-1-1,Aha-159_red-1,iraidali,1936,false,expert,,i ɾ a - i - d a l i,false,expert
@@ -1120,20 +1120,20 @@ Kowaidakenai-159_red-1-1,Kowaidakenai-159_red-1,iɽaikani,1936,false,expert,,i �
 Werekena-159_red-1-1,Werekena-159_red-1,iɾaɽi,1936,false,expert,,i ɾ a ɽ i - - - - -,false,expert
 Tariana-159_red-1-1,Tariana-159_red-1,iɾikanuka,1936,false,expert,,i ɾ i k a - n u k a,false,expert
 Dzawinai-159_red-1-1,Dzawinai-159_red-1,iʐaj,1936,false,expert,,i ʐ a - - - - - j -,false,expert
-Moliwene-159_red-1-1,Moliwene-159_red-1,iʐajdaɽi,1936,false,expert,,i ʐ a j - - d a ɽ i,false,expert
-Waliperi-159_red-1-1,Waliperi-159_red-1,iʐajdaɽi,1936,false,expert,,i ʐ a j - - d a ɽ i,false,expert
+Moliwene-159_red-1-1,Moliwene-159_red-1,iʐajdaɽi,1936,false,expert,,i ʐ a - - j d a ɽ i,false,expert
+Waliperi-159_red-1-1,Waliperi-159_red-1,iʐajdaɽi,1936,false,expert,,i ʐ a - - j d a ɽ i,false,expert
 Mauliene-159_red-1-1,Mauliene-159_red-1,iʐájkani,1936,false,expert,,i ʐ a - - j k a n i,false,expert
-Aha-56_drink-1-1,Aha-56_drink-1,iraketi,343,false,expert,,- i - ɾ a k - e t i,false,expert
-Oho-56_drink-1-1,Oho-56_drink-1,iraketi,343,false,expert,,- i - ɾ a k - e t i,false,expert
-Ehe-56_drink-1-1,Ehe-56_drink-1,irakheti,343,false,expert,,- i - ɾ a kʰ - e t i,false,expert
+Aha-56_drink-1-1,Aha-56_drink-1,iraketi,343,false,expert,,- - i - ɾ a k e t i,false,expert
+Oho-56_drink-1-1,Oho-56_drink-1,iraketi,343,false,expert,,- - i - ɾ a k e t i,false,expert
+Ehe-56_drink-1-1,Ehe-56_drink-1,irakheti,343,false,expert,,- - i - ɾ a kʰ e t i,false,expert
 Werekena-56_drink-1-1,Werekena-56_drink-1,namihɐ,355,false,expert,,n a m i h ɐ,false,expert
-Kowaidakenai-56_drink-1-1,Kowaidakenai-56_drink-1,nuiʐaka,343,false,expert,,n u - - i ʐ - a k a,false,expert
-Mauliene-56_drink-1-1,Mauliene-56_drink-1,nuiʐaka,343,false,expert,,n u - - i ʐ - a k a,false,expert
-Dzawinai-56_drink-1-1,Dzawinai-56_drink-1,nuiʐaka,343,false,expert,,n u - - i ʐ - a k a,false,expert
-Tariana-56_drink-1-1,Tariana-56_drink-1,pajɾanipɛ,343,false,expert,,p a j ɾ a n - i p ɛ,false,expert
-Hohoodene-56_drink-1-1,Hohoodene-56_drink-1,piʐa,343,false,expert,,p i - - - ʐ - a - -,false,expert
+Kowaidakenai-56_drink-1-1,Kowaidakenai-56_drink-1,nuiʐaka,343,false,expert,,n u i - ʐ a k a - -,false,expert
+Mauliene-56_drink-1-1,Mauliene-56_drink-1,nuiʐaka,343,false,expert,,n u i - ʐ a k a - -,false,expert
+Dzawinai-56_drink-1-1,Dzawinai-56_drink-1,nuiʐaka,343,false,expert,,n u i - ʐ a k a - -,false,expert
+Tariana-56_drink-1-1,Tariana-56_drink-1,pajɾanipɛ,343,false,expert,,p - a j ɾ a n i p ɛ,false,expert
+Hohoodene-56_drink-1-1,Hohoodene-56_drink-1,piʐa,343,false,expert,,p - i - ʐ a - - - -,false,expert
 Waliperi-56_drink-1-1,Waliperi-56_drink-1,ɽiawakawa,353,false,expert,,ɽ i a w a k a w a,false,expert
-Moliwene-56_drink-1-1,Moliwene-56_drink-1,wajʐaka,343,false,expert,,w a - - i ʐ - a k a,false,expert
+Moliwene-56_drink-1-1,Moliwene-56_drink-1,wajʐaka,343,false,expert,,w a i - ʐ a k a - -,false,expert
 Hohoodene-187_smoke-1-1,Hohoodene-187_smoke-1,iːta,1482,false,expert,,- - - - - - iː t a - - - - - - - -,false,expert
 Dzawinai-187_smoke-1-1,Dzawinai-187_smoke-1,itaː,1482,false,expert,,- - - - - - i t aː - - - - - - - -,false,expert
 Aha-187_smoke-1-1,Aha-187_smoke-1,itakati,1482,false,expert,,- - - - - - i t a k a t i - - - -,false,expert
@@ -1145,17 +1145,17 @@ Kowaidakenai-187_smoke-1-1,Kowaidakenai-187_smoke-1,ɽitaːka,1482,false,expert,
 Werekena-187_smoke-1-1,Werekena-187_smoke-1,sjaɾiɾi,1493,false,expert,,s j a ɾ i ɾ i,false,expert
 Ehe-187_smoke-1-1,Ehe-187_smoke-1,tamana,1482,false,expert,,- - - - - - - t a m a n a - - - -,false,expert
 Moliwene-187_smoke-1-1,Moliwene-187_smoke-1,tidzɛ etaka,1482,false,expert,,t i dz ɛ # - e t a k a - - - - - -,false,expert
-Ehe-30_black-1-1,Ehe-30_black-1,iːta,160,false,expert,,- - iː t a - - - - - - -,false,expert
-Oho-30_black-1-1,Oho-30_black-1,iːtadale,160,false,expert,,- - iː t a - d a l e - -,false,expert
-Aha-30_black-1-1,Aha-30_black-1,iːtadali,160,false,expert,,- - iː t a - d a l i - -,false,expert
-Hohoodene-30_black-1-1,Hohoodene-30_black-1,iːtadaɽi,160,false,expert,,- - iː t a - d a ɽ i - -,false,expert
-Dzawinai-30_black-1-1,Dzawinai-30_black-1,iːtadaɽi,160,false,expert,,- - iː t a - d a ɽ i - -,false,expert
-Waliperi-30_black-1-1,Waliperi-30_black-1,ipadaɽi,160,false,expert,,- - i p a - d a ɽ i - -,false,expert
-Mauliene-30_black-1-1,Mauliene-30_black-1,ithakani,160,false,expert,,- - i tʰ a - k a n i - -,false,expert
-Moliwene-30_black-1-1,Moliwene-30_black-1,iʈadaɽi,160,false,expert,,- - i t a - d a ɽ i - -,false,expert
-Kowaidakenai-30_black-1-1,Kowaidakenai-30_black-1,kaidaːkaɽi,160,false,expert,,k a i d aː - k a ɽ i - -,false,expert
+Ehe-30_black-1-1,Ehe-30_black-1,iːta,160,false,expert,,- - iː - - t a - - - - - - - -,false,expert
+Oho-30_black-1-1,Oho-30_black-1,iːtadale,160,false,expert,,- - iː t a d a l e - - - - - -,false,expert
+Aha-30_black-1-1,Aha-30_black-1,iːtadali,160,false,expert,,- - iː t a d a l i - - - - - -,false,expert
+Hohoodene-30_black-1-1,Hohoodene-30_black-1,iːtadaɽi,160,false,expert,,- - iː t a d a ɽ i - - - - - -,false,expert
+Dzawinai-30_black-1-1,Dzawinai-30_black-1,iːtadaɽi,160,false,expert,,- - iː t a d a ɽ i - - - - - -,false,expert
+Waliperi-30_black-1-1,Waliperi-30_black-1,ipadaɽi,160,false,expert,,- - i p a d a ɽ i - - - - - -,false,expert
+Mauliene-30_black-1-1,Mauliene-30_black-1,ithakani,160,false,expert,,- - i tʰ a k a n i - - - - - -,false,expert
+Moliwene-30_black-1-1,Moliwene-30_black-1,iʈadaɽi,160,false,expert,,- - i t a d a ɽ i - - - - - -,false,expert
+Kowaidakenai-30_black-1-1,Kowaidakenai-30_black-1,kaidaːkaɽi,160,false,expert,,k a i d aː k a ɽ i - - - - - -,false,expert
 Werekena-30_black-1-1,Werekena-30_black-1,sɛɾeɾi,161,false,expert,,s ɛ ɾ e ɾ i,false,expert
-Tariana-30_black-1-1,Tariana-30_black-1,taːdaɔmanʊka,160,false,expert,,t - aː d a ɔ m a n ʊ k a,false,expert
+Tariana-30_black-1-1,Tariana-30_black-1,taːdaɔmanʊka,160,false,expert,,- - - t aː d a - ɔ m a n ʊ k a,false,expert
 Tariana-100_louse-1-1,Tariana-100_louse-1,inisi,944,false,expert,,i n i s i,false,expert
 Aha-100_louse-1-1,Aha-100_louse-1,toːida,934,false,expert,,t oː i d a,false,expert
 Werekena-100_louse-1-1,Werekena-100_louse-1,tsuita,934,false,expert,,ts u i t a,false,expert
@@ -1170,14 +1170,14 @@ Dzawinai-100_louse-1-1,Dzawinai-100_louse-1,tuida,934,false,expert,,t u i d a,fa
 Ehe-110_hunt-1-1,Ehe-110_hunt-1,iːtsalataketi,49,false,expert,,iː ts a l a t a k e t i,false,expert
 Oho-110_hunt-1-1,Oho-110_hunt-1,ikasaːketi,47,false,expert,,i k a s aː k e t i,false,expert
 Aha-110_hunt-1-1,Aha-110_hunt-1,ikuperetakada,818,false,expert,,i k u p e ɾ e t a k a d a,false,expert
-Mauliene-170_salt-1-1,Mauliene-170_salt-1,ikiʐa,1323,false,expert,,- - i k i ʐ a - -,false,expert
-Hohoodene-170_salt-1-1,Hohoodene-170_salt-1,jukidzata,1323,false,expert,,j - u k i dz a t a,false,expert
-Werekena-170_salt-1-1,Werekena-170_salt-1,jukiɾa,1323,false,expert,,j - u k i ɾ a - -,false,expert
-Moliwene-170_salt-1-1,Moliwene-170_salt-1,jukiʐa,1323,false,expert,,j - u k i ʐ a - -,false,expert
-Waliperi-170_salt-1-1,Waliperi-170_salt-1,nukiʐa,1323,false,expert,,n - u k i ʐ a - -,false,expert
-Aha-170_salt-1-1,Aha-170_salt-1,jukira,1323,false,expert,,j - u k i ɾ a - -,false,expert
-Ehe-170_salt-1-1,Ehe-170_salt-1,jukira,1323,false,expert,,j - u k i ɾ a - -,false,expert
-Oho-170_salt-1-1,Oho-170_salt-1,jukira,1323,false,expert,,j - u k i ɾ a - -,false,expert
+Mauliene-170_salt-1-1,Mauliene-170_salt-1,ikiʐa,1323,false,expert,,- i k i ʐ a - -,false,expert
+Hohoodene-170_salt-1-1,Hohoodene-170_salt-1,jukidzata,1323,false,expert,,j u k i dz a t a,false,expert
+Werekena-170_salt-1-1,Werekena-170_salt-1,jukiɾa,1323,false,expert,,j u k i ɾ a - -,false,expert
+Moliwene-170_salt-1-1,Moliwene-170_salt-1,jukiʐa,1323,false,expert,,j u k i ʐ a - -,false,expert
+Waliperi-170_salt-1-1,Waliperi-170_salt-1,nukiʐa,1323,false,expert,,n u k i ʐ a - -,false,expert
+Aha-170_salt-1-1,Aha-170_salt-1,jukira,1323,false,expert,,j u k i ɾ a - -,false,expert
+Ehe-170_salt-1-1,Ehe-170_salt-1,jukira,1323,false,expert,,j u k i ɾ a - -,false,expert
+Oho-170_salt-1-1,Oho-170_salt-1,jukira,1323,false,expert,,j u k i ɾ a - -,false,expert
 Hohoodene-65_far-1-1,Hohoodene-65_far-1,iakahɛ,464,false,expert,,- - - j a k a h ɛ - -,false,expert
 Waliperi-65_far-1-1,Waliperi-65_far-1,jaːka,464,false,expert,,- - - j aː k a - - - -,false,expert
 Werekena-65_far-1-1,Werekena-65_far-1,jamɛhə,464,false,expert,,- - - j a m ɛ h ə - -,false,expert
@@ -1186,7 +1186,7 @@ Aha-65_far-1-1,Aha-65_far-1,teːko,455,false,expert,,t eː k o,false,expert
 Mauliene-65_far-1-1,Mauliene-65_far-1,jaka,464,false,expert,,- - - j a k a - - - -,false,expert
 Ehe-65_far-1-1,Ehe-65_far-1,jakaː,464,false,expert,,- - - j a k aː - - - -,false,expert
 Oho-65_far-1-1,Oho-65_far-1,jakaːdale,464,false,expert,,- - - j a k aː d a l e,false,expert
-Aha-157_push-1-1,Aha-157_push-1,ihiaretakada,1218,false,expert,,- i h i a ɾ e t a - k a d a,false,expert
+Aha-157_push-1-1,Aha-157_push-1,ihiaretakada,1218,false,expert,,i h i a ɾ e t a k a d a,false,expert
 Oho-157_push-1-1,Oho-157_push-1,ipetaːketi,1219,false,expert,,- i p e - - t aː k e t i,false,expert
 Tariana-157_push-1-1,Tariana-157_push-1,nakaninaɾukʷitanipɛː,1226,false,expert,,n a k a n i n a ɾ u kʷ i t a n i p ɛː,false,expert
 Mauliene-157_push-1-1,Mauliene-157_push-1,nupedatakani,1219,false,expert,,n u p e d a t a k a n i,false,expert
@@ -1195,37 +1195,37 @@ Ehe-157_push-1-1,Ehe-157_push-1,peːketi,1219,false,expert,,- - p eː - - - - k 
 Dzawinai-157_push-1-1,Dzawinai-157_push-1,piduita,69,false,expert,,p i d u - - i t a - -,false,expert
 Kowaidakenai-157_push-1-1,Kowaidakenai-157_push-1,piphadaka,1219,false,expert,,p i pʰ a - - d a k a - -,false,expert
 Werekena-157_push-1-1,Werekena-157_push-1,pitɛːtɛhə,69,false,expert,,p i t ɛː - t ɛ h ə - -,false,expert
-Aha-29_bite-1-1,Aha-29_bite-1,ihmoaketi,138,false,expert,,- i - mʰ o - a k e t i,false,expert
-Oho-29_bite-1-1,Oho-29_bite-1,inʰuaketi,138,false,expert,,- i - nʰ u - a k e t i,false,expert
-Ehe-29_bite-1-1,Ehe-29_bite-1,inʰuakheti,138,false,expert,,- i - nʰ u - a kʰ e t i,false,expert
-Tariana-29_bite-1-1,Tariana-29_bite-1,nãhmõnĩpɛ,138,false,expert,,n ã - mʰ õ - - n ĩ p ɛ,false,expert
-Mauliene-29_bite-1-1,Mauliene-29_bite-1,nuhuaka,138,false,expert,,n u - h u - a k a - -,false,expert
-Kowaidakenai-29_bite-1-1,Kowaidakenai-29_bite-1,nuhũaka,138,false,expert,,n u - h ũ - a k a - -,false,expert
-Dzawinai-29_bite-1-1,Dzawinai-29_bite-1,nuhũaka,138,false,expert,,n u - h ũ - a k a - -,false,expert
+Aha-29_bite-1-1,Aha-29_bite-1,ihmoaketi,138,false,expert,,- i mʰ o a k e t i,false,expert
+Oho-29_bite-1-1,Oho-29_bite-1,inʰuaketi,138,false,expert,,- i nʰ u a k e t i,false,expert
+Ehe-29_bite-1-1,Ehe-29_bite-1,inʰuakheti,138,false,expert,,- i nʰ u a kʰ e t i,false,expert
+Tariana-29_bite-1-1,Tariana-29_bite-1,nãhmõnĩpɛ,138,false,expert,,n ã mʰ õ - n ĩ p ɛ,false,expert
+Mauliene-29_bite-1-1,Mauliene-29_bite-1,nuhuaka,138,false,expert,,n u h u a k a - -,false,expert
+Kowaidakenai-29_bite-1-1,Kowaidakenai-29_bite-1,nuhũaka,138,false,expert,,n u h ũ a k a - -,false,expert
+Dzawinai-29_bite-1-1,Dzawinai-29_bite-1,nuhũaka,138,false,expert,,n u h ũ a k a - -,false,expert
 Werekena-29_bite-1-1,Werekena-29_bite-1,numutʃitɐni,148,false,expert,,n u m u tʃ i t ɐ n i,false,expert
-Hohoodene-29_bite-1-1,Hohoodene-29_bite-1,pihuɐ̃nⁱ,138,false,expert,,p i - h u - ɐ̃ nⁱ - - -,false,expert
+Hohoodene-29_bite-1-1,Hohoodene-29_bite-1,pihuɐ̃nⁱ,138,false,expert,,p i h u ɐ̃ nⁱ - - -,false,expert
 Moliwene-29_bite-1-1,Moliwene-29_bite-1,tipatekani,139,false,expert,,t i p a t e k a n i,false,expert
-Oho-61_eat-1-1,Oho-61_eat-1,inʰaketi,413,false,expert,,- - - - - - - - i - nʰ - - - - a k e t i,false,expert
-Aha-61_eat-1-1,Aha-61_eat-1,ihñaketi,413,false,expert,,- - - - - - - - i - ɲʰ - - - - a k e t i,false,expert
-Ehe-61_eat-1-1,Ehe-61_eat-1,inʰiakheti,413,false,expert,,- - - - - - - - i - nʰ - i - - a kʰ e t i,false,expert
-Waliperi-61_eat-1-1,Waliperi-61_eat-1,nũĩhj̃ɐ̃ka,413,false,expert,,- - - - - - - - - - n ũ ĩ j̃ʰ - ɐ̃ k a - -,false,expert
-Kowaidakenai-61_eat-1-1,Kowaidakenai-61_eat-1,nuĩj̃haka,413,false,expert,,- - - - - - - - - - n u ĩ j̃ʰ - a k a - -,false,expert
-Dzawinai-61_eat-1-1,Dzawinai-61_eat-1,nuĩj̃haka,413,false,expert,,- - - - - - - - - - n u ĩ jʰ - a k a - -,false,expert
-Mauliene-61_eat-1-1,Mauliene-61_eat-1,nuinʰaka,413,false,expert,,- - - - - - - - - - n u i nʰ - a k a - -,false,expert
+Oho-61_eat-1-1,Oho-61_eat-1,inʰaketi,413,false,expert,,- - - - - - - - i - nʰ - - - a k e t i,false,expert
+Aha-61_eat-1-1,Aha-61_eat-1,ihñaketi,413,false,expert,,- - - - - - - - i - ɲʰ - - - a k e t i,false,expert
+Ehe-61_eat-1-1,Ehe-61_eat-1,inʰiakheti,413,false,expert,,- - - - - - - - i - nʰ - i - a kʰ e t i,false,expert
+Waliperi-61_eat-1-1,Waliperi-61_eat-1,nũĩhj̃ɐ̃ka,413,false,expert,,- - - - - - - - - - n ũ ĩ j̃ʰ ɐ̃ k a - -,false,expert
+Kowaidakenai-61_eat-1-1,Kowaidakenai-61_eat-1,nuĩj̃haka,413,false,expert,,- - - - - - - - - - n u ĩ j̃ʰ a k a - -,false,expert
+Dzawinai-61_eat-1-1,Dzawinai-61_eat-1,nuĩj̃haka,413,false,expert,,- - - - - - - - - - n u ĩ jʰ a k a - -,false,expert
+Mauliene-61_eat-1-1,Mauliene-61_eat-1,nuinʰaka,413,false,expert,,- - - - - - - - - - n u i nʰ a k a - -,false,expert
 Werekena-61_eat-1-1,Werekena-61_eat-1,nukuɽuamihɐ̃,425,false,expert,,n u k u ɽ u a m i h ɐ̃,false,expert
-Tariana-61_eat-1-1,Tariana-61_eat-1,ɲãkasi paĩnʰãnipɛ,413,false,expert,,ɲ ã k a s i # p - - - a ĩ nʰ - ã n i p ɛ,false,expert
-Hohoodene-61_eat-1-1,Hohoodene-61_eat-1,piːj̃ʰãĩ,413,false,expert,,- - - - - - - p - - - - iː j̃ʰ - ã - ĩ - -,false,expert
-Moliwene-61_eat-1-1,Moliwene-61_eat-1,wajnʰĩaka,413,false,expert,,- - - - - - - w a j nʰ - ĩ - - a k a - -,false,expert
+Tariana-61_eat-1-1,Tariana-61_eat-1,ɲãkasi paĩnʰãnipɛ,413,false,expert,,ɲ ã k a s i # p - - - a ĩ nʰ ã n i p ɛ,false,expert
+Hohoodene-61_eat-1-1,Hohoodene-61_eat-1,piːj̃ʰãĩ,413,false,expert,,- - - - - - - p - - - - iː j̃ʰ ã - ĩ - -,false,expert
+Moliwene-61_eat-1-1,Moliwene-61_eat-1,wajnʰĩaka,413,false,expert,,- - - - - - - w a j nʰ - ĩ - a k a - -,false,expert
 Werekena-175_seed-1-1,Werekena-175_seed-1,ĩj̃aha,1381,false,expert,,- ĩ j̃ a h a,false,expert
 Aha-175_seed-1-1,Aha-175_seed-1,liːnaka,1381,false,expert,,l iː n a k a,false,expert
-Ehe-175_seed-1-1,Ehe-175_seed-1,liːshi,1372,false,expert,,l iː ʃ - i,false,expert
+Ehe-175_seed-1-1,Ehe-175_seed-1,liːshi,1372,false,expert,,l iː ʃ i,false,expert
 Oho-175_seed-1-1,Oho-175_seed-1,linaka,1381,false,expert,,l i n a k a,false,expert
 Tariana-175_seed-1-1,Tariana-175_seed-1,napapaniamihipiɾihiː,1380,false,expert,,n a p a p a n i a m i h i p i ɾ i h iː,false,expert
 Hohoodene-175_seed-1-1,Hohoodene-175_seed-1,ɽiːnaka,1381,false,expert,,ɽ iː n a k a,false,expert
-Kowaidakenai-175_seed-1-1,Kowaidakenai-175_seed-1,ɽiʃi,1372,false,expert,,ɽ i ʃ - i,false,expert
-Dzawinai-175_seed-1-1,Dzawinai-175_seed-1,ɽiʃi,1372,false,expert,,ɽ i ʃ - i,false,expert
-Moliwene-175_seed-1-1,Moliwene-175_seed-1,ɽiʐi,1372,false,expert,,ɽ i ʐ - i,false,expert
-Mauliene-175_seed-1-1,Mauliene-175_seed-1,ɽiʐi,1372,false,expert,,ɽ i ʐ - i,false,expert
+Kowaidakenai-175_seed-1-1,Kowaidakenai-175_seed-1,ɽiʃi,1372,false,expert,,ɽ i ʃ i,false,expert
+Dzawinai-175_seed-1-1,Dzawinai-175_seed-1,ɽiʃi,1372,false,expert,,ɽ i ʃ i,false,expert
+Moliwene-175_seed-1-1,Moliwene-175_seed-1,ɽiʐi,1372,false,expert,,ɽ i ʐ i,false,expert
+Mauliene-175_seed-1-1,Mauliene-175_seed-1,ɽiʐi,1372,false,expert,,ɽ i ʐ i,false,expert
 Werekena-62_egg-1-1,Werekena-62_egg-1,ij̃ena,35,false,expert,,i j̃ e n a,false,expert
 Oho-62_egg-1-1,Oho-62_egg-1,lieːfe,426,false,expert,,l i eː f e,false,expert
 Aha-62_egg-1-1,Aha-62_egg-1,liefe,426,false,expert,,l i e f e,false,expert
@@ -1237,9 +1237,9 @@ Waliperi-62_egg-1-1,Waliperi-62_egg-1,ɽiɛhɛ,426,false,expert,,ɽ i ɛ h ɛ,fa
 Moliwene-62_egg-1-1,Moliwene-62_egg-1,ɽiɛwʰɛ,426,false,expert,,ɽ i ɛ wʰ ɛ,false,expert
 Mauliene-62_egg-1-1,Mauliene-62_egg-1,ɽiɛwʰɛ,426,false,expert,,ɽ i ɛ wʰ ɛ,false,expert
 Tariana-62_egg-1-1,Tariana-62_egg-1,ɾiehɛ,426,false,expert,,ɾ i e h ɛ,false,expert
-Aha-180_sing-1-1,Aha-180_sing-1,ikaːntakaita,1404,false,expert,,- i k aː n t a k a i t a,false,expert
-Oho-180_sing-1-1,Oho-180_sing-1,ikantakete,1404,false,expert,,- i k a n t a k - e t e,false,expert
-Ehe-180_sing-1-1,Ehe-180_sing-1,kantaketi,1404,false,expert,,- - k a n t a k - e t i,false,expert
+Aha-180_sing-1-1,Aha-180_sing-1,ikaːntakaita,1404,false,expert,,i k aː n t a k a i t a,false,expert
+Oho-180_sing-1-1,Oho-180_sing-1,ikantakete,1404,false,expert,,i k a n t a k - e t e,false,expert
+Ehe-180_sing-1-1,Ehe-180_sing-1,kantaketi,1404,false,expert,,- k a n t a k - e t i,false,expert
 Werekena-180_sing-1-1,Werekena-180_sing-1,kɐmaɽaɽata,87,false,expert,,- - k ɐ m a ɽ a ɽ a t a,false,expert
 Tariana-180_sing-1-1,Tariana-180_sing-1,naɾapanipɛ,1413,false,expert,,n a ɾ a p a n i p ɛ,false,expert
 Moliwene-180_sing-1-1,Moliwene-180_sing-1,nuahẽtaɛ,1409,false,expert,,n u a h ẽ t a - ɛ,false,expert
@@ -1260,36 +1260,36 @@ Ehe-174_see-1-1,Ehe-174_see-1,ikapaketi,1361,false,expert,,- i k a p a k - e t i
 Oho-174_see-1-1,Oho-174_see-1,ikapaketi,1361,false,expert,,- i k a p a k - e t i,false,expert
 Tariana-174_see-1-1,Tariana-174_see-1,nakanipɛ,1361,false,expert,,n a k a n i p - ɛ - -,false,expert
 Werekena-174_see-1-1,Werekena-174_see-1,nɛtɐmihɐ̃,1370,false,expert,,n ɛ t ɐ m i h ɐ̃,false,expert
-Waliperi-174_see-1-1,Waliperi-174_see-1,nuːtʰi,84,false,expert,,n uː - tʰ i - - - -,false,expert
+Waliperi-174_see-1-1,Waliperi-174_see-1,nuːtʰi,84,false,expert,,n uː - tʰ i - -,false,expert
 Dzawinai-174_see-1-1,Dzawinai-174_see-1,nukapa,1361,false,expert,,n u k a p a - - - - -,false,expert
 Moliwene-174_see-1-1,Moliwene-174_see-1,nukápa,1361,false,expert,,n u k a p a - - - - -,false,expert
 Mauliene-174_see-1-1,Mauliene-174_see-1,nukápa,1361,false,expert,,n u k a p a - - - - -,false,expert
 Kowaidakenai-174_see-1-1,Kowaidakenai-174_see-1,nukapaka,1361,false,expert,,n u k a p a k - a - -,false,expert
 Hohoodene-174_see-1-1,Hohoodene-174_see-1,wakapa,1361,false,expert,,w a k a p a - - - - -,false,expert
-Aha-217_turn-1-1,Aha-217_turn-1,ikapokoitakada,1740,false,expert,,- i k a p o k o i t a k a d a,false,expert
-Oho-217_turn-1-1,Oho-217_turn-1,ikapokoketi,1740,false,expert,,- i k a p o k o - - - k e t i,false,expert
+Aha-217_turn-1-1,Aha-217_turn-1,ikapokoitakada,1740,false,expert,,i k a p o k o i t a k a d a,false,expert
+Oho-217_turn-1-1,Oho-217_turn-1,ikapokoketi,1740,false,expert,,i k a p o k o - - - k e t i,false,expert
 Ehe-217_turn-1-1,Ehe-217_turn-1,ipedokaːkethi,112,false,expert,,i p e d o k aː k e tʰ i,false,expert
-Aha-220_vomit-1-1,Aha-220_vomit-1,ikatakada,1755,false,expert,,- i k a t - a k a d a,false,expert
-Oho-220_vomit-1-1,Oho-220_vomit-1,ikataketi,1755,false,expert,,- i k a t - a k e t i,false,expert
-Ehe-220_vomit-1-1,Ehe-220_vomit-1,kataketi,1755,false,expert,,- - k a t - a k e t i,false,expert
+Aha-220_vomit-1-1,Aha-220_vomit-1,ikatakada,1755,false,expert,,- i k a t a k a d a,false,expert
+Oho-220_vomit-1-1,Oho-220_vomit-1,ikataketi,1755,false,expert,,- i k a t a k e t i,false,expert
+Ehe-220_vomit-1-1,Ehe-220_vomit-1,kataketi,1755,false,expert,,- - k a t a k e t i,false,expert
 Moliwene-220_vomit-1-1,Moliwene-220_vomit-1,nukapʰɛ,1756,false,expert,,n u k a pʰ ɛ,false,expert
-Hohoodene-220_vomit-1-1,Hohoodene-220_vomit-1,nukatʰaka,1755,false,expert,,n u k a tʰ - a k a - -,false,expert
-Mauliene-220_vomit-1-1,Mauliene-220_vomit-1,nukathaka,1755,false,expert,,n u k a tʰ - a k a - -,false,expert
-Dzawinai-220_vomit-1-1,Dzawinai-220_vomit-1,ɽikatha,1755,false,expert,,ɽ i k a tʰ - a - - - -,false,expert
-Kowaidakenai-220_vomit-1-1,Kowaidakenai-220_vomit-1,ɽikathakawa,1755,false,expert,,ɽ i k a tʰ - a k a w a,false,expert
+Hohoodene-220_vomit-1-1,Hohoodene-220_vomit-1,nukatʰaka,1755,false,expert,,n u k a tʰ a k a - -,false,expert
+Mauliene-220_vomit-1-1,Mauliene-220_vomit-1,nukathaka,1755,false,expert,,n u k a tʰ a k a - -,false,expert
+Dzawinai-220_vomit-1-1,Dzawinai-220_vomit-1,ɽikatha,1755,false,expert,,ɽ i k a tʰ a - - - -,false,expert
+Kowaidakenai-220_vomit-1-1,Kowaidakenai-220_vomit-1,ɽikathakawa,1755,false,expert,,ɽ i k a tʰ a k a w a,false,expert
 Werekena-220_vomit-1-1,Werekena-220_vomit-1,tejahɐ̃,1764,false,expert,,t e j a h ɐ̃,false,expert
 Aha-126_lightv-1-1,Aha-126_lightv-1,ikeratakaita,911,false,expert,,i k e ɾ a t a k a i t a,false,expert
 Oho-126_lightv-1-1,Oho-126_lightv-1,ikerataketi,911,false,expert,,i k e ɾ a t a k - e t i,false,expert
-Ehe-125_lying-1-1,Ehe-125_lying-1,isruaːkti,951,false,expert,,- i s ɾ u - aː k t i - - - - - -,false,expert
+Ehe-125_lying-1-1,Ehe-125_lying-1,isruaːkti,951,false,expert,,- i s ɾ u aː k t i - - - - - -,false,expert
 Oho-125_lying-1-1,Oho-125_lying-1,itakaːketi,945,false,expert,,i t a k aː k e t i - - -,false,expert
-Tariana-125_lying-1-1,Tariana-125_lying-1,nitsuakanʊkʷanʰɛ̃,951,false,expert,,n i ts - u - a k - a n ʊ kʷ a nʰ ɛ̃,false,expert
-Moliwene-125_lying-1-1,Moliwene-125_lying-1,noʂoaka,951,false,expert,,n o ʂ - o - a k - a - - - - - -,false,expert
-Mauliene-125_lying-1-1,Mauliene-125_lying-1,nusuakawa,951,false,expert,,n u s - u - a k - a w a - - - -,false,expert
-Kowaidakenai-125_lying-1-1,Kowaidakenai-125_lying-1,nuʂuaka,951,false,expert,,n u ʂ - u - a k - a - - - - - -,false,expert
-Werekena-125_lying-1-1,Werekena-125_lying-1,nutuɐ̃m̥ɐ̃baɽa,951,false,expert,,n u t - u - ɐ̃ mʰ - ɐ̃ b a ɽ a - -,false,expert
+Tariana-125_lying-1-1,Tariana-125_lying-1,nitsuakanʊkʷanʰɛ̃,951,false,expert,,n i ts - u a k - a n ʊ kʷ a nʰ ɛ̃,false,expert
+Moliwene-125_lying-1-1,Moliwene-125_lying-1,noʂoaka,951,false,expert,,n o ʂ - o a k - a - - - - - -,false,expert
+Mauliene-125_lying-1-1,Mauliene-125_lying-1,nusuakawa,951,false,expert,,n u s - u a k - a w a - - - -,false,expert
+Kowaidakenai-125_lying-1-1,Kowaidakenai-125_lying-1,nuʂuaka,951,false,expert,,n u ʂ - u a k - a - - - - - -,false,expert
+Werekena-125_lying-1-1,Werekena-125_lying-1,nutuɐ̃m̥ɐ̃baɽa,951,false,expert,,n u t - u ɐ̃ mʰ - ɐ̃ b a ɽ a - -,false,expert
 Hohoodene-125_lying-1-1,Hohoodene-125_lying-1,ɽikoakawa,51,false,expert,,ɽ i k o a k a w a,false,expert
-Waliperi-125_lying-1-1,Waliperi-125_lying-1,ɽiʂoakawa,951,false,expert,,ɽ i ʂ - o - a k - a w a - - - -,false,expert
-Dzawinai-125_lying-1-1,Dzawinai-125_lying-1,ɽiʂuakawa,951,false,expert,,ɽ i ʂ - u - a k - a w a - - - -,false,expert
+Waliperi-125_lying-1-1,Waliperi-125_lying-1,ɽiʂoakawa,951,false,expert,,ɽ i ʂ - o a k - a w a - - - -,false,expert
+Dzawinai-125_lying-1-1,Dzawinai-125_lying-1,ɽiʂuakawa,951,false,expert,,ɽ i ʂ - u a k - a w a - - - -,false,expert
 Aha-125_lying-1-1,Aha-125_lying-1,jakadajoa,945,false,expert,,- - - j a k a d a j o a,false,expert
 Aha-184_sleep-1-1,Aha-184_sleep-1,imaːkada,1466,false,expert,,- - - i m aː k a d a,false,expert
 Oho-184_sleep-1-1,Oho-184_sleep-1,imaːkete,1466,false,expert,,- - - i m aː k e t e,false,expert
@@ -1302,20 +1302,20 @@ Werekena-184_sleep-1-1,Werekena-184_sleep-1,nutʃimami,1466,false,expert,,n u t�
 Tariana-184_sleep-1-1,Tariana-184_sleep-1,tupemawãni,1465,false,expert,,t u p e m a w ã n i,false,expert
 Hohoodene-184_sleep-1-1,Hohoodene-184_sleep-1,wemaːka,1466,false,expert,,w - - e m aː k a - -,false,expert
 Moliwene-184_sleep-1-1,Moliwene-184_sleep-1,w̥ʰɛmaːka,1466,false,expert,,wʰ - - ɛ m aː k a - -,false,expert
-Mauliene-36_breast-1-1,Mauliene-36_breast-1,ina ʐini,213,false,expert,,i n a # - - ʐ i - n i,false,expert
+Mauliene-36_breast-1-1,Mauliene-36_breast-1,ina ʐini,213,false,expert,,i n a # ʐ - - i - n i,false,expert
 Hohoodene-36_breast-1-1,Hohoodene-36_breast-1,nuini,213,false,expert,,- - - - n u - i - n i,false,expert
 Werekena-36_breast-1-1,Werekena-36_breast-1,nutʃini,213,false,expert,,- - - - n u tʃ i - n i,false,expert
-Tariana-36_breast-1-1,Tariana-36_breast-1,pəjniː,213,false,expert,,- - - - - - p ə j n iː,false,expert
-Moliwene-36_breast-1-1,Moliwene-36_breast-1,ɽiːni,213,false,expert,,- - - - - - ɽ iː - n i,false,expert
-Dzawinai-36_breast-1-1,Dzawinai-36_breast-1,ɽiːni,213,false,expert,,- - - - - - ɽ iː - n i,false,expert
+Tariana-36_breast-1-1,Tariana-36_breast-1,pəjniː,213,false,expert,,- - - - p - - ə j n iː,false,expert
+Moliwene-36_breast-1-1,Moliwene-36_breast-1,ɽiːni,213,false,expert,,- - - - ɽ - - iː - n i,false,expert
+Dzawinai-36_breast-1-1,Dzawinai-36_breast-1,ɽiːni,213,false,expert,,- - - - ɽ - - iː - n i,false,expert
 Kowaidakenai-36_breast-1-1,Kowaidakenai-36_breast-1,ɽitini,213,false,expert,,- - - - ɽ i t i - n i,false,expert
-Ehe-34_bone-1-1,Ehe-34_bone-1,inapi,184,false,expert,,- i n a p i - -,false,expert
-Aha-34_bone-1-1,Aha-34_bone-1,liapi,184,false,expert,,l i - a p i - -,false,expert
-Oho-34_bone-1-1,Oho-34_bone-1,liapi,184,false,expert,,l i - a p i - -,false,expert
-Tariana-34_bone-1-1,Tariana-34_bone-1,ɲãpi,184,false,expert,,- - ɲ ã p i - -,false,expert
-Hohoodene-34_bone-1-1,Hohoodene-34_bone-1,ɽiapi,184,false,expert,,ɽ i - a p i - -,false,expert
-Mauliene-34_bone-1-1,Mauliene-34_bone-1,ɽiapi,184,false,expert,,ɽ i - a p i - -,false,expert
-Waliperi-34_bone-1-1,Waliperi-34_bone-1,ɽiapi,184,false,expert,,ɽ i - a p i - -,false,expert
+Ehe-34_bone-1-1,Ehe-34_bone-1,inapi,184,false,expert,,- i n a p i,false,expert
+Aha-34_bone-1-1,Aha-34_bone-1,liapi,184,false,expert,,l i - a p i,false,expert
+Oho-34_bone-1-1,Oho-34_bone-1,liapi,184,false,expert,,l i - a p i,false,expert
+Tariana-34_bone-1-1,Tariana-34_bone-1,ɲãpi,184,false,expert,,- - ɲ ã p i,false,expert
+Hohoodene-34_bone-1-1,Hohoodene-34_bone-1,ɽiapi,184,false,expert,,ɽ i - a p i,false,expert
+Mauliene-34_bone-1-1,Mauliene-34_bone-1,ɽiapi,184,false,expert,,ɽ i - a p i,false,expert
+Waliperi-34_bone-1-1,Waliperi-34_bone-1,ɽiapi,184,false,expert,,ɽ i - a p i,false,expert
 Werekena-34_bone-1-1,Werekena-34_bone-1,simati,194,false,expert,,s i m a t i,false,expert
 Aha-191_split-1-1,Aha-191_split-1,iniweːtakada,97,false,expert,,i n i w eː t a k a d a,false,expert
 Oho-191_split-1-1,Oho-191_split-1,itokoaketi,100,false,expert,,i t o k o a k e t i,false,expert
@@ -1327,9 +1327,9 @@ Hohoodene-191_split-1-1,Hohoodene-191_split-1,pakeːtakɐni,97,false,expert,,- p
 Kowaidakenai-191_split-1-1,Kowaidakenai-191_split-1,pimataka,99,false,expert,,p i m a t a k a - -,false,expert
 Dzawinai-191_split-1-1,Dzawinai-191_split-1,pimataka,99,false,expert,,p i m a t a k a - -,false,expert
 Werekena-191_split-1-1,Werekena-191_split-1,pitsopɛhə,1525,false,expert,,p i ts o p ɛ h ə,false,expert
-Aha-47_count-1-1,Aha-47_count-1,iniwetakada,279,false,expert,,- i n i w e t a k a d a,false,expert
-Oho-47_count-1-1,Oho-47_count-1,iniwetaketi,279,false,expert,,- i n i w e t a k e t i,false,expert
-Ehe-47_count-1-1,Ehe-47_count-1,nuwetaːketi,279,false,expert,,- - n u w e t aː k e t i,false,expert
+Aha-47_count-1-1,Aha-47_count-1,iniwetakada,279,false,expert,,i n i w e t a k a d a,false,expert
+Oho-47_count-1-1,Oho-47_count-1,iniwetaketi,279,false,expert,,i n i w e t a k e t i,false,expert
+Ehe-47_count-1-1,Ehe-47_count-1,nuwetaːketi,279,false,expert,,- n u w e t aː k e t i,false,expert
 Aha-72_fight-1-1,Aha-72_fight-1,inoakakada,496,false,expert,,i n o a k a k a d a,false,expert
 Oho-72_fight-1-1,Oho-72_fight-1,inoakaketi,496,false,expert,,i n o a k a k e t i,false,expert
 Ehe-72_fight-1-1,Ehe-72_fight-1,inuakaita,496,false,expert,,i n u a k a - i t a,false,expert
@@ -1382,7 +1382,7 @@ Hohoodene-233_wife-1-1,Hohoodene-233_wife-1,nuino,1871,false,expert,,n u i n o,f
 Moliwene-233_wife-1-1,Moliwene-233_wife-1,ɽiːnu,1871,false,expert,,ɽ - iː n u,false,expert
 Mauliene-233_wife-1-1,Mauliene-233_wife-1,ɽinu,1871,false,expert,,ɽ - i n u,false,expert
 Oho-48_cut-1-1,Oho-48_cut-1,itakaːketi,281,false,expert,,- i t a k - aː k e t i,false,expert
-Aha-48_cut-1-1,Aha-48_cut-1,ijowakaita,280,false,expert,,- - i j o w a k a i t a,false,expert
+Aha-48_cut-1-1,Aha-48_cut-1,ijowakaita,280,false,expert,,i j o w a k a i t a,false,expert
 Tariana-48_cut-1-1,Tariana-48_cut-1,napisanipɛ,288,false,expert,,n a p i s a n i p ɛ,false,expert
 Waliperi-48_cut-1-1,Waliperi-48_cut-1,nutakʰaka,281,false,expert,,n u t a kʰ - a k a - -,false,expert
 Mauliene-48_cut-1-1,Mauliene-48_cut-1,nuthaka,281,false,expert,,n u tʰ a k - a - - - -,false,expert
@@ -1404,11 +1404,11 @@ Oho-16_animal-1-1,Oho-16_animal-1,itsiri,48,false,expert,,i ts i ɾ i,false,expe
 Ehe-16_animal-1-1,Ehe-16_animal-1,kufeːti,46,false,expert,,k u f eː t i,false,expert
 Aha-16_animal-1-1,Aha-16_animal-1,maːhikali,45,false,expert,,m aː h i k a l i,false,expert
 Tariana-88_fur-1-1,Tariana-88_fur-1,itʃiaɾɛ,691,false,expert,,- i tʃ i - a ɾ ɛ - - - - - - - - - - -,false,expert
-Moliwene-88_fur-1-1,Moliwene-88_fur-1,nuidzo,689,false,expert,,n u - i dz o - - - -,false,expert
-Werekena-88_fur-1-1,Werekena-88_fur-1,nuitu,689,false,expert,,n u - i t u - - - -,false,expert
+Moliwene-88_fur-1-1,Moliwene-88_fur-1,nuidzo,689,false,expert,,n u - i dz o - -,false,expert
+Werekena-88_fur-1-1,Werekena-88_fur-1,nuitu,689,false,expert,,n u - i t u - -,false,expert
 Hohoodene-88_fur-1-1,Hohoodene-88_fur-1,nutʃikoɽɛ,691,false,expert,,n u tʃ i k o ɽ ɛ - - - - - - - - - - -,false,expert
-Waliperi-88_fur-1-1,Waliperi-88_fur-1,ɽiːdzo,689,false,expert,,ɽ - - iː dz o - - - -,false,expert
-Mauliene-88_fur-1-1,Mauliene-88_fur-1,ɽizo,689,false,expert,,ɽ - - i z o - - - -,false,expert
+Waliperi-88_fur-1-1,Waliperi-88_fur-1,ɽiːdzo,689,false,expert,,ɽ iː dz o - - - -,false,expert
+Mauliene-88_fur-1-1,Mauliene-88_fur-1,ɽizo,689,false,expert,,ɽ i z o - - - -,false,expert
 Waliperi-107_horn-1-1,Waliperi-107_horn-1,itua,808,false,expert,,- i t u - a,false,expert
 Tariana-107_horn-1-1,Tariana-107_horn-1,litsawi,808,false,expert,,l i ts a w i,false,expert
 Hohoodene-107_horn-1-1,Hohoodene-107_horn-1,ɽitsowa,808,false,expert,,ɽ i ts o w a,false,expert
@@ -1449,17 +1449,17 @@ Dzawinai-26_below-1-1,Dzawinai-26_below-1,ɾiapite,114,false,expert,,ɾ i - a p 
 Tariana-26_below-1-1,Tariana-26_below-1,wapisakumapʰɛˑ,114,false,expert,,- - w a p i s a k u m a pʰ ɛ,false,expert
 Hohoodene-243_boyyoungman-1-1,Hohoodene-243_boyyoungman-1,nuːpátakɐni,205,false,expert,,n uː p a t a k ɐ n i,false,expert
 Mauliene-243_boyyoungman-1-1,Mauliene-243_boyyoungman-1,nuːpátakɐni,205,false,expert,,n uː p a t a k ɐ n i,false,expert
-Aha-181_sit-1-1,Aha-181_sit-1,joːfakada,1421,false,expert,,j - oː f - a k a d a,false,expert
-Oho-181_sit-1-1,Oho-181_sit-1,johaːketi,1421,false,expert,,j - o h - aː k e t i,false,expert
-Moliwene-181_sit-1-1,Moliwene-181_sit-1,nũhuákawa,1421,false,expert,,n - ũ h u a k a w a,false,expert
-Mauliene-181_sit-1-1,Mauliene-181_sit-1,nũhuákawa,1421,false,expert,,n - ũ h u a k a w a,false,expert
-Ehe-181_sit-1-1,Ehe-181_sit-1,ofaketi,1421,false,expert,,- - o f - a k e t i,false,expert
+Aha-181_sit-1-1,Aha-181_sit-1,joːfakada,1421,false,expert,,j oː - f - a k a d a,false,expert
+Oho-181_sit-1-1,Oho-181_sit-1,johaːketi,1421,false,expert,,j o - h - aː k e t i,false,expert
+Moliwene-181_sit-1-1,Moliwene-181_sit-1,nũhuákawa,1421,false,expert,,n ũ - h u a k a w a,false,expert
+Mauliene-181_sit-1-1,Mauliene-181_sit-1,nũhuákawa,1421,false,expert,,n ũ - h u a k a w a,false,expert
+Ehe-181_sit-1-1,Ehe-181_sit-1,ofaketi,1421,false,expert,,- o - f - a k e t i,false,expert
 Werekena-181_sit-1-1,Werekena-181_sit-1,pisiawa,1426,false,expert,,p i s i a w a,false,expert
-Dzawinai-181_sit-1-1,Dzawinai-181_sit-1,ɽiɸa,1421,false,expert,,ɽ - - - - - - i ɸ a,false,expert
+Dzawinai-181_sit-1-1,Dzawinai-181_sit-1,ɽiɸa,1421,false,expert,,ɽ i - - - - - - ɸ a,false,expert
 Waliperi-181_sit-1-1,Waliperi-181_sit-1,ɽiũhĩɐ̃kawa,1421,false,expert,,ɽ i ũ h ĩ ɐ̃ k a w a,false,expert
 Kowaidakenai-181_sit-1-1,Kowaidakenai-181_sit-1,ɽiuhuakawa,1421,false,expert,,ɽ i u h u a k a w a,false,expert
 Tariana-181_sit-1-1,Tariana-181_sit-1,wahanukanuki,1425,false,expert,,w a h a n u k a n u k i,false,expert
-Hohoodene-181_sit-1-1,Hohoodene-181_sit-1,wahoakawa,1421,false,expert,,w - a h o a k a w a,false,expert
+Hohoodene-181_sit-1-1,Hohoodene-181_sit-1,wahoakawa,1421,false,expert,,w a - h o a k a w a,false,expert
 Aha-176_sew-1-1,Aha-176_sew-1,joːkokada,1382,false,expert,,j oː k o k a d a,false,expert
 Oho-176_sew-1-1,Oho-176_sew-1,jokoketi,1382,false,expert,,j o k o k e t i,false,expert
 Tariana-176_sew-1-1,Tariana-176_sew-1,nakunipɛ,1390,false,expert,,n a k u n i p ɛ,false,expert
@@ -1471,14 +1471,14 @@ Werekena-176_sew-1-1,Werekena-176_sew-1,piaɾitɛhə,1391,false,expert,,p i a ɾ
 Werekena-227_when-1-1,Werekena-227_when-1,jomiɾɛhɐ̃,1832,false,expert,,j o m i ɾ ɛ h ɐ̃,false,expert
 Kowaidakenai-227_when-1-1,Kowaidakenai-227_when-1,kaidzukuda,1823,false,expert,,k a i dz u k u d a,false,expert
 Waliperi-227_when-1-1,Waliperi-227_when-1,kenakuda,1823,false,expert,,k e - n a k u d a,false,expert
-Moliwene-227_when-1-1,Moliwene-227_when-1,koamkawɽ̥ʰi,1821,false,expert,,k o - a m k a - - w ɽʰ i,false,expert
-Mauliene-227_when-1-1,Mauliene-227_when-1,koamkohi,1821,false,expert,,k o - a m k - - o - h i,false,expert
+Moliwene-227_when-1-1,Moliwene-227_when-1,koamkawɽ̥ʰi,1821,false,expert,,k o - a m k a w - ɽʰ i,false,expert
+Mauliene-227_when-1-1,Mauliene-227_when-1,koamkohi,1821,false,expert,,k o - a m k - - o h i,false,expert
 Tariana-227_when-1-1,Tariana-227_when-1,koimakahãdeinãkoikapisɛ,1831,false,expert,,k o i m a k a h ã d e i n ã k o i k a p i s ɛ,false,expert
-Hohoodene-227_when-1-1,Hohoodene-227_when-1,kɔ̃kɔhĩ,1821,false,expert,,k ɔ̃ - - - k - - ɔ - h ĩ,false,expert
+Hohoodene-227_when-1-1,Hohoodene-227_when-1,kɔ̃kɔhĩ,1821,false,expert,,k ɔ̃ - - - k - - ɔ h ĩ,false,expert
 Ehe-227_when-1-1,Ehe-227_when-1,kuaːdzokoːda,1823,false,expert,,k u aː dz o k oː d a,false,expert
-Oho-227_when-1-1,Oho-227_when-1,kuakaori,1821,false,expert,,k u - a - k a - o - ɾ i,false,expert
-Aha-227_when-1-1,Aha-227_when-1,kuakhaoli,1821,false,expert,,k u - a - kʰ a - o - l i,false,expert
-Dzawinai-227_when-1-1,Dzawinai-227_when-1,kwamekawaɽhi,1821,false,expert,,kʷ a m e - k a w a - ɽʰ i,false,expert
+Oho-227_when-1-1,Oho-227_when-1,kuakaori,1821,false,expert,,k u - a - k a - o ɾ i,false,expert
+Aha-227_when-1-1,Aha-227_when-1,kuakhaoli,1821,false,expert,,k u - a - kʰ a - o l i,false,expert
+Dzawinai-227_when-1-1,Dzawinai-227_when-1,kwamekawaɽhi,1821,false,expert,,kʷ a m e - k a w a ɽʰ i,false,expert
 Hohoodene-22_alive-1-1,Hohoodene-22_alive-1,kaːhikɐni,21,false,expert,,k aː h i k ɐ n i,false,expert
 Dzawinai-22_alive-1-1,Dzawinai-22_alive-1,kaaɸikani,21,false,expert,,k aː wʰ i k a n i,false,expert
 Mauliene-22_alive-1-1,Mauliene-22_alive-1,kahikani,21,false,expert,,k a h i k a n i,false,expert
@@ -1500,9 +1500,9 @@ Mauliene-18_ash-1-1,Mauliene-18_ash-1,paɽi,53,false,expert,,p a ɽ i - - - - - 
 Moliwene-18_ash-1-1,Moliwene-18_ash-1,paɽiada,53,false,expert,,p a ɽ i a - - d a -,false,expert
 Hohoodene-18_ash-1-1,Hohoodene-18_ash-1,paɾiada,53,false,expert,,p a ɾ i a - - d a -,false,expert
 Werekena-18_ash-1-1,Werekena-18_ash-1,paɾitʃi,53,false,expert,,p a ɾ i - - - tʃ i -,false,expert
-Kowaidakenai-18_ash-1-1,Kowaidakenai-18_ash-1,ɽĩːpeni,61,false,expert,,ɽ ĩː - - p e n i - - - -,false,expert
-Dzawinai-18_ash-1-1,Dzawinai-18_ash-1,tidzemheni,61,false,expert,,t i dz e mʰ e n i - - - -,false,expert
-Waliperi-18_ash-1-1,Waliperi-18_ash-1,ʈidzɛheni,61,false,expert,,t i dz ɛ h e n i - - - -,false,expert
+Kowaidakenai-18_ash-1-1,Kowaidakenai-18_ash-1,ɽĩːpeni,61,false,expert,,- - ɽ ĩː p e n i,false,expert
+Dzawinai-18_ash-1-1,Dzawinai-18_ash-1,tidzemheni,61,false,expert,,t i dz e mʰ e n i,false,expert
+Waliperi-18_ash-1-1,Waliperi-18_ash-1,ʈidzɛheni,61,false,expert,,t i dz ɛ h e n i,false,expert
 Ehe-5_maniocflourinwater-1-1,Ehe-5_maniocflourinwater-1,kamuataka,972,false,expert,,k a m u a t a k a,false,expert
 Aha-5_maniocflourinwater-1-1,Aha-5_maniocflourinwater-1,peritiahamoanai,971,false,expert,,p e ɾ i t i a h a m o a n a i,false,expert
 Kowaidakenai-13_all-1-1,Kowaidakenai-13_all-1,kanakuda,34,false,expert,,k a n a k u d a,false,expert
@@ -1516,22 +1516,22 @@ Dzawinai-13_all-1-1,Dzawinai-13_all-1,phiume,30,false,expert,,pʰ i u m e,false,
 Moliwene-13_all-1-1,Moliwene-13_all-1,pʰiumɛ,30,false,expert,,pʰ i u m ɛ,false,expert
 Mauliene-13_all-1-1,Mauliene-13_all-1,pʰiumɛ,30,false,expert,,pʰ i u m ɛ,false,expert
 Aha-13_all-1-1,Aha-13_all-1,piomi,30,false,expert,,p i o m i,false,expert
-Moliwene-201_tell-1-1,Moliwene-201_tell-1,kaʐo noaku,104,false,expert,,- - k a - ʐ o - - - - # n o a k u,false,expert
+Moliwene-201_tell-1-1,Moliwene-201_tell-1,kaʐo noaku,104,false,expert,,k a ʐ o # - - n o a k u,false,expert
 Tariana-201_tell-1-1,Tariana-201_tell-1,najanʊkanuki,1630,false,expert,,n a j a n ʊ k a n u k i,false,expert
 Waliperi-201_tell-1-1,Waliperi-201_tell-1,nũkajʈika,105,false,expert,,n ũ k a - - - j - t i k - a - -,false,expert
-Mauliene-201_tell-1-1,Mauliene-201_tell-1,nunuako,104,false,expert,,n u n u a k o - - - - - - - - - -,false,expert
-Hohoodene-201_tell-1-1,Hohoodene-201_tell-1,waːko,104,false,expert,,- - w aː - k o - - - - - - - - - -,false,expert
-Hohoodene-2_hairy-1-1,Hohoodene-2_hairy-1,keːdzukɛhɛ̃,689,false,expert,,k - - eː dz u k ɛ h ɛ̃,false,expert
+Mauliene-201_tell-1-1,Mauliene-201_tell-1,nunuako,104,false,expert,,- - - - - n u n u a k o,false,expert
+Hohoodene-201_tell-1-1,Hohoodene-201_tell-1,waːko,104,false,expert,,- - - - - w - - - aː k o,false,expert
+Hohoodene-2_hairy-1-1,Hohoodene-2_hairy-1,keːdzukɛhɛ̃,689,false,expert,,k eː dz u k ɛ h ɛ̃,false,expert
 Werekena-2_hairy-1-1,Werekena-2_hairy-1,m̥itũhu,692,false,expert,,mʰ i t ũ h u,false,expert
-Mauliene-2_hairy-1-1,Mauliene-2_hairy-1,nuidzo,689,false,expert,,n u - i dz o - - - -,false,expert
+Mauliene-2_hairy-1-1,Mauliene-2_hairy-1,nuidzo,689,false,expert,,n u - i dz o - -,false,expert
 Tariana-2_hairy-1-1,Tariana-2_hairy-1,ɾitʃiaɾim̥əhanipaitɛː,691,false,expert,,ɾ i tʃ i - a ɾ i mʰ ə h a n i p a i t ɛː,false,expert
-Waliperi-2_hairy-1-1,Waliperi-2_hairy-1,tedzudaɽi,689,false,expert,,t e dz u d a - - ɽ i,false,expert
+Waliperi-2_hairy-1-1,Waliperi-2_hairy-1,tedzudaɽi,689,false,expert,,t e dz u d a ɽ i,false,expert
 Aha-177_sharp-1-1,Aha-177_sharp-1,keːmadali,1392,false,expert,,k eː m a d a l i,false,expert
 Oho-177_sharp-1-1,Oho-177_sharp-1,kemaneːte,1392,false,expert,,k e m a n eː t e,false,expert
 Ehe-177_sharp-1-1,Ehe-177_sharp-1,keminete,1392,false,expert,,k e m i n e t e,false,expert
-Ehe-71_field-1-1,Ehe-71_field-1,kenke,495,false,expert,,k e n - k e,false,expert
-Oho-71_field-1-1,Oho-71_field-1,kinke,495,false,expert,,k i n - k e,false,expert
-Aha-71_field-1-1,Aha-71_field-1,kinki,495,false,expert,,k i n - k i,false,expert
+Ehe-71_field-1-1,Ehe-71_field-1,kenke,495,false,expert,,k e n k e,false,expert
+Oho-71_field-1-1,Oho-71_field-1,kinke,495,false,expert,,k i n k e,false,expert
+Aha-71_field-1-1,Aha-71_field-1,kinki,495,false,expert,,k i n k i,false,expert
 Aha-231_why-1-1,Aha-231_why-1,koada,1865,false,expert,,k o a d a,false,expert
 Oho-231_why-1-1,Oho-231_why-1,koada,1865,false,expert,,k o a d a,false,expert
 Ehe-231_why-1-1,Ehe-231_why-1,kuana,1865,false,expert,,k u a n a,false,expert
@@ -1546,10 +1546,10 @@ Ehe-173_sea-1-1,Ehe-173_sea-1,uːnimanupawan,78,false,expert,,uː n i m a n u p 
 Tariana-173_sea-1-1,Tariana-173_sea-1,unihãnipãnʊka,83,false,expert,,u n i h ã n i p ã n ʊ k a,false,expert
 Waliperi-236_withpedro-1-1,Waliperi-236_withpedro-1,koamɛ pʰia pedɾu,1908,false,expert,,k o a m ɛ # pʰ i a # p e d ɾ u,false,expert
 Werekena-236_withpedro-1-1,Werekena-236_withpedro-1,Pedroipa,118,false,expert,,p e d ɾ o i p a,false,expert
-Moliwene-236_withpedro-1-1,Moliwene-236_withpedro-1,pedɾo inaj,1906,false,expert,,p e d ɾ - o - - - # i n a j,false,expert
-Hohoodene-236_withpedro-1-1,Hohoodene-236_withpedro-1,pedɾo inaj,1906,false,expert,,p e d ɾ - o - - - # i n a j,false,expert
-Mauliene-236_withpedro-1-1,Mauliene-236_withpedro-1,pedɾo inaj,1906,false,expert,,p e d ɾ - o - - - # i n a j,false,expert
-Tariana-236_withpedro-1-1,Tariana-236_withpedro-1,pedɾʊnɛ̃,1906,false,expert,,p e d ɾ - ʊ n ɛ̃ - - - - - -,false,expert
+Moliwene-236_withpedro-1-1,Moliwene-236_withpedro-1,pedɾo inaj,1906,false,expert,,p e d ɾ o - - # i n a j,false,expert
+Hohoodene-236_withpedro-1-1,Hohoodene-236_withpedro-1,pedɾo inaj,1906,false,expert,,p e d ɾ o - - # i n a j,false,expert
+Mauliene-236_withpedro-1-1,Mauliene-236_withpedro-1,pedɾo inaj,1906,false,expert,,p e d ɾ o - - # i n a j,false,expert
+Tariana-236_withpedro-1-1,Tariana-236_withpedro-1,pedɾʊnɛ̃,1906,false,expert,,p e d ɾ ʊ n ɛ̃ - - - - -,false,expert
 Werekena-225_wet-1-1,Werekena-225_wet-1,kotsaɽi,1807,false,expert,,k o ts a ɽ i,false,expert
 Aha-225_wet-1-1,Aha-225_wet-1,poːtsiadali,1797,false,expert,,p oː ts i - a d a l i,false,expert
 Oho-225_wet-1-1,Oho-225_wet-1,potsiadale,1797,false,expert,,p o ts i - a d a l e,false,expert
@@ -1559,19 +1559,19 @@ Tariana-225_wet-1-1,Tariana-225_wet-1,puːtʃekanʊka,1797,false,expert,,p uː t
 Waliperi-225_wet-1-1,Waliperi-225_wet-1,puːtʃiakani,1797,false,expert,,p uː tʃ i - a k a n i,false,expert
 Hohoodene-225_wet-1-1,Hohoodene-225_wet-1,puːtʃiakɐni,1797,false,expert,,p uː tʃ i - a k ɐ n i,false,expert
 Mauliene-225_wet-1-1,Mauliene-225_wet-1,putʃiakani,1797,false,expert,,p u tʃ i - a k a n i,false,expert
-Aha-182_skin-1-1,Aha-182_skin-1,liːa,82,false,expert,,l - iː - a - -,false,expert
-Oho-182_skin-1-1,Oho-182_skin-1,liːa,82,false,expert,,l - iː - a - -,false,expert
+Aha-182_skin-1-1,Aha-182_skin-1,liːa,82,false,expert,,l iː - a,false,expert
+Oho-182_skin-1-1,Oho-182_skin-1,liːa,82,false,expert,,l iː - a,false,expert
 Ehe-182_skin-1-1,Ehe-182_skin-1,likutsi,1428,false,expert,,l i k u ts i,false,expert
 Werekena-182_skin-1-1,Werekena-182_skin-1,maːta,1438,false,expert,,m aː t a,false,expert
-Hohoodene-182_skin-1-1,Hohoodene-182_skin-1,ɽija,82,false,expert,,ɽ - i j a - -,false,expert
-Mauliene-182_skin-1-1,Mauliene-182_skin-1,ɽija,82,false,expert,,ɽ - i j a - -,false,expert
-Waliperi-182_skin-1-1,Waliperi-182_skin-1,ɽija,82,false,expert,,ɽ - i j a - -,false,expert
+Hohoodene-182_skin-1-1,Hohoodene-182_skin-1,ɽija,82,false,expert,,ɽ i j a,false,expert
+Mauliene-182_skin-1-1,Mauliene-182_skin-1,ɽija,82,false,expert,,ɽ i j a,false,expert
+Waliperi-182_skin-1-1,Waliperi-182_skin-1,ɽija,82,false,expert,,ɽ i j a,false,expert
 Moliwene-182_skin-1-1,Moliwene-182_skin-1,ɽitsótà,90,false,expert,,ɽ i ts o t a - -,false,expert
-Tariana-182_skin-1-1,Tariana-182_skin-1,ɾija,82,false,expert,,ɾ - i j a - -,false,expert
+Tariana-182_skin-1-1,Tariana-182_skin-1,ɾija,82,false,expert,,ɾ i j a,false,expert
 Ehe-214_tooth-1-1,Ehe-214_tooth-1,liːai,1722,false,expert,,l iː a - i,false,expert
 Oho-214_tooth-1-1,Oho-214_tooth-1,lieːtsa,1722,false,expert,,l i eː ts a,false,expert
 Aha-214_tooth-1-1,Aha-214_tooth-1,lietsa,1722,false,expert,,l i e ts a,false,expert
-Tariana-214_tooth-1-1,Tariana-214_tooth-1,liɛ,1722,false,expert,,l i - - ɛ,false,expert
+Tariana-214_tooth-1-1,Tariana-214_tooth-1,liɛ,1722,false,expert,,l i ɛ - -,false,expert
 Werekena-214_tooth-1-1,Werekena-214_tooth-1,naːtsi,1722,false,expert,,n aː - ts i,false,expert
 Mauliene-214_tooth-1-1,Mauliene-214_tooth-1,nuetsa,1722,false,expert,,n u e ts a,false,expert
 Hohoodene-214_tooth-1-1,Hohoodene-214_tooth-1,peːtsʰa,1722,false,expert,,p eː - tsʰ a,false,expert
@@ -1579,13 +1579,13 @@ Kowaidakenai-214_tooth-1-1,Kowaidakenai-214_tooth-1,ɽiai,1722,false,expert,,ɽ 
 Dzawinai-214_tooth-1-1,Dzawinai-214_tooth-1,ɽietsa,1722,false,expert,,ɽ i e ts a,false,expert
 Waliperi-214_tooth-1-1,Waliperi-214_tooth-1,ɽietsʰa,1722,false,expert,,ɽ i e tsʰ a,false,expert
 Moliwene-214_tooth-1-1,Moliwene-214_tooth-1,ɽiɛtsʰa,1722,false,expert,,ɽ i ɛ tsʰ a,false,expert
-Ehe-69_feather-1-1,Ehe-69_feather-1,liːdzo,689,false,expert,,l - - iː dz o - - - -,false,expert
-Aha-69_feather-1-1,Aha-69_feather-1,liːo,689,false,expert,,l - - iː - o - - - -,false,expert
-Oho-69_feather-1-1,Oho-69_feather-1,lidzo,689,false,expert,,l - - i dz o - - - -,false,expert
+Ehe-69_feather-1-1,Ehe-69_feather-1,liːdzo,689,false,expert,,l iː dz o - - - -,false,expert
+Aha-69_feather-1-1,Aha-69_feather-1,liːo,689,false,expert,,l iː - o - - - -,false,expert
+Oho-69_feather-1-1,Oho-69_feather-1,lidzo,689,false,expert,,l i dz o - - - -,false,expert
 Tariana-69_feather-1-1,Tariana-69_feather-1,litʃiaɾɛ,691,false,expert,,l i tʃ i - a ɾ ɛ - - - - - - - - - - -,false,expert
 Moliwene-69_feather-1-1,Moliwene-69_feather-1,ɽ̥ʰipa,474,false,expert,,ɽʰ i p a,false,expert
-Dzawinai-69_feather-1-1,Dzawinai-69_feather-1,ɽiːdzu,689,false,expert,,ɽ - - iː dz u - - - -,false,expert
-Kowaidakenai-69_feather-1-1,Kowaidakenai-69_feather-1,ɽiːdʒo,689,false,expert,,ɽ - - iː dʒ o - - - -,false,expert
+Dzawinai-69_feather-1-1,Dzawinai-69_feather-1,ɽiːdzu,689,false,expert,,ɽ iː dz u - - - -,false,expert
+Kowaidakenai-69_feather-1-1,Kowaidakenai-69_feather-1,ɽiːdʒo,689,false,expert,,ɽ iː dʒ o - - - -,false,expert
 Waliperi-69_feather-1-1,Waliperi-69_feather-1,ɽinaːpɐ,36,false,expert,,ɽ i n aː p ɐ,false,expert
 Hohoodene-69_feather-1-1,Hohoodene-69_feather-1,ɽipʰɛ,474,false,expert,,ɽ i pʰ ɛ,false,expert
 Mauliene-69_feather-1-1,Mauliene-69_feather-1,ɽipʰɛ,474,false,expert,,ɽ i pʰ ɛ,false,expert
@@ -1594,13 +1594,13 @@ Ehe-21_bark-1-1,Ehe-21_bark-1,liːke,81,false,expert,,l iː k e,false,expert
 Aha-21_bark-1-1,Aha-21_bark-1,likhi,81,false,expert,,l i kʰ i,false,expert
 Werekena-21_bark-1-1,Werekena-21_bark-1,maːta,92,false,expert,,m aː t a - - - - -,false,expert
 Oho-21_bark-1-1,Oho-21_bark-1,natakanda,92,false,expert,,n a t a k a n d a,false,expert
-Dzawinai-21_bark-1-1,Dzawinai-21_bark-1,ɽi.ja,82,false,expert,,ɽ - i j a - -,false,expert
-Hohoodene-21_bark-1-1,Hohoodene-21_bark-1,ɽiːja,82,false,expert,,ɽ - iː j a - -,false,expert
-Moliwene-21_bark-1-1,Moliwene-21_bark-1,ɽija,82,false,expert,,ɽ - i j a - -,false,expert
-Mauliene-21_bark-1-1,Mauliene-21_bark-1,ɽija,82,false,expert,,ɽ - i j a - -,false,expert
-Waliperi-21_bark-1-1,Waliperi-21_bark-1,ɽija,82,false,expert,,ɽ - i j a - -,false,expert
-Kowaidakenai-21_bark-1-1,Kowaidakenai-21_bark-1,ɽja,82,false,expert,,ɽ j a - - - -,false,expert
-Tariana-21_bark-1-1,Tariana-21_bark-1,ɾija,82,false,expert,,ɾ - i j a - -,false,expert
+Dzawinai-21_bark-1-1,Dzawinai-21_bark-1,ɽi.ja,82,false,expert,,ɽ i j a,false,expert
+Hohoodene-21_bark-1-1,Hohoodene-21_bark-1,ɽiːja,82,false,expert,,ɽ iː j a,false,expert
+Moliwene-21_bark-1-1,Moliwene-21_bark-1,ɽija,82,false,expert,,ɽ i j a,false,expert
+Mauliene-21_bark-1-1,Mauliene-21_bark-1,ɽija,82,false,expert,,ɽ i j a,false,expert
+Waliperi-21_bark-1-1,Waliperi-21_bark-1,ɽija,82,false,expert,,ɽ i j a,false,expert
+Kowaidakenai-21_bark-1-1,Kowaidakenai-21_bark-1,ɽja,82,false,expert,,ɽ - j a,false,expert
+Tariana-21_bark-1-1,Tariana-21_bark-1,ɾija,82,false,expert,,ɾ i j a,false,expert
 Aha-4_instrumental-1-1,Aha-4_instrumental-1,liːnai,834,false,expert,,l iː n a i,false,expert
 Ehe-4_instrumental-1-1,Ehe-4_instrumental-1,liːo,835,false,expert,,l iː o,false,expert
 Oho-4_instrumental-1-1,Oho-4_instrumental-1,takale,837,false,expert,,t a k a l e,false,expert
@@ -1652,26 +1652,26 @@ Mauliene-19_back-1-1,Mauliene-19_back-1,nuthama,64,false,expert,,n u tʰ a m - a
 Tariana-19_back-1-1,Tariana-19_back-1,nũtʃãmẽ,64,false,expert,,n ũ tʃ ã m - ẽ,false,expert
 Moliwene-19_back-1-1,Moliwene-19_back-1,pitamwa,64,false,expert,,p i t a m w a,false,expert
 Hohoodene-19_back-1-1,Hohoodene-19_back-1,ɽitama,64,false,expert,,ɽ i t a m - a,false,expert
-Ehe-102_heart-1-1,Ehe-102_heart-1,likaːle,735,false,expert,,l i k aː - l e - - -,false,expert
-Oho-102_heart-1-1,Oho-102_heart-1,likaːle,735,false,expert,,l i k aː - l e - - -,false,expert
-Aha-102_heart-1-1,Aha-102_heart-1,likaole,735,false,expert,,l i k a o l e - - -,false,expert
-Hohoodene-102_heart-1-1,Hohoodene-102_heart-1,nukaːɽɛ,735,false,expert,,n u k aː - ɽ ɛ - - -,false,expert
-Mauliene-102_heart-1-1,Mauliene-102_heart-1,nukaɽe,735,false,expert,,n u k a - ɽ e - - -,false,expert
-Moliwene-102_heart-1-1,Moliwene-102_heart-1,nukaɽɛ,735,false,expert,,n u k a - ɽ ɛ - - -,false,expert
+Ehe-102_heart-1-1,Ehe-102_heart-1,likaːle,735,false,expert,,l i k aː - l e - -,false,expert
+Oho-102_heart-1-1,Oho-102_heart-1,likaːle,735,false,expert,,l i k aː - l e - -,false,expert
+Aha-102_heart-1-1,Aha-102_heart-1,likaole,735,false,expert,,l i k a o l e - -,false,expert
+Hohoodene-102_heart-1-1,Hohoodene-102_heart-1,nukaːɽɛ,735,false,expert,,n u k aː - ɽ ɛ - -,false,expert
+Mauliene-102_heart-1-1,Mauliene-102_heart-1,nukaɽe,735,false,expert,,n u k a - ɽ e - -,false,expert
+Moliwene-102_heart-1-1,Moliwene-102_heart-1,nukaɽɛ,735,false,expert,,n u k a - ɽ ɛ - -,false,expert
 Werekena-102_heart-1-1,Werekena-102_heart-1,numẽtuɐna,746,false,expert,,n u m ẽ t u ɐ n a,false,expert
-Tariana-102_heart-1-1,Tariana-102_heart-1,pakaɾeda,735,false,expert,,p a k a - ɾ e d a -,false,expert
-Kowaidakenai-102_heart-1-1,Kowaidakenai-102_heart-1,ɽikaːɽe,735,false,expert,,ɽ i k aː - ɽ e - - -,false,expert
-Dzawinai-102_heart-1-1,Dzawinai-102_heart-1,ɽikaɽe,735,false,expert,,ɽ i k a - ɽ e - - -,false,expert
-Aha-98_hand-1-1,Aha-98_hand-1,likaːpi,697,false,expert,,l i k aː p i - -,false,expert
-Ehe-98_hand-1-1,Ehe-98_hand-1,likaːpi,697,false,expert,,l i k aː p i - -,false,expert
-Oho-98_hand-1-1,Oho-98_hand-1,likaːpi,697,false,expert,,l i k aː p i - -,false,expert
+Tariana-102_heart-1-1,Tariana-102_heart-1,pakaɾeda,735,false,expert,,p a k a - ɾ e d a,false,expert
+Kowaidakenai-102_heart-1-1,Kowaidakenai-102_heart-1,ɽikaːɽe,735,false,expert,,ɽ i k aː - ɽ e - -,false,expert
+Dzawinai-102_heart-1-1,Dzawinai-102_heart-1,ɽikaɽe,735,false,expert,,ɽ i k a - ɽ e - -,false,expert
+Aha-98_hand-1-1,Aha-98_hand-1,likaːpi,697,false,expert,,l i k aː p i,false,expert
+Ehe-98_hand-1-1,Ehe-98_hand-1,likaːpi,697,false,expert,,l i k aː p i,false,expert
+Oho-98_hand-1-1,Oho-98_hand-1,likaːpi,697,false,expert,,l i k aː p i,false,expert
 Werekena-98_hand-1-1,Werekena-98_hand-1,naːpi,40,false,expert,,n aː p i - -,false,expert
-Kowaidakenai-98_hand-1-1,Kowaidakenai-98_hand-1,nukaːpi,697,false,expert,,n u k aː p i - -,false,expert
-Dzawinai-98_hand-1-1,Dzawinai-98_hand-1,nukaːpi,697,false,expert,,n u k aː p i - -,false,expert
-Mauliene-98_hand-1-1,Mauliene-98_hand-1,nukapi,697,false,expert,,n u k a p i - -,false,expert
-Hohoodene-98_hand-1-1,Hohoodene-98_hand-1,pakaːpi,697,false,expert,,p a k aː p i - -,false,expert
-Tariana-98_hand-1-1,Tariana-98_hand-1,pakapi,697,false,expert,,p a k a p i - -,false,expert
-Waliperi-98_hand-1-1,Waliperi-98_hand-1,ɽikaːpi,697,false,expert,,ɽ i k aː p i - -,false,expert
+Kowaidakenai-98_hand-1-1,Kowaidakenai-98_hand-1,nukaːpi,697,false,expert,,n u k aː p i,false,expert
+Dzawinai-98_hand-1-1,Dzawinai-98_hand-1,nukaːpi,697,false,expert,,n u k aː p i,false,expert
+Mauliene-98_hand-1-1,Mauliene-98_hand-1,nukapi,697,false,expert,,n u k a p i,false,expert
+Hohoodene-98_hand-1-1,Hohoodene-98_hand-1,pakaːpi,697,false,expert,,p a k aː p i,false,expert
+Tariana-98_hand-1-1,Tariana-98_hand-1,pakapi,697,false,expert,,p a k a p i,false,expert
+Waliperi-98_hand-1-1,Waliperi-98_hand-1,ɽikaːpi,697,false,expert,,ɽ i k aː p i,false,expert
 Moliwene-98_hand-1-1,Moliwene-98_hand-1,ɽinápa,40,false,expert,,ɽ i n a p a,false,expert
 Ehe-128_liver-1-1,Ehe-128_liver-1,likavare,915,false,expert,,l i k a v a ɾ e,false,expert
 Aha-128_liver-1-1,Aha-128_liver-1,lisropana,913,false,expert,,l i s ɾ o p a n a,false,expert
@@ -1727,17 +1727,17 @@ Moliwene-25_belly-1-1,Moliwene-25_belly-1,ɽiwawa,98,false,expert,,ɽ i w a w a,
 Waliperi-25_belly-1-1,Waliperi-25_belly-1,ɽiwawa,98,false,expert,,ɽ i w a w a,false,expert
 Dzawinai-25_belly-1-1,Dzawinai-25_belly-1,ɽiwawa,98,false,expert,,ɽ i w a w a,false,expert
 Tariana-25_belly-1-1,Tariana-25_belly-1,wawawa,98,false,expert,,w a w a w a,false,expert
-Aha-63_eye-1-1,Aha-63_eye-1,lithi,84,false,expert,,l i - tʰ i - - - -,false,expert
-Ehe-63_eye-1-1,Ehe-63_eye-1,lithi,84,false,expert,,l i - tʰ i - - - -,false,expert
-Oho-63_eye-1-1,Oho-63_eye-1,lithi,84,false,expert,,l i - tʰ i - - - -,false,expert
-Tariana-63_eye-1-1,Tariana-63_eye-1,lithida,84,false,expert,,l i - tʰ i d a - -,false,expert
+Aha-63_eye-1-1,Aha-63_eye-1,lithi,84,false,expert,,l i - tʰ i - -,false,expert
+Ehe-63_eye-1-1,Ehe-63_eye-1,lithi,84,false,expert,,l i - tʰ i - -,false,expert
+Oho-63_eye-1-1,Oho-63_eye-1,lithi,84,false,expert,,l i - tʰ i - -,false,expert
+Tariana-63_eye-1-1,Tariana-63_eye-1,lithida,84,false,expert,,l i - tʰ i d a,false,expert
 Werekena-63_eye-1-1,Werekena-63_eye-1,nupuɾihĩ,444,false,expert,,n u p u ɾ i h ĩ,false,expert
-Mauliene-63_eye-1-1,Mauliene-63_eye-1,nuthi,84,false,expert,,n u - tʰ i - - - -,false,expert
-Hohoodene-63_eye-1-1,Hohoodene-63_eye-1,patʰi,84,false,expert,,p a - tʰ i - - - -,false,expert
-Kowaidakenai-63_eye-1-1,Kowaidakenai-63_eye-1,ɽiːthi,84,false,expert,,ɽ iː - tʰ i - - - -,false,expert
-Dzawinai-63_eye-1-1,Dzawinai-63_eye-1,ɽiːthi,84,false,expert,,ɽ iː - tʰ i - - - -,false,expert
+Mauliene-63_eye-1-1,Mauliene-63_eye-1,nuthi,84,false,expert,,n u - tʰ i - -,false,expert
+Hohoodene-63_eye-1-1,Hohoodene-63_eye-1,patʰi,84,false,expert,,p a - tʰ i - -,false,expert
+Kowaidakenai-63_eye-1-1,Kowaidakenai-63_eye-1,ɽiːthi,84,false,expert,,ɽ iː - tʰ i - -,false,expert
+Dzawinai-63_eye-1-1,Dzawinai-63_eye-1,ɽiːthi,84,false,expert,,ɽ iː - tʰ i - -,false,expert
 Waliperi-63_eye-1-1,Waliperi-63_eye-1,ɽipʰi,85,false,expert,,ɽ i pʰ i,false,expert
-Moliwene-63_eye-1-1,Moliwene-63_eye-1,ɽiʔtʰi,84,false,expert,,ɽ i ʔ tʰ i - - - -,false,expert
+Moliwene-63_eye-1-1,Moliwene-63_eye-1,ɽiʔtʰi,84,false,expert,,ɽ i ʔ tʰ i - -,false,expert
 Aha-96_hair-1-1,Aha-96_hair-1,litsikole,691,false,expert,,l i ts i k o l e - - - - - - - - - - -,false,expert
 Oho-96_hair-1-1,Oho-96_hair-1,litsikole,691,false,expert,,l i ts i k o l e - - - - - - - - - - -,false,expert
 Ehe-96_hair-1-1,Ehe-96_hair-1,litsikule,691,false,expert,,l i ts i k u l e - - - - - - - - - - -,false,expert
@@ -1799,7 +1799,7 @@ Kowaidakenai-153_pierce-1-1,Kowaidakenai-153_pierce-1,pitunʰuãni,1194,false,ex
 Werekena-17_arm-1-1,Werekena-17_arm-1,nanu,40,false,expert,,n a n u - -,false,expert
 Waliperi-17_arm-1-1,Waliperi-17_arm-1,nũnaːpa,40,false,expert,,n ũ n aː p a,false,expert
 Mauliene-17_arm-1-1,Mauliene-17_arm-1,nunapa,40,false,expert,,n u n a p a,false,expert
-Tariana-17_arm-1-1,Tariana-17_arm-1,pakapi,697,false,expert,,p a k a p i - -,false,expert
+Tariana-17_arm-1-1,Tariana-17_arm-1,pakapi,697,false,expert,,p a k a p i,false,expert
 Hohoodene-17_arm-1-1,Hohoodene-17_arm-1,ɽinapa,40,false,expert,,ɽ i n a p a,false,expert
 Moliwene-17_arm-1-1,Moliwene-17_arm-1,wɐnaːpa,40,false,expert,,w ɐ n aː p a,false,expert
 Tariana-178_shoot-1-1,Tariana-178_shoot-1,nãpeikunipɛ,1393,false,expert,,n ã p e i k u n i p ɛ,false,expert
@@ -1812,12 +1812,12 @@ Werekena-215_hometohome-1-1,Werekena-215_hometohome-1,pɐnisiwɛbahɐ̃,801,fals
 Moliwene-215_hometohome-1-1,Moliwene-215_hometohome-1,pɐ̃tiʐoj,801,false,expert,,- - - - - p ɐ̃ - t i - - - - ʐ - - o j - - - - - - - - -,false,expert
 Hohoodene-215_hometohome-1-1,Hohoodene-215_hometohome-1,ɽiːpɐnaɽikoɽʰɛ,801,false,expert,,- - - ɽ iː p ɐ n - a - - - - ɽ - - i k o ɽʰ - - - - - - ɛ,false,expert
 Tariana-215_hometohome-1-1,Tariana-215_hometohome-1,wḭː puninãtahulihɛpanisisɛ,801,false,expert,,w ḭː # - - p u n - i n ã t a h u l i h ɛ p a n i s i s ɛ,false,expert
-Mauliene-39_chest-1-1,Mauliene-39_chest-1,nukuda,13,false,expert,,n u k u d a - - - -,false,expert
+Mauliene-39_chest-1-1,Mauliene-39_chest-1,nukuda,13,false,expert,,n u k u d a,false,expert
 Werekena-39_chest-1-1,Werekena-39_chest-1,numij̃awa,232,false,expert,,n u m i j̃ a w a,false,expert
-Hohoodene-39_chest-1-1,Hohoodene-39_chest-1,pakoda,13,false,expert,,p a k o d a - - - -,false,expert
-Moliwene-39_chest-1-1,Moliwene-39_chest-1,pakuda,13,false,expert,,p a k u d a - - - -,false,expert
-Kowaidakenai-39_chest-1-1,Kowaidakenai-39_chest-1,ɽikuda,13,false,expert,,ɽ i k u d a - - - -,false,expert
-Dzawinai-39_chest-1-1,Dzawinai-39_chest-1,ɽikuda,13,false,expert,,ɽ i k u d a - - - -,false,expert
+Hohoodene-39_chest-1-1,Hohoodene-39_chest-1,pakoda,13,false,expert,,p a k o d a,false,expert
+Moliwene-39_chest-1-1,Moliwene-39_chest-1,pakuda,13,false,expert,,p a k u d a,false,expert
+Kowaidakenai-39_chest-1-1,Kowaidakenai-39_chest-1,ɽikuda,13,false,expert,,ɽ i k u d a,false,expert
+Dzawinai-39_chest-1-1,Dzawinai-39_chest-1,ɽikuda,13,false,expert,,ɽ i k u d a,false,expert
 Werekena-113_homeathome-1-1,Werekena-113_homeathome-1,panisiwɛhẽ,798,false,expert,,- - - - - - - - - p a n - i s i w ɛ h ẽ,false,expert
 Mauliene-113_homeathome-1-1,Mauliene-113_homeathome-1,pantiʐiko,798,false,expert,,- - - - - - - - - p a n t i ʐ i k o - -,false,expert
 Waliperi-113_homeathome-1-1,Waliperi-113_homeathome-1,pɐ̃ːʈi iwawaɽiko,798,false,expert,,p ɐ̃ː t i # - i - - w a w - a ɽ i k o - -,false,expert
@@ -1842,33 +1842,33 @@ Dzawinai-73_nail-1-1,Dzawinai-73_nail-1,ɽituta,90,false,expert,,ɽ i t u t a - 
 Oho-238_worm-1-1,Oho-238_worm-1,oːmapi,1921,false,expert,,oː m a p i,false,expert
 Aha-238_worm-1-1,Aha-238_worm-1,uːmapi,1921,false,expert,,uː m a p i,false,expert
 Ehe-238_worm-1-1,Ehe-238_worm-1,umapi,1921,false,expert,,u m a p i,false,expert
-Moliwene-162_river-1-1,Moliwene-162_river-1,oːni,1788,false,expert,,- oː n i - - - - - - - - -,false,expert
-Waliperi-162_river-1-1,Waliperi-162_river-1,oːni,1788,false,expert,,- oː n i - - - - - - - - -,false,expert
-Aha-162_river-1-1,Aha-162_river-1,uːni,1788,false,expert,,- uː n i - - - - - - - - -,false,expert
-Ehe-162_river-1-1,Ehe-162_river-1,uːni,1788,false,expert,,- uː n i - - - - - - - - -,false,expert
-Hohoodene-162_river-1-1,Hohoodene-162_river-1,uːni,1788,false,expert,,- uː n i - - - - - - - - -,false,expert
-Mauliene-162_river-1-1,Mauliene-162_river-1,uːni,1788,false,expert,,- uː n i - - - - - - - - -,false,expert
-Tariana-162_river-1-1,Tariana-162_river-1,unĩː,1788,false,expert,,- u n ĩː - - - - - - - - -,false,expert
-Werekena-162_river-1-1,Werekena-162_river-1,weni,1788,false,expert,,w e n i - - - - - - - - -,false,expert
-Hohoodene-223_water-1-1,Hohoodene-223_water-1,oːni,1788,false,expert,,- oː n i - - - - - - - - -,false,expert
-Kowaidakenai-223_water-1-1,Kowaidakenai-223_water-1,oːni,1788,false,expert,,- oː n i - - - - - - - - -,false,expert
-Waliperi-223_water-1-1,Waliperi-223_water-1,oːni,1788,false,expert,,- oː n i - - - - - - - - -,false,expert
-Dzawinai-223_water-1-1,Dzawinai-223_water-1,oːni,1788,false,expert,,- oː n i - - - - - - - - -,false,expert
-Moliwene-223_water-1-1,Moliwene-223_water-1,óːnì,1788,false,expert,,- óː n i - - - - - - - - -,false,expert
-Ehe-223_water-1-1,Ehe-223_water-1,uːni,1788,false,expert,,- uː n i - - - - - - - - -,false,expert
-Oho-223_water-1-1,Oho-223_water-1,uːni,1788,false,expert,,- uː n i - - - - - - - - -,false,expert
-Tariana-223_water-1-1,Tariana-223_water-1,uːni,1788,false,expert,,- uː n i - - - - - - - - -,false,expert
-Aha-223_water-1-1,Aha-223_water-1,uːni,1788,false,expert,,- uː n i - - - - - - - - -,false,expert
-Mauliene-223_water-1-1,Mauliene-223_water-1,uni,1788,false,expert,,- u n i - - - - - - - - -,false,expert
-Werekena-223_water-1-1,Werekena-223_water-1,weni,1788,false,expert,,w e n i - - - - - - - - -,false,expert
+Moliwene-162_river-1-1,Moliwene-162_river-1,oːni,1788,false,expert,,- oː n i,false,expert
+Waliperi-162_river-1-1,Waliperi-162_river-1,oːni,1788,false,expert,,- oː n i,false,expert
+Aha-162_river-1-1,Aha-162_river-1,uːni,1788,false,expert,,- uː n i,false,expert
+Ehe-162_river-1-1,Ehe-162_river-1,uːni,1788,false,expert,,- uː n i,false,expert
+Hohoodene-162_river-1-1,Hohoodene-162_river-1,uːni,1788,false,expert,,- uː n i,false,expert
+Mauliene-162_river-1-1,Mauliene-162_river-1,uːni,1788,false,expert,,- uː n i,false,expert
+Tariana-162_river-1-1,Tariana-162_river-1,unĩː,1788,false,expert,,- u n ĩː,false,expert
+Werekena-162_river-1-1,Werekena-162_river-1,weni,1788,false,expert,,w e n i,false,expert
+Hohoodene-223_water-1-1,Hohoodene-223_water-1,oːni,1788,false,expert,,- oː n i,false,expert
+Kowaidakenai-223_water-1-1,Kowaidakenai-223_water-1,oːni,1788,false,expert,,- oː n i,false,expert
+Waliperi-223_water-1-1,Waliperi-223_water-1,oːni,1788,false,expert,,- oː n i,false,expert
+Dzawinai-223_water-1-1,Dzawinai-223_water-1,oːni,1788,false,expert,,- oː n i,false,expert
+Moliwene-223_water-1-1,Moliwene-223_water-1,óːnì,1788,false,expert,,- óː n i,false,expert
+Ehe-223_water-1-1,Ehe-223_water-1,uːni,1788,false,expert,,- uː n i,false,expert
+Oho-223_water-1-1,Oho-223_water-1,uːni,1788,false,expert,,- uː n i,false,expert
+Tariana-223_water-1-1,Tariana-223_water-1,uːni,1788,false,expert,,- uː n i,false,expert
+Aha-223_water-1-1,Aha-223_water-1,uːni,1788,false,expert,,- uː n i,false,expert
+Mauliene-223_water-1-1,Mauliene-223_water-1,uni,1788,false,expert,,- u n i,false,expert
+Werekena-223_water-1-1,Werekena-223_water-1,weni,1788,false,expert,,w e n i,false,expert
 Ehe-9_porrige-1-1,Ehe-9_porrige-1,patsiaka,1207,false,expert,,p a ts i a k a,false,expert
 Oho-9_porrige-1-1,Oho-9_porrige-1,patsiaka,1207,false,expert,,p a ts i a k a,false,expert
 Aha-9_porrige-1-1,Aha-9_porrige-1,peritia,1206,false,expert,,p e ɾ i t i a,false,expert
-Hohoodene-77_five-1-1,Hohoodene-77_five-1,pẽ pakapi,527,false,expert,,p ẽ - - # - - p - - - a k a p i,false,expert
-Waliperi-77_five-1-1,Waliperi-77_five-1,peːma ʐupakʰaːpi,527,false,expert,,p eː m a # ʐ u p - - - a kʰ aː p i,false,expert
-Moliwene-77_five-1-1,Moliwene-77_five-1,pema pakʰapi,527,false,expert,,p e m a # - - p - - - a kʰ a p i,false,expert
-Mauliene-77_five-1-1,Mauliene-77_five-1,pempakapi,527,false,expert,,- - - - - - - p e m p a k a p i,false,expert
-Tariana-77_five-1-1,Tariana-77_five-1,pɛmakapi,527,false,expert,,- - - - - - - p ɛ m - a k a p i,false,expert
+Hohoodene-77_five-1-1,Hohoodene-77_five-1,pẽ pakapi,527,false,expert,,p ẽ - - # - - - p a k a p i,false,expert
+Waliperi-77_five-1-1,Waliperi-77_five-1,peːma ʐupakʰaːpi,527,false,expert,,p eː m a # ʐ u - p a kʰ aː p i,false,expert
+Moliwene-77_five-1-1,Moliwene-77_five-1,pema pakʰapi,527,false,expert,,p e m a # - - - p a kʰ a p i,false,expert
+Mauliene-77_five-1-1,Mauliene-77_five-1,pempakapi,527,false,expert,,- - - - - p e m p a k a p i,false,expert
+Tariana-77_five-1-1,Tariana-77_five-1,pɛmakapi,527,false,expert,,- - - - - p ɛ m - a k a p i,false,expert
 Werekena-77_five-1-1,Werekena-77_five-1,sĩkʊ,524,false,expert,,s ĩ - k ʊ - -,false,expert
 Aha-77_five-1-1,Aha-77_five-1,sinko,524,false,expert,,s i n k o - -,false,expert
 Oho-77_five-1-1,Oho-77_five-1,sinkoda,524,false,expert,,s i n k o d a,false,expert
@@ -1877,13 +1877,13 @@ Aha-114_in-1-1,Aha-114_in-1,reka,832,false,expert,,ɾ e k a,false,expert
 Oho-114_in-1-1,Oho-114_in-1,riko,832,false,expert,,ɾ i k o,false,expert
 Ehe-114_in-1-1,Ehe-114_in-1,riku,832,false,expert,,ɾ i k u,false,expert
 Kowaidakenai-185_small-1-1,Kowaidakenai-185_small-1,teaʃeɽi,60,false,expert,,t e a ʃ e ɽ i,false,expert
-Moliwene-185_small-1-1,Moliwene-185_small-1,tsoːdaɽi,1670,false,expert,,- - - - - - ts oː - - - - - - - d a ɽ i,false,expert
-Hohoodene-185_small-1-1,Hohoodene-185_small-1,tsoːdaɽi,1670,false,expert,,- - - - - - ts oː - - - - - - - d a ɽ i,false,expert
-Waliperi-185_small-1-1,Waliperi-185_small-1,tsuːdaɽi,1670,false,expert,,- - - - - - ts uː - - - - - - - d a ɽ i,false,expert
-Dzawinai-185_small-1-1,Dzawinai-185_small-1,tsuːdaɽi,1670,false,expert,,- - - - - - ts uː - - - - - - - d a ɽ i,false,expert
-Mauliene-185_small-1-1,Mauliene-185_small-1,tsuːkatsani,1670,false,expert,,- - - - - - ts uː - - k - a - - ts a n i,false,expert
-Werekena-185_small-1-1,Werekena-185_small-1,tsuiteɾi,1670,false,expert,,- - - - - - ts u - - - - i - - t e ɾ i,false,expert
-Tariana-185_small-1-1,Tariana-185_small-1,tukituki,1670,false,expert,,- - - - - - t u - - k - i - - t u k i,false,expert
+Moliwene-185_small-1-1,Moliwene-185_small-1,tsoːdaɽi,1670,false,expert,,- - - - - - ts oː - - - - - d a ɽ i,false,expert
+Hohoodene-185_small-1-1,Hohoodene-185_small-1,tsoːdaɽi,1670,false,expert,,- - - - - - ts oː - - - - - d a ɽ i,false,expert
+Waliperi-185_small-1-1,Waliperi-185_small-1,tsuːdaɽi,1670,false,expert,,- - - - - - ts uː - - - - - d a ɽ i,false,expert
+Dzawinai-185_small-1-1,Dzawinai-185_small-1,tsuːdaɽi,1670,false,expert,,- - - - - - ts uː - - - - - d a ɽ i,false,expert
+Mauliene-185_small-1-1,Mauliene-185_small-1,tsuːkatsani,1670,false,expert,,- - - - - - ts uː - - k - a ts a n i,false,expert
+Werekena-185_small-1-1,Werekena-185_small-1,tsuiteɾi,1670,false,expert,,- - - - - - ts u - - - - i t e ɾ i,false,expert
+Tariana-185_small-1-1,Tariana-185_small-1,tukituki,1670,false,expert,,- - - - - - t u - - k - i t u k i,false,expert
 Aha-55_dog-1-1,Aha-55_dog-1,tsiːno,342,false,expert,,ts iː n o,false,expert
 Ehe-55_dog-1-1,Ehe-55_dog-1,tsiːno,342,false,expert,,ts iː n o,false,expert
 Oho-55_dog-1-1,Oho-55_dog-1,tsiːno,342,false,expert,,ts iː n o,false,expert

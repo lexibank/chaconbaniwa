@@ -117,37 +117,37 @@
 ## Words with invalid segments (up to 100 only)
 
 | ID | LANGUAGE | CONCEPT | FORM | SEGMENTS |
-| :-----------------------: | :-------: | :------------: | :------------------------: | :------------------------------------------------: |
-| Moliwene-119_know-1 | Moliwene | 119_know | waʰljẽtsa | w <s> aʰ </s> l j ẽ ts a |
-| Tariana-204_they-1 | Tariana | 204_they | n̥ãhapã nawikihanũpɛ | nʰ ã h a p ã # n a w i k i h a n ũ p ɛ |
-| Ehe-239_year-1 | Ehe | 239_year | paːda año | p aː d a # a ɲ o |
-| Oho-239_year-1 | Oho | 239_year | pada aːño | p a d a # aː ɲ o |
-| Aha-239_year-1 | Aha | 239_year | pada hamoli | p a d a # h a m o l i |
-| Moliwene-101_hear-1 | Moliwene | 101_hear | iʰmɛ̃tsɯ | <s> iʰ </s> m ɛ̃ ts ɯ |
-| Oho-134_morning-2 | Oho | 134_morning | teːwadzole | <s> teː </s> w a d z o l e |
-| Aha-135_mother-1 | Aha | 135_mother | nodua doati | n o d u a # d o a t i |
-| Aha-7_goodmorning-1 | Aha | 7_goodmorning | hale waikao | h a l e # w a i k a o |
-| Oho-7_goodmorning-1 | Oho | 7_goodmorning | haleka waika | h a l e k a # w a i k a |
-| Ehe-7_goodmorning-1 | Ehe | 7_goodmorning | heːkuapi waːwika | h eː k u a p i # w aː w i k a |
-| Waliperi-226_what-1 | Waliperi | 226_what | koaka páːhĩa | k o a k a # p áː h ĩ a |
-| Moliwene-105_hit-1 | Moliwene | 105_hit | pɐ̃ʰj̃akani | p <s> ɐ̃ʰ </s> j̃ a k a n i |
-| Moliwene-187_smoke-1 | Moliwene | 187_smoke | tidzɛ etaka | t i dz ɛ # e t a k a |
-| Hohoodene-29_bite-1 | Hohoodene | 29_bite | pihuɐ̃nⁱ | p i h u ɐ̃ <s> nⁱ </s> |
-| Tariana-61_eat-1 | Tariana | 61_eat | ɲãkasi paĩnʰãnipɛ | ɲ ã k a s i # p a ĩ nʰ ã n i p ɛ |
-| Mauliene-36_breast-1 | Mauliene | 36_breast | ina ʐini | i n a # ʐ i n i |
-| Moliwene-201_tell-1 | Moliwene | 201_tell | kaʐo noaku | k a ʐ o # n o a k u |
-| Moliwene-173_sea-1 | Moliwene | 173_sea | makapa oːni | m a k a p a # oː n i |
-| Hohoodene-173_sea-1 | Hohoodene | 173_sea | makapa oːni | m a k a p a # oː n i |
-| Waliperi-236_withpedro-1 | Waliperi | 236_withpedro | koamɛ pʰia pedɾu | k o a m ɛ # pʰ i a # p e d ɾ u |
-| Moliwene-236_withpedro-1 | Moliwene | 236_withpedro | pedɾo inaj | p e d ɾ o # i n a j |
-| Hohoodene-236_withpedro-1 | Hohoodene | 236_withpedro | pedɾo inaj | p e d ɾ o # i n a j |
-| Mauliene-236_withpedro-1 | Mauliene | 236_withpedro | pedɾo inaj | p e d ɾ o # i n a j |
-| Waliperi-19_back-1 | Waliperi | 19_back | nupaʰnɛpɛ | n u p <s> aʰ </s> n ɛ p ɛ |
-| Tariana-215_hometohome-1 | Tariana | 215_hometohome | wḭː puninãtahulihɛpanisisɛ | w ḭː # p u n i n ã t a h u l i h ɛ p a n i s i s ɛ |
-| Waliperi-113_homeathome-1 | Waliperi | 113_homeathome | pɐ̃ːʈi iwawaɽiko | p ɐ̃ː t i # i w a w a ɽ i k o |
-| Hohoodene-77_five-1 | Hohoodene | 77_five | pẽ pakapi | p ẽ # p a k a p i |
-| Waliperi-77_five-1 | Waliperi | 77_five | peːma ʐupakʰaːpi | p eː m a # ʐ u p a kʰ aː p i |
-| Moliwene-77_five-1 | Moliwene | 77_five | pema pakʰapi | p e m a # p a kʰ a p i |
+| :-----------------------------: | :-------: | :-----------------: | :------------------------: | :------------------------------------------------: |
+| Moliwene-Chacon-2019-220-119-1 | Moliwene | Chacon-2019-220-119 | waʰljẽtsa | w <s> aʰ </s> l j ẽ ts a |
+| Tariana-Chacon-2019-220-204-1 | Tariana | Chacon-2019-220-204 | n̥ãhapã nawikihanũpɛ | nʰ ã h a p ã # n a w i k i h a n ũ p ɛ |
+| Ehe-Chacon-2019-220-239-1 | Ehe | Chacon-2019-220-239 | paːda año | p aː d a # a ɲ o |
+| Oho-Chacon-2019-220-239-1 | Oho | Chacon-2019-220-239 | pada aːño | p a d a # aː ɲ o |
+| Aha-Chacon-2019-220-239-1 | Aha | Chacon-2019-220-239 | pada hamoli | p a d a # h a m o l i |
+| Moliwene-Chacon-2019-220-101-1 | Moliwene | Chacon-2019-220-101 | iʰmɛ̃tsɯ | <s> iʰ </s> m ɛ̃ ts ɯ |
+| Oho-Chacon-2019-220-134-2 | Oho | Chacon-2019-220-134 | teːwadzole | <s> teː </s> w a d z o l e |
+| Aha-Chacon-2019-220-135-1 | Aha | Chacon-2019-220-135 | nodua doati | n o d u a # d o a t i |
+| Aha-Chacon-2019-220-7-1 | Aha | Chacon-2019-220-7 | hale waikao | h a l e # w a i k a o |
+| Oho-Chacon-2019-220-7-1 | Oho | Chacon-2019-220-7 | haleka waika | h a l e k a # w a i k a |
+| Ehe-Chacon-2019-220-7-1 | Ehe | Chacon-2019-220-7 | heːkuapi waːwika | h eː k u a p i # w aː w i k a |
+| Waliperi-Chacon-2019-220-226-1 | Waliperi | Chacon-2019-220-226 | koaka páːhĩa | k o a k a # p áː h ĩ a |
+| Moliwene-Chacon-2019-220-105-1 | Moliwene | Chacon-2019-220-105 | pɐ̃ʰj̃akani | p <s> ɐ̃ʰ </s> j̃ a k a n i |
+| Moliwene-Chacon-2019-220-187-1 | Moliwene | Chacon-2019-220-187 | tidzɛ etaka | t i dz ɛ # e t a k a |
+| Hohoodene-Chacon-2019-220-29-1 | Hohoodene | Chacon-2019-220-29 | pihuɐ̃nⁱ | p i h u ɐ̃ <s> nⁱ </s> |
+| Tariana-Chacon-2019-220-61-1 | Tariana | Chacon-2019-220-61 | ɲãkasi paĩnʰãnipɛ | ɲ ã k a s i # p a ĩ nʰ ã n i p ɛ |
+| Mauliene-Chacon-2019-220-36-1 | Mauliene | Chacon-2019-220-36 | ina ʐini | i n a # ʐ i n i |
+| Moliwene-Chacon-2019-220-201-1 | Moliwene | Chacon-2019-220-201 | kaʐo noaku | k a ʐ o # n o a k u |
+| Moliwene-Chacon-2019-220-173-1 | Moliwene | Chacon-2019-220-173 | makapa oːni | m a k a p a # oː n i |
+| Hohoodene-Chacon-2019-220-173-1 | Hohoodene | Chacon-2019-220-173 | makapa oːni | m a k a p a # oː n i |
+| Waliperi-Chacon-2019-220-236-1 | Waliperi | Chacon-2019-220-236 | koamɛ pʰia pedɾu | k o a m ɛ # pʰ i a # p e d ɾ u |
+| Moliwene-Chacon-2019-220-236-1 | Moliwene | Chacon-2019-220-236 | pedɾo inaj | p e d ɾ o # i n a j |
+| Hohoodene-Chacon-2019-220-236-1 | Hohoodene | Chacon-2019-220-236 | pedɾo inaj | p e d ɾ o # i n a j |
+| Mauliene-Chacon-2019-220-236-1 | Mauliene | Chacon-2019-220-236 | pedɾo inaj | p e d ɾ o # i n a j |
+| Waliperi-Chacon-2019-220-19-1 | Waliperi | Chacon-2019-220-19 | nupaʰnɛpɛ | n u p <s> aʰ </s> n ɛ p ɛ |
+| Tariana-Chacon-2019-220-215-1 | Tariana | Chacon-2019-220-215 | wḭː puninãtahulihɛpanisisɛ | w ḭː # p u n i n ã t a h u l i h ɛ p a n i s i s ɛ |
+| Waliperi-Chacon-2019-220-113-1 | Waliperi | Chacon-2019-220-113 | pɐ̃ːʈi iwawaɽiko | p ɐ̃ː t i # i w a w a ɽ i k o |
+| Hohoodene-Chacon-2019-220-77-1 | Hohoodene | Chacon-2019-220-77 | pẽ pakapi | p ẽ # p a k a p i |
+| Waliperi-Chacon-2019-220-77-1 | Waliperi | Chacon-2019-220-77 | peːma ʐupakʰaːpi | p eː m a # ʐ u p a kʰ aː p i |
+| Moliwene-Chacon-2019-220-77-1 | Moliwene | Chacon-2019-220-77 | pema pakʰapi | p e m a # p a kʰ a p i |
 
 (30 rows)
 

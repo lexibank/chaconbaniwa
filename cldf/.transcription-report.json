@@ -2153,212 +2153,212 @@
     "stats": {
         "bad_words": [
             [
-                "Aha-135_mother-1",
+                "Aha-Chacon-2019-220-135-1",
                 "Aha",
-                "135_mother",
+                "Chacon-2019-220-135",
                 "nodua doati",
                 "n o d u a # d o a t i"
             ],
             [
-                "Aha-239_year-1",
+                "Aha-Chacon-2019-220-239-1",
                 "Aha",
-                "239_year",
+                "Chacon-2019-220-239",
                 "pada hamoli",
                 "p a d a # h a m o l i"
             ],
             [
-                "Aha-7_goodmorning-1",
+                "Aha-Chacon-2019-220-7-1",
                 "Aha",
-                "7_goodmorning",
+                "Chacon-2019-220-7",
                 "hale waikao",
                 "h a l e # w a i k a o"
             ],
             [
-                "Ehe-239_year-1",
+                "Ehe-Chacon-2019-220-239-1",
                 "Ehe",
-                "239_year",
+                "Chacon-2019-220-239",
                 "pa\u02d0da a\u00f1o",
                 "p a\u02d0 d a # a \u0272 o"
             ],
             [
-                "Ehe-7_goodmorning-1",
+                "Ehe-Chacon-2019-220-7-1",
                 "Ehe",
-                "7_goodmorning",
+                "Chacon-2019-220-7",
                 "he\u02d0kuapi wa\u02d0wika",
                 "h e\u02d0 k u a p i # w a\u02d0 w i k a"
             ],
             [
-                "Hohoodene-173_sea-1",
+                "Hohoodene-Chacon-2019-220-173-1",
                 "Hohoodene",
-                "173_sea",
+                "Chacon-2019-220-173",
                 "makapa o\u02d0ni",
                 "m a k a p a # o\u02d0 n i"
             ],
             [
-                "Hohoodene-236_withpedro-1",
+                "Hohoodene-Chacon-2019-220-236-1",
                 "Hohoodene",
-                "236_withpedro",
+                "Chacon-2019-220-236",
                 "ped\u027eo inaj",
                 "p e d \u027e o # i n a j"
             ],
             [
-                "Hohoodene-29_bite-1",
+                "Hohoodene-Chacon-2019-220-29-1",
                 "Hohoodene",
-                "29_bite",
+                "Chacon-2019-220-29",
                 "pihu\u0250\u0303n\u2071",
                 "p i h u \u0250\u0303 <s> n\u2071 </s>"
             ],
             [
-                "Hohoodene-77_five-1",
+                "Hohoodene-Chacon-2019-220-77-1",
                 "Hohoodene",
-                "77_five",
+                "Chacon-2019-220-77",
                 "p\u1ebd pakapi",
                 "p \u1ebd # p a k a p i"
             ],
             [
-                "Mauliene-236_withpedro-1",
+                "Mauliene-Chacon-2019-220-236-1",
                 "Mauliene",
-                "236_withpedro",
+                "Chacon-2019-220-236",
                 "ped\u027eo inaj",
                 "p e d \u027e o # i n a j"
             ],
             [
-                "Mauliene-36_breast-1",
+                "Mauliene-Chacon-2019-220-36-1",
                 "Mauliene",
-                "36_breast",
+                "Chacon-2019-220-36",
                 "ina \u0290ini",
                 "i n a # \u0290 i n i"
             ],
             [
-                "Moliwene-101_hear-1",
+                "Moliwene-Chacon-2019-220-101-1",
                 "Moliwene",
-                "101_hear",
+                "Chacon-2019-220-101",
                 "i\u02b0m\u025b\u0303ts\u026f",
                 "<s> i\u02b0 </s> m \u025b\u0303 ts \u026f"
             ],
             [
-                "Moliwene-105_hit-1",
+                "Moliwene-Chacon-2019-220-105-1",
                 "Moliwene",
-                "105_hit",
+                "Chacon-2019-220-105",
                 "p\u0250\u0303\u02b0j\u0303akani",
                 "p <s> \u0250\u0303\u02b0 </s> j\u0303 a k a n i"
             ],
             [
-                "Moliwene-119_know-1",
+                "Moliwene-Chacon-2019-220-119-1",
                 "Moliwene",
-                "119_know",
+                "Chacon-2019-220-119",
                 "wa\u02b0lj\u1ebdtsa",
                 "w <s> a\u02b0 </s> l j \u1ebd ts a"
             ],
             [
-                "Moliwene-173_sea-1",
+                "Moliwene-Chacon-2019-220-173-1",
                 "Moliwene",
-                "173_sea",
+                "Chacon-2019-220-173",
                 "makapa o\u02d0ni",
                 "m a k a p a # o\u02d0 n i"
             ],
             [
-                "Moliwene-187_smoke-1",
+                "Moliwene-Chacon-2019-220-187-1",
                 "Moliwene",
-                "187_smoke",
+                "Chacon-2019-220-187",
                 "tidz\u025b etaka",
                 "t i dz \u025b # e t a k a"
             ],
             [
-                "Moliwene-201_tell-1",
+                "Moliwene-Chacon-2019-220-201-1",
                 "Moliwene",
-                "201_tell",
+                "Chacon-2019-220-201",
                 "ka\u0290o noaku",
                 "k a \u0290 o # n o a k u"
             ],
             [
-                "Moliwene-236_withpedro-1",
+                "Moliwene-Chacon-2019-220-236-1",
                 "Moliwene",
-                "236_withpedro",
+                "Chacon-2019-220-236",
                 "ped\u027eo inaj",
                 "p e d \u027e o # i n a j"
             ],
             [
-                "Moliwene-77_five-1",
+                "Moliwene-Chacon-2019-220-77-1",
                 "Moliwene",
-                "77_five",
+                "Chacon-2019-220-77",
                 "pema pak\u02b0api",
                 "p e m a # p a k\u02b0 a p i"
             ],
             [
-                "Oho-134_morning-2",
+                "Oho-Chacon-2019-220-134-2",
                 "Oho",
-                "134_morning",
+                "Chacon-2019-220-134",
                 "te\u02d0wadzole",
                 "<s> te\u02d0 </s> w a d z o l e"
             ],
             [
-                "Oho-239_year-1",
+                "Oho-Chacon-2019-220-239-1",
                 "Oho",
-                "239_year",
+                "Chacon-2019-220-239",
                 "pada a\u02d0\u00f1o",
                 "p a d a # a\u02d0 \u0272 o"
             ],
             [
-                "Oho-7_goodmorning-1",
+                "Oho-Chacon-2019-220-7-1",
                 "Oho",
-                "7_goodmorning",
+                "Chacon-2019-220-7",
                 "haleka waika",
                 "h a l e k a # w a i k a"
             ],
             [
-                "Tariana-204_they-1",
+                "Tariana-Chacon-2019-220-204-1",
                 "Tariana",
-                "204_they",
+                "Chacon-2019-220-204",
                 "n\u0325\u00e3hap\u00e3 nawikihan\u0169p\u025b",
                 "n\u02b0 \u00e3 h a p \u00e3 # n a w i k i h a n \u0169 p \u025b"
             ],
             [
-                "Tariana-215_hometohome-1",
+                "Tariana-Chacon-2019-220-215-1",
                 "Tariana",
-                "215_hometohome",
+                "Chacon-2019-220-215",
                 "w\u1e2d\u02d0 punin\u00e3tahulih\u025bpanisis\u025b",
                 "w \u1e2d\u02d0 # p u n i n \u00e3 t a h u l i h \u025b p a n i s i s \u025b"
             ],
             [
-                "Tariana-61_eat-1",
+                "Tariana-Chacon-2019-220-61-1",
                 "Tariana",
-                "61_eat",
+                "Chacon-2019-220-61",
                 "\u0272\u00e3kasi pa\u0129n\u02b0\u00e3nip\u025b",
                 "\u0272 \u00e3 k a s i # p a \u0129 n\u02b0 \u00e3 n i p \u025b"
             ],
             [
-                "Waliperi-113_homeathome-1",
+                "Waliperi-Chacon-2019-220-113-1",
                 "Waliperi",
-                "113_homeathome",
+                "Chacon-2019-220-113",
                 "p\u0250\u0303\u02d0\u0288i iwawa\u027diko",
                 "p \u0250\u0303\u02d0 t i # i w a w a \u027d i k o"
             ],
             [
-                "Waliperi-19_back-1",
+                "Waliperi-Chacon-2019-220-19-1",
                 "Waliperi",
-                "19_back",
+                "Chacon-2019-220-19",
                 "nupa\u02b0n\u025bp\u025b",
                 "n u p <s> a\u02b0 </s> n \u025b p \u025b"
             ],
             [
-                "Waliperi-226_what-1",
+                "Waliperi-Chacon-2019-220-226-1",
                 "Waliperi",
-                "226_what",
+                "Chacon-2019-220-226",
                 "koaka p\u00e1\u02d0h\u0129a",
                 "k o a k a # p \u00e1\u02d0 h \u0129 a"
             ],
             [
-                "Waliperi-236_withpedro-1",
+                "Waliperi-Chacon-2019-220-236-1",
                 "Waliperi",
-                "236_withpedro",
+                "Chacon-2019-220-236",
                 "koam\u025b p\u02b0ia ped\u027eu",
                 "k o a m \u025b # p\u02b0 i a # p e d \u027e u"
             ],
             [
-                "Waliperi-77_five-1",
+                "Waliperi-Chacon-2019-220-77-1",
                 "Waliperi",
-                "77_five",
+                "Chacon-2019-220-77",
                 "pe\u02d0ma \u0290upak\u02b0a\u02d0pi",
                 "p e\u02d0 m a # \u0290 u p a k\u02b0 a\u02d0 p i"
             ]

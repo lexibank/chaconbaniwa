@@ -1,14 +1,12 @@
 import pathlib
 import dataclasses
-from edictor.wordlist import fetch_wordlist
 from pylexibank import Dataset as BaseDataset
 from pylexibank import progressbar as pb
-from pylexibank import Language, Lexeme, Concept
-from lingpy import Wordlist
 from pylexibank import FormSpec
-from clldutils.misc import slug
-from collections import defaultdict
+from pylexibank import Concept, Lexeme
+from lingpy import Wordlist
 from typing import Optional
+from collections import defaultdict
 
 def unmerge(sequence):
     out = []
@@ -24,8 +22,8 @@ class CustomConcept(Concept):
 @dataclasses.dataclass
 class CustomLexeme(Lexeme):
     Alignment: Optional[str] = None
-    Concepticon_ID: Optional[int] = None
-    Concepticon_Gloss: Optional[str] = None
+    # Concepticon_ID: Optional[int] = None
+    # Concepticon_Gloss: Optional[str] = None
 
 class Dataset(BaseDataset):
     dir = pathlib.Path(__file__).parent
@@ -34,6 +32,7 @@ class Dataset(BaseDataset):
     writer_options = dict(keep_languages=False, keep_parameters=False)
     concept_class = CustomConcept
     lexeme_class = CustomLexeme
+    writer_options = {'keep_languages': False, 'keep_parameters': False}
 
     def cmd_download(self, _):
         ...
@@ -46,9 +45,8 @@ class Dataset(BaseDataset):
         # add concept
         concepts = {}
         for concept in self.conceptlists[0].concepts.values():
-            idx = concept.id.split("-")[-1] + "_" + slug(concept.english)
             args.writer.add_concept(
-                ID=idx,
+                ID=concept.id,
                 Number=concept.number,
                 Name=concept.english,
                 Concepticon_ID=concept.concepticon_id,
@@ -56,7 +54,7 @@ class Dataset(BaseDataset):
                 Portuguese=concept.attributes["portuguese"],
             )
         
-            concepts[concept.english] = idx
+            concepts[concept.english] = concept.id
         
         args.log.info("added concepts")
 
@@ -111,13 +109,11 @@ class Dataset(BaseDataset):
             tokens,
             cognacy,
             note,
-            source,
-            _
+            source
 
         ) in pb(
             # column names without caps
             wl.iter_rows(
-                #"id",
                 "alignment",
                 "doculect",
                 "concept",
@@ -128,8 +124,7 @@ class Dataset(BaseDataset):
                 "tokens",
                 "cogid",
                 "note",
-                "source",
-                "concepticon_gloss"
+                "source"
             ),
             desc="cldfify"
         ):
@@ -141,14 +136,11 @@ class Dataset(BaseDataset):
                     Language_ID=languages[doculect],
                     Parameter_ID=concepts[concept],
                     Value=value,
-                    Alignment=" ".join(alignment),
                     Form=form,
-                    Segments=unmerge(tokens),
                     Comment=note,
-                    Source=source,
-                    Cognacy=cognacy,
-                    Concepticon_ID=concepticon_id,
-                    Concepticon_Gloss=concepticon_gloss,
+                    Segments=unmerge(tokens),
+                    Alignment=" ".join(alignment),
+                    Source=source
                 )
 
                 args.writer.add_cognate(
@@ -162,7 +154,5 @@ class Dataset(BaseDataset):
 
 # cldfbench lexibank.makecldf lexibank_chaconbaniwa.py --clts-version=v2.3.0 --concepticon-version=v3.5.0 --glottolog-version=v5.4
 #cldfbench lexibank.init_profile lexibank_chaconbaniwa.py --clts-version=v2.3.0
-#cldfbench lexibank.makecldf lexibank_chaconbaniwa.py --clts-version=v2.3.0 --glottolog-version=v5.4 --concepticon-version=v3.5.0
-#edictor wordlist --dataset=cldf/cldf-metadata.json --name=chaconbaniwa --sqlite --addon="parameters_concepticon_id:CONCEPTICON_ID","parameters_concepticon_gloss:CONCEPTICON_GLOSS","cognates_Cognateset_ID:COGID","Source:SOURCE"
-#edictor wordlist --dataset=cldf/cldf-metadata.json --name=chaconbaniwa --sqlite --addon="cogid_cognateset_id:cogid","source:source","concept_concepticon_gloss:concepticon_gloss","concept_concepticon_id:concepticon_id"
-#edictor wordlist --dataset=cldf/cldf-metadata.json --name=chaconbaniwa --sqlite --addon="cognacy:cogid","source:source","concept_concepticon_gloss:concepticon_gloss","concept_concepticon_id:concepticon_id","comment:note","concept_portuguese:portuguese"
+#cldfbench lexibank.makecldf lexibank_chaconbaniwa.py --clts-version=v2.3.0 --glottolog-version=v5.4 --concepticon-version=v3.5.0#edictor wordlist --dataset=cldf/cldf-metadata.json --name=chaconbaniwa --sqlite --addon="parameters_concepticon_id:CONCEPTICON_ID","parameters_concepticon_gloss:CONCEPTICON_GLOSS","cognates_Cognateset_ID:COGID","Source:SOURCE"#edictor wordlist --dataset=cldf/cldf-metadata.json --name=chaconbaniwa --sqlite --addon="cogid_cognateset_id:cogid","source:source","concept_concepticon_gloss:concepticon_gloss","concept_concepticon_id:concepticon_id"
+#edictor wordlist --dataset=cldf/cldf-metadata.json --name=chaconbaniwa --sqlite --addon="cogid_cognateset_id:cogid","source:source","concept_concepticon_gloss:concepticon_gloss","concept_concepticon_id:concepticon_id","comment:note","concept_portuguese:portuguese"
